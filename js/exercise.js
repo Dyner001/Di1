@@ -63,9 +63,10 @@ function finishExercise() {
 
 export function setupExercise() {
   const form = document.querySelector('#exercise-form');
-  if (!form) return;
+  const nextButton = document.querySelector('#next-question');
+  if (!form || !nextButton) return;
   form.addEventListener('submit', checkAnswer);
-  document.querySelector('#next-question').addEventListener('click', () => {
+  nextButton.addEventListener('click', () => {
     if (currentIndex < QUESTIONS.length - 1) { currentIndex += 1; renderQuestion(); }
     else finishExercise();
   });

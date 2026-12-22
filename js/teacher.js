@@ -109,7 +109,8 @@ function renderBuilderList(type) {
 function setupBuilder(type) {
   const config = COLLECTIONS[type];
   const form = document.querySelector(`#${type}-form`);
-  if (!form) return;
+  const list = document.querySelector(`#${type}-list`);
+  if (!form || !list) return;
   let editingId = null;
   populateTopicSelects();
   const resetForm = () => { form.reset(); editingId = null; form.elements.id.value = ''; document.querySelector(`#${type}-cancel-edit`).hidden = true; document.querySelector(`#${type}-submit`).textContent = `Lưu ${config.title}`; };
@@ -126,7 +127,6 @@ function setupBuilder(type) {
     updateRecord(config.key, record);
     resetForm(); renderBuilderList(type);
   });
-  const list = document.querySelector(`#${type}-list`);
   list.addEventListener('click', event => {
     const id = Number(event.target.dataset.edit || event.target.dataset.delete);
     if (!id) return;
