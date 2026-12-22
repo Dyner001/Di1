@@ -1,0 +1,315 @@
+[
+  {
+    "id": "micro-6-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch06",
+    "title": "Hàm sản xuất và năng suất cận biên giảm dần",
+    "slug": "ham-san-xuat-nang-suat-can-bien-giam-dan",
+    "description": "Phân tích quan hệ giữa số lao động và sản lượng trong ngắn hạn, nhận diện quy luật năng suất cận biên giảm dần.",
+    "learningObjectives": [
+      "Tính tổng sản phẩm, sản phẩm cận biên và sản phẩm bình quân",
+      "Giải thích quy luật năng suất cận biên giảm dần trong ngắn hạn",
+      "Xác định mức lao động làm sản phẩm cận biên hoặc tổng sản phẩm cực đại"
+    ],
+    "prerequisites": "Hoàn thành chương Lựa chọn của người tiêu dùng.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Một quán cà phê nhỏ chỉ có một máy pha và một quầy. Khi thuê thêm nhân viên đầu tiên, lượng cà phê bán ra tăng mạnh. Đến nhân viên thứ tư vẫn tăng khá, nhưng từ nhân viên thứ năm trở đi, mỗi người thêm vào giúp pha thêm được ít ly hơn vì phải chờ máy và chật chỗ. Vì sao năng suất cận biên giảm dần?",
+    "sections": [
+      {
+        "heading": "Hàm sản xuất ngắn hạn",
+        "explanation": "Hàm sản xuất mô tả sản lượng tối đa tạo ra từ các kết hợp yếu tố đầu vào với công nghệ cho trước. Trong ngắn hạn, ít nhất một yếu tố như nhà xưởng, máy móc được cố định, chỉ có lao động thay đổi. Tổng sản phẩm (TP) là tổng sản lượng; sản phẩm cận biên (MP) là sản lượng tăng thêm khi thuê thêm một lao động; sản phẩm bình quân (AP) là sản lượng chia cho số lao động. Khi MP lớn hơn AP thì AP tăng; khi MP nhỏ hơn AP thì AP giảm; MP cắt AP tại điểm AP lớn nhất.",
+        "keyPoints": [
+          "Ngắn hạn: vốn cố định, chỉ lao động biến đổi.",
+          "MP = ΔTP/ΔL (xấp xỉ đạo hàm của TP theo L).",
+          "AP = TP/L; MP > AP ⇒ AP tăng, MP < AP ⇒ AP giảm."
+        ]
+      },
+      {
+        "heading": "Quy luật năng suất cận biên giảm dần",
+        "explanation": "Khi tăng dần một yếu tố đầu vào biến đổi trong khi các yếu tố khác giữ nguyên, sản phẩm cận biên của yếu tố biến đổi cuối cùng sẽ giảm dần sau một mức nào đó. Lúc đầu lao động còn ít so với máy móc nên chuyên môn hóa giúp MP tăng; khi lao động đã đông so với vốn cố định, mỗi người thêm vào có ít việc phù hợp hơn, chờ đợi nhiều hơn nên MP giảm. MP vẫn dương thì TP còn tăng; khi MP bằng 0, TP đạt cực đại; nếu MP âm, thuê thêm người làm giảm sản lượng.",
+        "keyPoints": [
+          "Quy luật chỉ áp dụng trong ngắn hạn vì có yếu tố cố định.",
+          "MP giảm dần sau điểm cực đại của MP, không phải giảm ngay từ đầu.",
+          "TP đạt tối đa khi MP = 0."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tổng sản phẩm, cận biên và bình quân",
+        "expression": "MP = ΔTP/ΔL;  AP = TP/L",
+        "variables": [
+          { "symbol": "TP", "meaning": "Tổng sản phẩm" },
+          { "symbol": "ΔTP", "meaning": "Phần tăng thêm của tổng sản phẩm" },
+          { "symbol": "ΔL", "meaning": "Phần tăng thêm của lao động" },
+          { "symbol": "L", "meaning": "Số lượng lao động" }
+        ]
+      },
+      {
+        "name": "Hàm sản xuất dùng trong ví dụ",
+        "expression": "TP = 6L² − 0,5L³;  MP ≈ 12L − 1,5L²;  AP = 6L − 0,5L²",
+        "variables": [
+          { "symbol": "L", "meaning": "Số lao động (người)" },
+          { "symbol": "TP", "meaning": "Sản lượng (sản phẩm/ngày)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Thuê thêm nhân viên cho quán cà phê",
+        "context": "Giả định TP = 6L² − 0,5L³ (sản phẩm/ngày) với vốn cố định là quán nhỏ; đơn vị L là số nhân viên.",
+        "calculation": "Tại L = 4: TP = 6×16 − 0,5×64 = 96 − 32 = 64; MP = 12×4 − 1,5×16 = 48 − 24 = 24; AP = 64/4 = 16. Tại L = 6: TP = 6×36 − 0,5×216 = 216 − 108 = 108; MP = 72 − 54 = 18; AP = 108/6 = 18. Tại L = 8: TP = 6×64 − 0,5×512 = 384 − 256 = 128; MP = 96 − 96 = 0; AP = 128/8 = 16.",
+        "interpretation": "MP đạt cao nhất 24 tại L = 4 rồi giảm dần (tại L = 6 còn 18, tại L = 8 bằng 0). Tổng sản phẩm tối đa 128 tại L = 8; thuê quá 8 người làm MP âm và TP giảm. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "production",
+      "question": "Thay đổi số lao động L: MP, AP và TP thay đổi thế nào? Từ mức nào MP bắt đầu giảm?",
+      "assumptions": "Hàm sản xuất ngắn hạn TP = 6L² − 0,5L³ (giả định), vốn cố định."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Quy luật năng suất cận biên giảm dần xuất hiện vì sao?",
+        "options": ["Vì lao động ngày càng lười hơn theo thời gian", "Vì có ít nhất một yếu tố sản xuất cố định nên khi thêm lao động, mỗi người có ít vốn hơn để làm việc", "Vì công nghệ luôn giảm sút", "Vì sản phẩm cận biên luôn âm"],
+        "answerIndex": 1,
+        "explanation": "Trong ngắn hạn vốn cố định; thêm lao động làm tỷ lệ lao động trên vốn tăng, nên phần đóng góp của người thêm vào giảm dần."
+      },
+      {
+        "question": "Với TP = 6L² − 0,5L³, tại mức lao động nào tổng sản phẩm đạt tối đa?",
+        "options": ["L = 4", "L = 6", "L = 8", "L = 10"],
+        "answerIndex": 2,
+        "explanation": "TP đạt tối đa khi MP = 0: 12L − 1,5L² = 0 ⇒ L(12 − 1,5L) = 0 ⇒ L = 8 (TP = 128). Tại L = 4 MP đang lớn nhất chứ không phải TP."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Dùng hàm TP = 6L² − 0,5L³, tính TP, MP và AP tại L = 5.",
+        "answer": "TP = 87,5; MP = 22,5; AP = 17,5",
+        "steps": ["TP = 6×25 − 0,5×125 = 150 − 62,5 = 87,5.", "MP = 12×5 − 1,5×25 = 60 − 37,5 = 22,5.", "AP = 87,5/5 = 17,5."]
+      },
+      {
+        "question": "Quán cà phê hiện có 3 nhân viên. Người thứ tư làm tăng sản lượng thêm 20 ly/ngày, người thứ năm chỉ thêm 14 ly/ngày. Sản phẩm cận biên của người thứ năm là bao nhiêu và điều đó minh họa quy luật nào?",
+        "answer": "MP = 14 ly/ngày; sản phẩm cận biên giảm từ 20 xuống 14 — minh họa năng suất cận biên giảm dần",
+        "steps": ["MP của người thứ tư = 20 ly/ngày.", "MP của người thứ năm = 14 ly/ngày.", "MP giảm khi thêm lao động trong khi máy móc, quầy cố định ⇒ quy luật MP giảm dần."]
+      }
+    ],
+    "summary": [
+      "Trong ngắn hạn, vốn cố định còn lao động thay đổi được.",
+      "MP là sản lượng tăng thêm khi thêm một lao động; AP là sản lượng bình quân mỗi lao động.",
+      "Năng suất cận biên giảm dần khi lao động tăng so với vốn cố định; TP tối đa khi MP = 0."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 4, mục 4.1 và 7.1 (hàm sản xuất, quy luật sản phẩm biên giảm dần)",
+      "printPages": "134–140, 237–246",
+      "pdfPages": "136–142, 239–248",
+      "note": "Hàm TP = 6L² − 0,5L³ là ví dụ giả định để minh họa hình dạng MP; giáo trình trình bày quy luật sản phẩm biên giảm dần trong chương về yếu tố sản xuất."
+    }
+  },
+  {
+    "id": "micro-6-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch06",
+    "title": "Chi phí cố định, chi phí biến đổi và các đường chi phí",
+    "slug": "chi-phi-co-dinh-bien-doi-duong-chi-phi",
+    "description": "Tính và giải thích quan hệ giữa FC, VC, TC, ATC, AVC, AFC và MC trong ngắn hạn.",
+    "learningObjectives": [
+      "Phân biệt chi phí cố định, biến đổi, tổng, bình quân và cận biên",
+      "Tính các loại chi phí từ hàm chi phí cho trước",
+      "Giải thích quan hệ giữa MC và ATC/AVC"
+    ],
+    "prerequisites": "Hoàn thành bài Hàm sản xuất và năng suất cận biên giảm dần.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Một quán trà sữa thuê mặt bằng 20 triệu đồng/tháng nên dù mở hay đóng cửa vẫn phải trả số tiền này. Mỗi ly trà sữa còn tốn thêm chi phí nguyên liệu, điện, công pha chế. Vì sao chi phí trung bình mỗi ly lúc đầu giảm khi bán nhiều hơn, nhưng đến lúc quá đông khách lại tăng?",
+    "sections": [
+      {
+        "heading": "Các thước đo chi phí ngắn hạn",
+        "explanation": "Trong ngắn hạn, tổng chi phí TC gồm chi phí cố định FC (không đổi theo sản lượng như tiền thuê nhà, khấu hao máy móc) và chi phí biến đổi VC (thay đổi theo sản lượng như nguyên liệu, lao động trực tiếp). Chi phí biến đổi bình quân AVC = VC/Q; chi phí cố định bình quân AFC = FC/Q; tổng chi phí bình quân ATC = TC/Q = AFC + AVC. Chi phí cận biên MC = ΔTC/ΔQ là chi phí tăng thêm khi sản xuất thêm một đơn vị. Do FC không đổi, MC thực chất là chi phí biến đổi cận biên.",
+        "keyPoints": [
+          "TC = FC + VC; FC không đổi, VC tăng theo Q.",
+          "ATC = AFC + AVC; AFC giảm liên tục khi Q tăng.",
+          "MC = ΔTC/ΔQ = ΔVC/ΔQ (vì ΔFC = 0)."
+        ]
+      },
+      {
+        "heading": "Quan hệ giữa MC và ATC, AVC",
+        "explanation": "Khi MC nhỏ hơn ATC, sản xuất thêm một đơn vị có chi phí thấp hơn mức bình quân nên ATC giảm. Khi MC lớn hơn ATC, ATC tăng. Vì vậy MC cắt ATC tại điểm ATC thấp nhất. Tương tự, MC cắt AVC tại điểm AVC thấp nhất. Đường ATC nằm trên AVC và khoảng cách giữa chúng là AFC, ngày càng thu hẹp khi Q lớn. AVC thường có dạng chữ U do năng suất cận biên lúc đầu tăng rồi giảm dần.",
+        "keyPoints": [
+          "MC < ATC ⇒ ATC giảm; MC > ATC ⇒ ATC tăng.",
+          "MC đi qua điểm thấp nhất của ATC và AVC.",
+          "Đường AVC nằm dưới ATC; khoảng cách là AFC."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Các hàm chi phí dùng trong ví dụ",
+        "expression": "FC = 20;  VC = 2Q + 0,5Q²;  TC = 20 + 2Q + 0,5Q²;  MC = 2 + Q;  AVC = 2 + 0,5Q;  ATC = 20/Q + 2 + 0,5Q",
+        "variables": [
+          { "symbol": "Q", "meaning": "Sản lượng (sản phẩm/ngày)" },
+          { "symbol": "FC, VC, TC", "meaning": "Chi phí cố định, biến đổi, tổng (triệu đồng)" }
+        ]
+      },
+      {
+        "name": "Chi phí bình quân và cận biên",
+        "expression": "ATC = TC/Q;  AVC = VC/Q;  MC = ΔTC/ΔQ",
+        "variables": [
+          { "symbol": "Q", "meaning": "Sản lượng" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Chi phí của quán trà sữa",
+        "context": "Giả định FC = 20 triệu đồng/ngày (thuê mặt bằng, khấu hao), VC = 2Q + 0,5Q² triệu đồng.",
+        "calculation": "Tại Q = 4: VC = 2×4 + 0,5×16 = 8 + 8 = 16; TC = 20 + 16 = 36; ATC = 36/4 = 9; AVC = 16/4 = 4; AFC = 20/4 = 5; MC = 2 + 4 = 6. Tại Q = 8: VC = 16 + 32 = 48; TC = 68; ATC = 8,5; AVC = 6; MC = 10. Vì MC = 10 > ATC = 8,5 nên ATC đang tăng khi tăng từ Q = 8 lên nữa. ATC đạt nhỏ nhất khi MC = ATC: 2 + Q = 20/Q + 2 + 0,5Q ⇒ 0,5Q = 20/Q ⇒ Q² = 40 ⇒ Q ≈ 6,32; ATC_min = 2 + √40 ≈ 8,32 triệu đồng.",
+        "interpretation": "Ở mức sản lượng khoảng 6,3 sản phẩm/ngày, chi phí bình quân thấp nhất khoảng 8,32 triệu đồng. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "cost-curves",
+      "question": "Kéo sản lượng Q: các đường MC, ATC, AVC thay đổi thế nào và MC đang nằm trên hay dưới ATC?",
+      "assumptions": "Hàm chi phí ngắn hạn FC = 20, VC = 2Q + 0,5Q² (giả định), đơn vị triệu đồng/ngày."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Tại Q = 4 với FC = 20 và VC = 2Q + 0,5Q², tổng chi phí bình quân ATC bằng bao nhiêu?",
+        "options": ["4 triệu đồng", "6 triệu đồng", "9 triệu đồng", "16 triệu đồng"],
+        "answerIndex": 2,
+        "explanation": "VC = 16, TC = 20 + 16 = 36, ATC = 36/4 = 9 triệu đồng. Mức 4 là AVC, 6 là MC, 16 là VC."
+      },
+      {
+        "question": "Khi MC nhỏ hơn ATC thì điều gì xảy ra với ATC?",
+        "options": ["ATC tăng", "ATC giảm", "ATC không đổi", "ATC bằng 0"],
+        "answerIndex": 1,
+        "explanation": "Chi phí của đơn vị tiếp theo thấp hơn mức bình quân hiện tại nên kéo mức bình quân xuống. ATC đạt nhỏ nhất khi MC = ATC."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với FC = 20, VC = 2Q + 0,5Q², tính TC, ATC, AVC và MC tại Q = 10.",
+        "answer": "VC = 70; TC = 90; ATC = 9; AVC = 7; MC = 12",
+        "steps": ["VC = 2×10 + 0,5×100 = 20 + 50 = 70.", "TC = 20 + 70 = 90; ATC = 90/10 = 9.", "AVC = 70/10 = 7; MC = 2 + 10 = 12."]
+      },
+      {
+        "question": "Vì sao đường AFC luôn dốc xuống trong khi AVC có dạng chữ U?",
+        "answer": "AFC = FC/Q với FC cố định nên luôn giảm khi Q tăng; AVC chịu tác động của năng suất cận biên tăng lúc đầu rồi giảm dần nên giảm rồi tăng, tạo hình chữ U",
+        "steps": ["FC không đổi; chia cho Q ngày càng lớn nên AFC giảm liên tục.", "VC tăng thêm mỗi đơn vị lúc đầu giảm nhờ chuyên môn hóa, sau tăng do năng suất cận biên giảm.", "Do đó AVC giảm rồi tăng: dạng chữ U."]
+      }
+    ],
+    "summary": [
+      "TC = FC + VC; ATC = AFC + AVC; MC là chi phí thêm khi sản xuất thêm một đơn vị.",
+      "AFC luôn giảm; AVC và ATC có dạng chữ U.",
+      "MC cắt ATC và AVC tại điểm thấp nhất của mỗi đường."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 4, mục 4.2 Phân tích chi phí",
+      "printPages": "134–158",
+      "pdfPages": "136–160",
+      "note": "Hàm chi phí và số liệu là giả định để luyện tính toán và đọc đồ thị."
+    }
+  },
+  {
+    "id": "micro-6-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch06",
+    "title": "Ngắn hạn, dài hạn và lợi thế quy mô",
+    "slug": "ngan-han-dai-han-loi-the-quy-mo",
+    "description": "Phân biệt ngắn hạn và dài hạn, giải thích lợi thế quy mô, bất lợi quy mô và quy mô tối ưu.",
+    "learningObjectives": [
+      "Phân biệt quyết định ngắn hạn và dài hạn của doanh nghiệp",
+      "Phân loại lợi thế quy mô, không đổi theo quy mô và bất lợi quy mô",
+      "Giải thích vì sao đường chi phí bình quân dài hạn bao gồm các đường ngắn hạn"
+    ],
+    "prerequisites": "Hoàn thành hai bài đầu chương 6.",
+    "estimatedMinutes": 13,
+    "difficulty": "Trung bình",
+    "scenario": "Một tiệm giặt ủi mở thêm máy giặt công suất lớn làm chi phí bình quân mỗi kg đồ giảm rõ rệt. Nhưng khi mở quá nhiều chi nhánh, phải thuê thêm quản lý, chờ sửa máy lâu hơn và khách phàn nàn vì thủ tục rườm rà, chi phí bình quân lại tăng. Vì sao mở rộng quy mô có lúc có lợi, có lúc bất lợi?",
+    "sections": [
+      {
+        "heading": "Ngắn hạn và dài hạn",
+        "explanation": "Trong kinh tế học, ngắn hạn là khoảng thời gian có ít nhất một yếu tố sản xuất cố định; dài hạn là khoảng thời gian đủ để doanh nghiệp điều chỉnh mọi yếu tố, kể cả nhà xưởng và máy móc. Ngắn hạn và dài hạn không được đo bằng số tháng cố định mà bằng khả năng thay đổi yếu tố sản xuất; với quán ăn có thể vài tháng, với nhà máy thép có thể nhiều năm. Trong dài hạn doanh nghiệp chọn quy mô nhà máy và có thể gia nhập hoặc rút khỏi ngành.",
+        "keyPoints": [
+          "Ngắn hạn: có yếu tố cố định, không thể thay đổi quy mô nhà máy.",
+          "Dài hạn: mọi yếu tố đều có thể điều chỉnh, kể cả quy mô.",
+          "Không có mốc thời gian cố định chung cho mọi ngành."
+        ]
+      },
+      {
+        "heading": "Lợi thế và bất lợi quy mô",
+        "explanation": "Đường chi phí bình quân dài hạn (LRATC) cho biết chi phí bình quân thấp nhất ở mỗi mức sản lượng khi doanh nghiệp được tự do chọn quy mô tối ưu. Khi LRATC giảm khi sản lượng tăng, doanh nghiệp có lợi thế quy mô (economies of scale): chi phí cố định được chia đều hơn, mua nguyên liệu số lượng lớn rẻ hơn, chuyên môn hóa tốt hơn. Khi LRATC tăng ở quy mô quá lớn, có bất lợi quy mô do khó quản lý, phối hợp và giao tiếp. Vùng LRATC không đổi gọi là không đổi theo quy mô; sản lượng tại đáy LRATC là quy mô tối ưu (MES).",
+        "keyPoints": [
+          "Lợi thế quy mô: LRATC giảm khi mở rộng sản lượng.",
+          "Bất lợi quy mô: LRATC tăng do chi phí quản lý và phối hợp.",
+          "Quy mô tối ưu ở mức sản lượng làm LRATC thấp nhất."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Mở rộng tiệm giặt ủi",
+        "context": "Giả định ban đầu tiệm giặt ủi giặt 200 kg/ngày với chi phí bình quân 30 nghìn đồng/kg. Mở thêm máy công suất lớn lên 400 kg/ngày (tăng 100% sản lượng) làm tổng chi phí chỉ tăng 60%, chi phí bình quân còn 24 nghìn đồng/kg. Mở rộng quá mức lên 800 kg/ngày khiến chi phí quản lý, sửa chữa tăng nhanh, chi phí bình quân lên 27 nghìn đồng/kg.",
+        "calculation": "Giai đoạn đầu: sản lượng gấp đôi, tổng chi phí chỉ gấp 1,6 lần ⇒ chi phí bình quân giảm từ 30 xuống 24 nghìn đồng/kg (lợi thế quy mô). Giai đoạn sau: tăng sản lượng thêm 100% nhưng chi phí bình quân tăng từ 24 lên 27 nghìn đồng/kg (bất lợi quy mô). Nếu tăng sản lượng 10% và tổng chi phí dài hạn cũng tăng đúng 10% thì chi phí bình quân không đổi (không đổi theo quy mô).",
+        "interpretation": "Doanh nghiệp nên mở rộng đến gần quy mô làm chi phí bình quân thấp nhất; vượt quá mức đó, bất lợi quản lý có thể lớn hơn lợi ích tiết kiệm. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Phân loại mỗi tình huống theo hiệu ứng quy mô tương ứng.",
+      "assumptions": "Các tình huống là giả định phục vụ học tập, xét trong dài hạn khi mọi yếu tố có thể điều chỉnh.",
+      "config": {
+        "title": "Lợi thế hay bất lợi quy mô?",
+        "categories": ["Lợi thế quy mô (LRATC giảm)", "Bất lợi quy mô (LRATC tăng)", "Không đổi theo quy mô (LRATC không đổi)"],
+        "items": [
+          { "text": "Nhà máy lớn mua nguyên liệu số lượng lớn với giá sỉ thấp hơn nên chi phí bình quân giảm.", "category": 0, "explanation": "Mua sỉ và chia sẻ chi phí cố định làm LRATC giảm khi sản lượng tăng." },
+          { "text": "Khi công ty quá lớn, bộ máy quản lý cồng kềnh, ra quyết định chậm làm chi phí bình quân tăng.", "category": 1, "explanation": "Đây là bất lợi quy mô do khó khăn quản lý và phối hợp ở quy mô lớn." },
+          { "text": "Sản lượng tăng 10% và tổng chi phí dài hạn cũng tăng đúng 10%.", "category": 2, "explanation": "Tổng chi phí và sản lượng tăng cùng tỷ lệ nên chi phí bình quân không đổi." },
+          { "text": "Dây chuyền tự động giúp mỗi công nhân chuyên một công đoạn, chi phí bình quân mỗi sản phẩm giảm khi tăng quy mô.", "category": 0, "explanation": "Chuyên môn hóa và công nghệ quy mô tạo lợi thế quy mô." },
+          { "text": "Chi phí vận chuyển hàng hóa tăng vì các chi nhánh phải đặt quá xa nhau để phục vụ thị trường lớn.", "category": 1, "explanation": "Chi phí phối hợp và phân phối tăng khi mở rộng quá mức ⇒ bất lợi quy mô." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Trong kinh tế học, “dài hạn” được xác định bởi điều gì?",
+        "options": ["Luôn là 12 tháng", "Khoảng thời gian đủ để doanh nghiệp thay đổi tất cả các yếu tố sản xuất, kể cả quy mô nhà máy", "Khoảng thời gian giá cả cố định", "Thời gian từ khi mở doanh nghiệp đến khi đóng cửa"],
+        "answerIndex": 1,
+        "explanation": "Dài hạn là khái niệm chức năng, không phải mốc thời gian cố định: đủ lâu để điều chỉnh mọi đầu vào."
+      },
+      {
+        "question": "Nếu đường chi phí bình quân dài hạn dốc xuống khi sản lượng tăng thì doanh nghiệp đang ở vùng nào?",
+        "options": ["Bất lợi quy mô", "Lợi thế quy mô", "Không đổi theo quy mô", "Ngắn hạn với vốn cố định"],
+        "answerIndex": 1,
+        "explanation": "LRATC giảm khi sản lượng tăng chính là định nghĩa của lợi thế quy mô."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một doanh nghiệp tăng sản lượng từ 100 lên 150 sản phẩm/ngày (tăng 50%). Tổng chi phí dài hạn tăng từ 50 triệu lên 60 triệu đồng. Tính chi phí bình quân trước và sau, cho biết đây là hiệu ứng gì.",
+        "answer": "Trước 0,5 triệu đồng/sản phẩm; sau 0,4 triệu đồng/sản phẩm; đây là lợi thế quy mô",
+        "steps": ["Trước: 50/100 = 0,5 triệu đồng/sản phẩm.", "Sau: 60/150 = 0,4 triệu đồng/sản phẩm.", "Chi phí bình quân giảm khi sản lượng tăng ⇒ lợi thế quy mô."]
+      },
+      {
+        "question": "Giải thích vì sao đường cung dài hạn của ngành cạnh tranh có thể thoải hơn hoặc dốc hơn đường cung ngắn hạn.",
+        "answer": "Trong dài hạn các hãng mới gia nhập khi có lợi nhuận và rút lui khi thua lỗ, cung phản ứng mạnh hơn với giá nên đường cung dài hạn thường thoải hơn (co giãn hơn) ngắn hạn",
+        "steps": ["Ngắn hạn số hãng và quy mô nhà máy cố định, cung kém co giãn.", "Dài hạn hãng mới vào/ra và điều chỉnh quy mô.", "Nhờ đó lượng cung dài hạn phản ứng nhiều hơn trước một thay đổi giá."]
+      }
+    ],
+    "summary": [
+      "Ngắn hạn có yếu tố cố định; dài hạn mọi yếu tố đều điều chỉnh được.",
+      "Lợi thế quy mô làm LRATC giảm; bất lợi quy mô làm LRATC tăng; vùng giữa là không đổi.",
+      "Quy mô tối ưu là mức sản lượng tại đáy của LRATC."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 4, mục 4.2.3 và 4.2.4 (ngắn hạn, dài hạn, lợi thế quy mô)",
+      "printPages": "148–158",
+      "pdfPages": "150–160",
+      "note": "Các ví dụ là giả định nhằm minh họa khái niệm."
+    }
+  }
+]

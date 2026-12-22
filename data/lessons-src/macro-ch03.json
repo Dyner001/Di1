@@ -1,0 +1,410 @@
+[
+  {
+    "id": "macro-3-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch03",
+    "title": "Đo mức giá chung bằng chỉ số giá tiêu dùng (CPI)",
+    "slug": "do-muc-gia-chung-bang-cpi",
+    "description": "Hiểu giỏ hàng, cách tính CPI và ý nghĩa của CPI như thước đo chi phí sinh hoạt.",
+    "learningObjectives": [
+      "Giải thích CPI đo chi phí của một giỏ hàng tiêu dùng cố định",
+      "Tính chi phí giỏ hàng, CPI và tỷ lệ lạm phát cơ bản từ số liệu",
+      "Nêu ba vấn đề phương pháp khi xây dựng CPI"
+    ],
+    "prerequisites": "Hoàn thành chương 2 phần GDP.",
+    "estimatedMinutes": 15,
+    "difficulty": "Cơ bản",
+    "scenario": "Mỗi tháng một sinh viên chi 2 ly cà phê sữa, 30 suất ăn và 20 lượt xe buýt. Năm sau giá cả tăng nên chi phí hàng tháng tăng từ 1,3 triệu lên 1,5 triệu đồng. Làm sao diễn tả mức tăng giá chung bằng một con số duy nhất?",
+    "sections": [
+      {
+        "heading": "Giỏ hàng và chỉ số giá tiêu dùng",
+        "explanation": "Chỉ số giá tiêu dùng (CPI) đo chi phí của một giỏ hàng hóa và dịch vụ tiêu dùng cố định mà một hộ gia đình tiêu biểu mua, so với chi phí của chính giỏ hàng đó ở năm gốc. Cơ quan thống kê chọn giỏ hàng (khối lượng cố định, gồm lương thực, nhà ở, điện nước, y tế, giáo dục, giao thông…) và gán quyền số theo tỷ trọng tiêu dùng. Thủ tục tính: (1) xác định giá từng hàng ở mỗi kỳ; (2) tính chi phí giỏ hàng theo giá hiện tại; (3) CPI = chi phí giỏ hàng theo giá hiện tại / chi phí giỏ hàng theo giá năm gốc × 100. Năm gốc có CPI bằng 100. CPI phản ánh thay đổi chi phí sinh hoạt, là thước đo phổ biến của mức giá chung và lạm phát, đồng thời dùng để điều chỉnh lương, trợ cấp, hợp đồng.",
+        "keyPoints": [
+          "CPI dùng giỏ hàng cố định, quyền số theo tỷ trọng tiêu dùng.",
+          "CPI = chi phí giỏ hàng theo giá hiện tại / chi phí giỏ hàng theo giá gốc × 100.",
+          "CPI đo chi phí sinh hoạt, không phải giá của mọi hàng hóa."
+        ]
+      },
+      {
+        "heading": "Ba vấn đề thường gặp của CPI",
+        "explanation": "Thứ nhất, lệch thay thế: giỏ hàng cố định không phản ánh việc người tiêu dùng chuyển sang hàng tương đối rẻ hơn khi giá một món tăng, nên CPI có thể ước lượng quá mức tăng chi phí sinh hoạt (CPI thường được cho là cao hơn khoảng 0,5–1 điểm phần trăm so với mức tăng chi phí thực trong nhiều nghiên cứu, tùy thời kỳ và quốc gia). Thứ hai, sự xuất hiện hàng hóa mới: sản phẩm mới chỉ vào giỏ hàng sau, nên lợi ích của chúng chưa được phản ánh. Thứ ba, thay đổi chất lượng: nếu giá tăng do chất lượng tăng thì không hẳn là lạm phát nhưng thống kê điều chỉnh chất lượng không hoàn hảo. Ngoài ra CPI khác chỉ số giảm phát GDP: CPI gồm hàng tiêu dùng (kể cả hàng nhập khẩu), giỏ cố định; chỉ số giảm phát gồm toàn bộ hàng trong GDP, giỏ hiện hành. Có thể xuất hiện “lạm phát do giá một mặt hàng”: khi giá xăng tăng mạnh, CPI tăng nhưng lạm phát cơ bản (loại giá lương thực, năng lượng biến động mạnh) ít thay đổi.",
+        "keyPoints": [
+          "Lệch thay thế, hàng mới, chất lượng là ba hạn chế chính của CPI.",
+          "CPI khác chỉ số giảm phát GDP về phạm vi và cách lấy giỏ.",
+          "CPI toàn phần gồm mặt hàng biến động mạnh; lạm phát cơ bản loại chúng để thấy xu hướng."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Chỉ số giá tiêu dùng",
+        "expression": "Chi phí giỏ hàng_kỳ = Σ p_i × q_i;  CPI = Chi phí giỏ hàng_kỳ / Chi phí giỏ hàng_gốc × 100",
+        "variables": [
+          { "symbol": "p_i", "meaning": "Giá hàng hóa i ở kỳ hiện tại" },
+          { "symbol": "q_i", "meaning": "Số lượng hàng hóa i trong giỏ hàng cố định" },
+          { "symbol": "CPI", "meaning": "Chỉ số giá tiêu dùng (năm gốc = 100)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Giỏ hàng của một sinh viên",
+        "context": "Giả định giỏ hàng: 2 ly cà phê sữa, 30 suất cơm, 20 lượt xe buýt/tháng. Giá năm gốc (nghìn đồng): cà phê 25, cơm 35, xe buýt 10. Giá năm nay: cà phê 30, cơm 40, xe buýt 12. CPI năm trước là 110.",
+        "calculation": "Chi phí giỏ hàng năm gốc = 2×25 + 30×35 + 20×10 = 50 + 1.050 + 200 = 1.300 (nghìn đồng/tháng). Chi phí giỏ hàng năm nay = 2×30 + 30×40 + 20×12 = 60 + 1.200 + 240 = 1.500 (nghìn đồng/tháng). CPI năm nay = 1.500/1.300×100 ≈ 115,38. Tỷ lệ lạm phát so với năm trước = (115,38 − 110)/110 × 100 ≈ 4,9%.",
+        "interpretation": "Giỏ hàng tiêu dùng đắt hơn 15,38% so với năm gốc; so với năm trước, chi phí sinh hoạt tăng khoảng 4,9%. Lưu ý: giá từng món đều tăng (cà phê +20%, cơm +14,3%, xe buýt +20%) nhưng CPI là mức tăng bình quân theo quyền số. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "cpi-basket",
+      "question": "Thay đổi giá cà phê, cơm, xe buýt và CPI năm trước: CPI và tỷ lệ lạm phát thay đổi thế nào? Món nào có tác động lớn nhất?",
+      "assumptions": "Giỏ hàng cố định: 2 ly cà phê sữa, 30 suất cơm, 20 lượt xe buýt/tháng; giá gốc 25/35/10 nghìn đồng (giả định). Giá tính nghìn đồng.",
+      "config": { "coffeePrice": 30, "mealPrice": 40, "busPrice": 12, "previousCpi": 110 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Trong CPI, giỏ hàng hóa được xử lý thế nào?",
+        "options": ["Thay đổi hàng tháng theo giá thị trường", "Cố định số lượng các hàng hóa theo năm gốc", "Chỉ gồm hàng nhập khẩu", "Gồm toàn bộ máy móc, thiết bị đầu tư"],
+        "answerIndex": 1,
+        "explanation": "CPI dùng giỏ hàng cố định (quyền số cố định) để tách thay đổi giá khỏi thay đổi lượng; máy móc đầu tư không thuộc giỏ tiêu dùng."
+      },
+      {
+        "question": "Nếu chi phí giỏ hàng tăng từ 1.300 lên 1.500 nghìn đồng so với năm gốc, CPI năm nay là bao nhiêu?",
+        "options": ["100", "115,38", "150", "15,38"],
+        "answerIndex": 1,
+        "explanation": "CPI = 1.500/1.300×100 = 115,38. Con số 15,38 là mức tăng phần trăm so với gốc, không phải giá trị chỉ số."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giỏ hàng gồm 5 kg gạo và 10 lít nước mắm. Năm gốc giá 20 nghìn/kg và 30 nghìn/lít. Năm nay giá 24 nghìn/kg và 33 nghìn/lít. Tính CPI năm nay và mức tăng chi phí sinh hoạt so với năm gốc.",
+        "answer": "Chi phí gốc = 5×20 + 10×30 = 400 nghìn; năm nay = 5×24 + 10×33 = 450 nghìn; CPI = 112,5; chi phí sinh hoạt tăng 12,5%",
+        "steps": ["Chi phí gốc: 100 + 300 = 400 nghìn đồng.", "Chi phí năm nay: 120 + 330 = 450 nghìn đồng.", "CPI = 450/400×100 = 112,5 ⇒ tăng 12,5% so với năm gốc."]
+      },
+      {
+        "question": "Vì sao CPI có thể cao hơn mức tăng chi phí sinh hoạt thực tế mà người tiêu dùng cảm nhận?",
+        "answer": "Vì giỏ hàng cố định không tính việc người tiêu dùng thay thế sang hàng rẻ hơn; người dân mua ít mặt hàng tăng giá và chuyển sang mặt hàng khác, nên chi phí thực của họ tăng ít hơn chỉ số",
+        "steps": ["Khi giá thịt bò tăng, hộ chuyển sang thịt gà, trứng.", "CPI vẫn tính khối lượng thịt bò như gốc nên đo mức tăng cao hơn.", "Đây là “lệch thay thế” (substitution bias)."]
+      }
+    ],
+    "summary": [
+      "CPI đo chi phí của một giỏ hàng tiêu dùng cố định so với năm gốc.",
+      "CPI = chi phí giỏ hàng hiện tại / chi phí giỏ hàng gốc × 100; năm gốc bằng 100.",
+      "CPI có hạn chế lệch thay thế, hàng mới, chất lượng; cần phân biệt với chỉ số giảm phát GDP."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 11 (Đo lường chi phí sinh hoạt): chỉ số giá tiêu dùng — cách tính và các vấn đề của CPI",
+      "printPages": "14–22",
+      "pdfPages": "15–23",
+      "note": "Giỏ hàng và giá là giả định; số trang theo mục lục bản trích."
+    }
+  },
+  {
+    "id": "macro-3-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch03",
+    "title": "Tỷ lệ lạm phát và điều chỉnh các biến số theo giá",
+    "slug": "ty-le-lam-phat-dieu-chinh-theo-gia",
+    "description": "Tính tỷ lệ lạm phát từ CPI, phân biệt điểm phần trăm với phần trăm và đổi giá trị danh nghĩa thành giá trị thực.",
+    "learningObjectives": [
+      "Tính tỷ lệ lạm phát từ CPI hai kỳ",
+      "Phân biệt thay đổi điểm phần trăm và thay đổi phần trăm",
+      "Điều chỉnh tiền lương, thu nhập, lãi suất danh nghĩa về giá trị thực theo CPI"
+    ],
+    "prerequisites": "Hoàn thành bài Đo mức giá chung bằng chỉ số giá tiêu dùng (CPI).",
+    "estimatedMinutes": 16,
+    "difficulty": "Trung bình",
+    "scenario": "Tiền lương tháng của bạn tăng từ 5 triệu lên 5,4 triệu đồng (tăng 8%), nghe có vẻ nhiều. Nhưng giá cả tăng khiến cùng số tiền đó mua được hàng ít hơn trước. Làm sao biết thu nhập thực tế của bạn tăng hay giảm?",
+    "sections": [
+      {
+        "heading": "Tỷ lệ lạm phát từ CPI",
+        "explanation": "Tỷ lệ lạm phát là phần trăm thay đổi của mức giá chung giữa hai thời kỳ, thường kỳ này so với cùng kỳ năm trước: π = (CPI_năm nay − CPI_năm trước)/CPI_năm trước × 100. Nếu CPI đi từ 110 lên 115,38 thì chênh lệch 5,38 là điểm phần trăm tăng của chỉ số (từ mức 110 lên mức 115,38), còn tỷ lệ lạm phát là 5,38/110 × 100 ≈ 4,9%. Cần phân biệt: khi nói lạm phát “tăng từ 2% lên 3%” thì thường đúng nghĩa là tăng 1 điểm phần trăm, không phải giảm; còn “tốc độ tăng giá giảm từ 4% xuống 3%” là giảm phát tốc (tăng vẫn dương, giá vẫn tăng nhưng chậm hơn) chứ không phải giảm phát (mức giá giảm). Giảm phát xảy ra khi CPI giảm (tỷ lệ lạm phát âm).",
+        "keyPoints": [
+          "π = (CPI_t − CPI_{t−1})/CPI_{t−1} × 100%.",
+          "Điểm phần trăm là chênh lệch tuyệt đối giữa hai tỷ lệ/giá trị (%); phần trăm là tỷ lệ thay đổi tương đối.",
+          "Tăng vẫn dương nhưng thấp hơn kỳ trước = giảm phát tốc, không phải giảm phát."
+        ]
+      },
+      {
+        "heading": "Điều chỉnh theo lạm phát",
+        "explanation": "Để so sánh tiền qua các năm, chuyển giá trị danh nghĩa sang giá trị thực theo giá năm gốc: Giá trị năm gốc = Giá trị danh nghĩa năm nay × (CPI năm gốc / CPI năm nay). Tiền lương thực tế và thu nhập thực tế tính tương tự. Tỷ lệ tăng thực của thu nhập ≈ % tăng danh nghĩa − % lạm phát (chỉ gần đúng); chính xác hơn: (1 + tăng danh nghĩa)/(1 + lạm phát) − 1. Ví dụ: lương danh nghĩa +8%, CPI +5% ⇒ lương thực tế tăng chính xác 1,08/1,05 − 1 ≈ 2,86% (xấp xỉ 3%). Nếu CPI tăng 10% mà lương chỉ tăng 8%: thực tế ≈ 1,08/1,10 − 1 ≈ −1,82% (giảm khoảng 1,8%). Khi điều chỉnh lãi suất danh nghĩa, cũng phân biệt lãi suất danh nghĩa và lãi suất thực (sẽ học kỹ ở bài 3-3). Chỉ số hóa lương, trợ cấp theo CPI giúp giữ sức mua nhưng có thể tạo vòng xoáy lương – giá nếu lạm phát đã cao.",
+        "keyPoints": [
+          "Giá trị thực = giá trị danh nghĩa × CPI_gốc / CPI_hiện tại.",
+          "Tăng thực chính xác = (1 + tăng danh nghĩa)/(1 + lạm phát) − 1.",
+          "Chỉ số hóa thu nhập giúp bảo vệ sức mua nhưng cần thận trọng với vòng xoáy giá – lương."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tỷ lệ lạm phát",
+        "expression": "π_t = (CPI_t − CPI_{t−1}) / CPI_{t−1} × 100%",
+        "variables": [
+          { "symbol": "CPI_t", "meaning": "Chỉ số giá tiêu dùng kỳ hiện tại" },
+          { "symbol": "CPI_{t−1}", "meaning": "Chỉ số giá tiêu dùng kỳ trước" }
+        ]
+      },
+      {
+        "name": "Chuyển danh nghĩa sang thực",
+        "expression": "Giá trị thực (giá kỳ gốc) = Giá trị danh nghĩa × (CPI_gốc / CPI_hiện tại);  tăng thực = (1 + g_nominal)/(1 + π) − 1",
+        "variables": [
+          { "symbol": "g_nominal", "meaning": "Tốc độ tăng danh nghĩa (dạng thập phân)" },
+          { "symbol": "π", "meaning": "Tỷ lệ lạm phát (dạng thập phân)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Lương 5 triệu và giỏ hàng tăng giá",
+        "context": "Giả định CPI năm gốc = 100; giỏ hàng của sinh viên (2 cà phê sữa, 30 suất cơm, 20 lượt xe buýt) như bài 3-1 có chi phí năm gốc 1.300 nghìn, năm nay 1.500 nghìn ⇒ CPI năm nay ≈ 115,38. Lương danh nghĩa tăng từ 5.000 lên 5.400 nghìn đồng/tháng (+8%).",
+        "calculation": "CPI = 115,38. Lương thực tế năm nay theo giá gốc = 5.400/115,38×100 ≈ 4.680,2 nghìn đồng. Lương thực tế giảm so với 5.000 nghìn ban đầu: 4.680,2/5.000 − 1 ≈ −6,4%. Kiểm tra bằng công thức tăng thực: (1 + 0,08)/(1 + 0,1538) − 1 = 1,08/1,1538 − 1 ≈ −0,064 = −6,4%. So sánh nhanh: 8% − 15,38% ≈ −7,4% (xấp xỉ kém chính xác vì lạm phát lớn). Nếu CPI chỉ tăng từ 110 lên 115,38 (+4,9%) như trong mô phỏng: lương thực tế tăng 1,08/1,049 − 1 ≈ +2,95%.",
+        "interpretation": "Lương danh nghĩa tăng 8% vẫn có thể làm sức mua giảm 6,4% khi giá tăng 15,4%. Cần nhìn CPI để đánh giá thu nhập thực. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "cpi-basket",
+      "question": "Với giỏ hàng cố định và CPI năm trước bằng 100: CPI năm nay và lạm phát là bao nhiêu? Khi tăng giá một món, CPI có tăng bao nhiêu?",
+      "assumptions": "Giỏ hàng cố định 2 ly cà phê sữa, 30 suất cơm, 20 lượt xe buýt/tháng; giá gốc 25/35/10 nghìn đồng; CPI năm trước = 100 (giả định).",
+      "config": { "coffeePrice": 30, "mealPrice": 40, "busPrice": 12, "previousCpi": 100 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "CPI tăng từ 110 lên 115,38. Phát biểu nào đúng?",
+        "options": ["Chỉ số tăng 4,9 điểm phần trăm, lạm phát 5,38%", "Chỉ số tăng 5,38 điểm phần trăm, lạm phát khoảng 4,9%", "Lạm phát đúng bằng 5,38%", "CPI tăng 110%"],
+        "answerIndex": 1,
+        "explanation": "Chênh lệch tuyệt đối 115,38 − 110 = 5,38 điểm phần trăm; tỷ lệ lạm phát = (115,38 − 110)/110 = 4,9%."
+      },
+      {
+        "question": "Nếu lạm phát năm nay là 3% và năm trước là 4% thì điều gì đúng?",
+        "options": ["Giá cả đang giảm", "Giá cả vẫn tăng nhưng chậm hơn năm trước (giảm phát tốc)", "Lạm phát tăng thêm 1 điểm phần trăm", "CPI năm nay thấp hơn năm trước"],
+        "answerIndex": 1,
+        "explanation": "Lạm phát dương 3% nghĩa là giá vẫn tăng; thấp hơn 4% của năm trước nên tốc độ tăng giá đã chậm lại (disinflation), không phải giảm phát."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "CPI năm 2020 là 100, năm 2024 là 112, năm 2025 là 115. Tính lạm phát năm 2025 và mức giá năm 2025 tăng bao nhiêu phần trăm so với 2020.",
+        "answer": "Lạm phát 2025 = (115 − 112)/112 × 100 ≈ 2,68%; so với 2020, giá tăng 15%",
+        "steps": ["Lạm phát 2025: 3/112 ≈ 2,68%.", "Tăng so với gốc 2020: (115 − 100)/100 = 15%."]
+      },
+      {
+        "question": "Thu nhập danh nghĩa của một hộ tăng 10%, CPI tăng 6%. Thu nhập thực tế tăng bao nhiêu phần trăm (chính xác và xấp xỉ)?",
+        "answer": "Chính xác: 1,10/1,06 − 1 ≈ 3,77%; xấp xỉ: 10% − 6% = 4%",
+        "steps": ["Dùng công thức: (1 + 0,10)/(1 + 0,06) − 1 = 1,0377 − 1 ≈ 3,77%.", "Xấp xỉ bằng hiệu: 10% − 6% = 4%; chênh lệch nhỏ do tích 0,10×0,06 ≈ 0,6%."]
+      }
+    ],
+    "summary": [
+      "Lạm phát = % thay đổi của CPI so với kỳ trước.",
+      "Điểm phần trăm khác phần trăm; giảm phát tốc khác giảm phát.",
+      "Giá trị thực = giá trị danh nghĩa × CPI_gốc / CPI_hiện tại; tăng thực = (1+g)/(1+π) − 1."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 11 (Đo lường chi phí sinh hoạt): tỷ lệ lạm phát; điều chỉnh các biến số kinh tế theo lạm phát",
+      "printPages": "14–22",
+      "pdfPages": "15–23",
+      "note": "Số liệu CPI, lương là giả định."
+    }
+  },
+  {
+    "id": "macro-3-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch03",
+    "title": "Lạm phát, sức mua và lãi suất thực",
+    "slug": "lam-phat-suc-mua-lai-suat-thuc",
+    "description": "Hiểu lãi suất danh nghĩa, lãi suất thực và cách lạm phát phân phối lại thu nhập giữa người vay và người gửi tiền.",
+    "learningObjectives": [
+      "Phân biệt lãi suất danh nghĩa và lãi suất thực",
+      "Tính lãi suất thực chính xác và xấp xỉ theo phương trình Fisher",
+      "Giải thích lạm phát ngoài dự kiến ảnh hưởng thế nào đến người vay, người gửi, người làm công"
+    ],
+    "prerequisites": "Hoàn thành bài Tỷ lệ lạm phát và điều chỉnh các biến số theo giá.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Bạn gửi tiết kiệm 100 triệu đồng với lãi suất danh nghĩa 9%/năm. Nghe thấy lãi 9% là cao, nhưng năm đó giá cả tăng 5%. Hỏi sau một năm số tiền lãi có thật sự mua thêm được 9% hàng hóa không?",
+    "sections": [
+      {
+        "heading": "Lãi suất danh nghĩa và lãi suất thực",
+        "explanation": "Lãi suất danh nghĩa là tỷ lệ phần trăm tăng của số tiền danh nghĩa ghi trên hợp đồng. Lãi suất thực là tỷ lệ phần trăm tăng của sức mua sau khi trừ đi lạm phát. Phương trình Fisher: lãi suất danh nghĩa = lãi suất thực + lạm phát (dạng gần đúng), hay chính xác hơn: (1 + i) = (1 + r)(1 + π) ⇒ r = (1 + i)/(1 + π) − 1. Khi lạm phát vừa phải, lãi suất thực gần bằng lãi suất danh nghĩa trừ lạm phát: r ≈ i − π. Nếu lạm phát lớn hơn lãi suất danh nghĩa thì lãi suất thực âm: người gửi tiền mất sức mua dù nhận lãi danh nghĩa dương. Lãi suất thực đo đúng hơn động cơ tiết kiệm và đầu tư: hộ gia đình quyết định gửi tiền theo lãi suất thực kỳ vọng, doanh nghiệp vay đầu tư cũng tính chi phí vốn thực.",
+        "keyPoints": [
+          "i ≈ r + π; chính xác r = (1 + i)/(1 + π) − 1.",
+          "Lãi suất thực âm khi lạm phát > lãi suất danh nghĩa.",
+          "Quyết định tiết kiệm, đầu tư dựa trên lãi suất thực."
+        ]
+      },
+      {
+        "heading": "Lạm phát phân phối lại thu nhập",
+        "explanation": "Muốn biết lạm phát có lợi cho ai, phải phân biệt lạm phát kỳ vọng (dự kiến) và lạm phát ngoài dự kiến. Khi lạm phát đúng như dự kiến, lãi suất danh nghĩa và hợp đồng lương đã được điều chỉnh nên phần lớn tác động phân phối được trung hòa. Khi lạm phát cao hơn dự kiến: người gửi tiền, người cho vay, người nhận lương danh nghĩa cố định và trợ cấp cố định mất sức mua; người vay nợ dài hạn danh nghĩa (như vay mua nhà lãi suất cố định) trả nợ bằng tiền mất giá nên được lợi tương đối. Ngoài ra lạm phát tạo chi phí: chi phí mòn giày (giữ ít tiền hơn, đi rút nhiều lần), chi phí thực đơn (liên tục công bố giá mới), sai lệch thuế, nhầm lẫn tương đối giá, bất định làm giảm đầu tư. Lạm phát cao phi mã (hyperinflation) gần như phá hủy chức năng tiền. Giảm phát ngoài dự kiến cũng gây hại: nợ thực phình to, giảm đầu tư, thất nghiệp tăng (khi tiền lương khó giảm).",
+        "keyPoints": [
+          "Lạm phát ngoài dự kiến: người đi vay được lợi, người gửi/cho vay chịu thiệt.",
+          "Chi phí lạm phát: mòn giày, thực đơn, thuế, bất định, chuyển dịch phân phối.",
+          "Giảm phát cũng có hại vì làm gánh nặng nợ thực tăng."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Phương trình Fisher",
+        "expression": "Chính xác: 1 + i = (1 + r)(1 + π) ⇒ r = (1 + i)/(1 + π) − 1;  xấp xỉ: r ≈ i − π",
+        "variables": [
+          { "symbol": "i", "meaning": "Lãi suất danh nghĩa (dạng thập phân)" },
+          { "symbol": "r", "meaning": "Lãi suất thực" },
+          { "symbol": "π", "meaning": "Tỷ lệ lạm phát" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Gửi tiết kiệm 100 triệu đồng",
+        "context": "Giả định gửi 100 triệu đồng kỳ hạn 1 năm, lãi suất danh nghĩa i = 9%/năm, lạm phát π = 5%/năm.",
+        "calculation": "Sau 1 năm nhận: 100×(1 + 0,09) = 109 triệu đồng. Giá cả tăng 5% nên quy về sức mua giá đầu năm: 109/1,05 ≈ 103,81 triệu đồng. Sức mua thực tăng thêm 3,81 triệu đồng. Lãi suất thực chính xác = 1,09/1,05 − 1 ≈ 0,0381 = 3,81%. Xấp xỉ: 9% − 5% = 4%. Nếu lạm phát là 12%/năm: r = 1,09/1,12 − 1 ≈ −0,0268 = −2,68%; 109 triệu danh nghĩa quy về sức mua chỉ còn 109/1,12 ≈ 97,32 triệu ⇒ mất khoảng 2,68% sức mua dù lãi danh nghĩa 9%.",
+        "interpretation": "Lãi suất thực phản ánh đúng phần thưởng của việc tiết kiệm. Khi lạm phát vượt lãi suất danh nghĩa, gửi tiết kiệm bị lỗ sức mua. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "real-interest",
+      "question": "Thay đổi lãi suất danh nghĩa và lạm phát: lãi suất thực là bao nhiêu? Khi nào người gửi tiền mất sức mua?",
+      "assumptions": "Số tiền gốc 100 triệu đồng, kỳ hạn 1 năm; lãi và lạm phát tính theo năm (giả định), lãi suất thực tính chính xác theo Fisher.",
+      "config": { "nominalRate": 9, "inflationRate": 5 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Lãi suất danh nghĩa 9%/năm, lạm phát 5%/năm. Lãi suất thực xấp xỉ và chính xác lần lượt là?",
+        "options": ["4% và khoảng 3,81%", "14% và 14%", "5% và 9%", "−4% và −3,81%"],
+        "answerIndex": 0,
+        "explanation": "Xấp xỉ r ≈ i − π = 9% − 5% = 4%. Chính xác r = 1,09/1,05 − 1 ≈ 3,81%."
+      },
+      {
+        "question": "Nếu lạm phát thực tế cao hơn dự kiến, ai được lợi?",
+        "options": ["Người gửi tiền lãi suất cố định", "Người vay nợ dài hạn lãi suất danh nghĩa cố định", "Người nhận lương danh nghĩa cố định", "Người cho vay"],
+        "answerIndex": 1,
+        "explanation": "Người vay trả nợ bằng đồng tiền mất giá hơn dự kiến nên gánh nặng thực giảm; người cho vay/gửi tiền và người nhận lương cố định chịu thiệt."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Lãi suất danh nghĩa 7%/năm, lạm phát 3%/năm. Tính lãi suất thực chính xác và xấp xỉ; nếu gửi 100 triệu đồng thì sau 1 năm sức mua tăng bao nhiêu?",
+        "answer": "Chính xác r = 1,07/1,03 − 1 ≈ 3,88%; xấp xỉ 4%; sức mua tăng thêm khoảng 3,88 triệu đồng (107/1,03 ≈ 103,88 triệu theo giá đầu năm)",
+        "steps": ["Xấp xỉ: 7% − 3% = 4%.", "Chính xác: 1,07/1,03 − 1 = 0,03883 ≈ 3,88%.", "Số tiền danh nghĩa 107 triệu; quy đổi sức mua: 107/1,03 ≈ 103,88 triệu ⇒ lãi thực ≈ 3,88 triệu."]
+      },
+      {
+        "question": "Một người vay 500 triệu đồng mua nhà với lãi suất cố định 8%/năm trong 10 năm. Nếu lạm phát thực tế trung bình là 10%/năm, người này được lợi hay chịu thiệt? Giải thích ngắn.",
+        "answer": "Người vay được lợi tương đối vì lãi suất thực âm (≈ 8% − 10% = −2%): khoản nợ thực và lãi thực giảm theo lạm phát, họ hoàn trả bằng đồng tiền có sức mua thấp hơn dự kiến; người cho vay chịu thiệt",
+        "steps": ["Lãi suất thực xấp xỉ = 8% − 10% = −2%.", "Nợ danh nghĩa cố định nhưng giá trị thực của nó giảm khi giá cả tăng.", "Người đi vay trả bằng tiền mất giá ⇒ được chuyển thu nhập từ người cho vay sang người vay."]
+      }
+    ],
+    "summary": [
+      "Lãi suất thực = (1 + i)/(1 + π) − 1 ≈ i − π; là thước đo phần thưởng thực của tiết kiệm.",
+      "Lạm phát > lãi suất danh nghĩa ⇒ lãi suất thực âm, người gửi mất sức mua.",
+      "Lạm phát ngoài dự kiến chuyển thu nhập từ người cho vay/người nhận lương cố định sang người vay; còn gây chi phí mòn giày, thực đơn, bất định."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 11 (Đo lường chi phí sinh hoạt): lãi suất danh nghĩa và lãi suất thực; điều chỉnh theo lạm phát",
+      "printPages": "14–22",
+      "pdfPages": "15–23",
+      "note": "Số liệu ví dụ là giả định; phần lạm phát ngoài dự kiến phân phối lại tổng hợp theo chuẩn."
+    }
+  },
+  {
+    "id": "macro-3-4",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch03",
+    "title": "Nguyên nhân và tác động của lạm phát",
+    "slug": "nguyen-nhan-tac-dong-cua-lam-phat",
+    "description": "Phân biệt lạm phát do cầu kéo và chi phí đẩy, đánh giá tác động và nhận diện quan niệm sai thường gặp.",
+    "learningObjectives": [
+      "Phân biệt lạm phát do cầu kéo và lạm phát do chi phí đẩy",
+      "Phân biệt thay đổi giá tương đối của một hàng với lạm phát chung",
+      "Nêu tác động của lạm phát đến sức mua, phân phối và hoạt động kinh tế"
+    ],
+    "prerequisites": "Hoàn thành ba bài đầu chương 3.",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Năm nay giá xăng tăng do căng thẳng thế giới, rồi giá vé xe buýt, phí giao hàng cũng tăng theo. Sang năm sau, Nhà nước tăng chi tiêu kích thích kinh tế, người dân mua sắm nhiều hơn, doanh nghiệp cũng tăng giá. Hai đợt lạm phát này có nguyên nhân khác nhau như thế nào?",
+    "sections": [
+      {
+        "heading": "Hai cách giải thích lạm phát ngắn hạn",
+        "explanation": "Lạm phát do cầu kéo xảy ra khi tổng cầu tăng nhanh hơn khả năng sản xuất của nền kinh tế (sản lượng vượt tiềm năng), thường do chính phủ tăng chi tiêu, giảm thuế, ngân hàng trung ương mở rộng tín dụng, hoặc tâm lý lạc quan làm tiêu dùng, đầu tư tăng. Khi mọi người tranh mua trong lúc hàng sản xuất không kịp tăng, giá cả chung bị đẩy lên. Lạm phát do chi phí đẩy xảy ra khi chi phí sản xuất tăng độc lập với tổng cầu: giá nguyên liệu, năng lượng thế giới tăng, tiền lương tăng do đòi hỏi công đoàn, thiên tai làm giảm cung, hoặc tỷ giá giảm làm hàng nhập đắt hơn. Doanh nghiệp tăng giá để bù chi phí, sản lượng có thể giảm và thất nghiệp tăng (hiện tượng đình lạm). Trong dài hạn, lý thuyết số lượng tiền nhấn mạnh tăng trưởng cung tiền quá mức là nguyên nhân duy trì lạm phát cao (sẽ học ở chương 17). Một lần tăng giá của một mặt hàng (giá tương đối thay đổi) chưa phải lạm phát chung nếu mức giá bình quân không tăng liên tục.",
+        "keyPoints": [
+          "Cầu kéo: AD tăng mạnh vượt tiềm năng ⇒ Y và P cùng tăng.",
+          "Chi phí đẩy: AS giảm do chi phí tăng ⇒ P tăng, Y có thể giảm (đình lạm).",
+          "Dài hạn: tăng cung tiền nhanh kéo lạm phát cao; giá một món tăng không đồng nghĩa lạm phát."
+        ]
+      },
+      {
+        "heading": "Tác động của lạm phát và điều cần lưu ý",
+        "explanation": "Lạm phát vừa phải, ổn định và được dự kiến trước thường ít gây hại nghiêm trọng nếu hợp đồng, lương, lãi suất được điều chỉnh; nhiều ngân hàng trung ương nhắm mục tiêu lạm phát thấp và ổn định (khoảng 2–4% tùy nước) vì lạm phát quá thấp có thể dẫn tới giảm phát. Khi lạm phát cao hoặc ngoài dự kiến: sức mua đồng tiền giảm nhanh, thu nhập thực của người làm công ăn lương mà lương không được điều chỉnh bị bào mòn; người tiết kiệm bị thiệt, người vay được lợi; doanh nghiệp khó lập kế hoạch do giá đầu vào biến động, đầu tư dài hạn giảm; chi phí thực đơn và đi tìm giá thấp nhất tăng; hệ thống thuế có thể tính không công bằng khi các mức thuế cố định danh nghĩa. Tuy nhiên không nên quy kết mọi tác hại cho một lạm phát được dự kiến: GDP danh nghĩa tăng nhanh hơn không làm mọi người nghèo đi nếu thu nhập danh nghĩa tăng tương ứng. Lạm phát có lợi cho người đi vay và chính phủ phát hành nợ, nhưng làm giảm lòng tin vào đồng tiền nếu kéo dài.",
+        "keyPoints": [
+          "Lạm phát dự kiến thấp: chi phí nhỏ nếu có điều chỉnh chỉ số.",
+          "Lạm phát cao/ngoài dự kiến: bào mòn sức mua, lương thực, tiết kiệm; tăng bất định.",
+          "Không nên nói “lạm phát làm mọi người nghèo đi”: còn tùy thu nhập danh nghĩa và tài sản nợ."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Giá xăng tăng 20% có phải lạm phát 20%?",
+        "context": "Giả định xăng chiếm 10% trọng số trong giỏ CPI; tất cả mặt hàng khác giá không đổi. Giả sử giá xăng tăng 20%, sau đó giá vé vận tải tăng 8% (chiếm 5% giỏ), các mặt hàng còn lại (85% giỏ) không đổi.",
+        "calculation": "Đợt 1: CPI thay đổi ≈ 0,10×20% = +2% (các mặt hàng khác 0%). Đợt 2: xăng +20% góp 2%; vận tải +8% góp 0,05×8% = 0,4%; phần còn lại 0 ⇒ CPI tăng ≈ 2,4% so với trước. Sau đó nếu tổng cầu tăng kéo lương tăng, chi phí sinh hoạt và nhiều mặt hàng khác cùng tăng trên diện rộng thì lạm phát kéo dài hơn.",
+        "interpretation": "Giá xăng tăng 20% chỉ làm CPI tăng khoảng 2% ngay trước mắt (giá một hàng tăng không đồng nghĩa lạm phát chung 20%). Tác động gián tiếp qua chi phí vận tải và kỳ vọng mới làm lan rộng. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi nguyên nhân sau gây lạm phát chủ yếu do cầu kéo hay chi phí đẩy?",
+      "assumptions": "Phân loại theo cơ chế chính trong ngắn hạn; trong thực tế nhiều nguyên nhân có thể kết hợp (giả định).",
+      "config": {
+        "title": "Cầu kéo hay chi phí đẩy?",
+        "categories": ["Lạm phát do cầu kéo", "Lạm phát do chi phí đẩy"],
+        "items": [
+          { "text": "Chính phủ tăng chi tiêu mạnh và giảm thuế, tổng cầu tăng vượt mức tiềm năng.", "category": 0, "explanation": "Tổng cầu AD dịch phải kéo sản lượng vượt tiềm năng và mức giá tăng ⇒ cầu kéo." },
+          { "text": "Giá dầu thế giới giảm cung do căng thẳng, chi phí vận tải và sản xuất tăng, doanh nghiệp tăng giá.", "category": 1, "explanation": "Chi phí đầu vào tăng làm tổng cung ngắn hạn dịch trái ⇒ chi phí đẩy." },
+          { "text": "Ngân hàng trung ương bơm tiền và hạ lãi suất suốt nhiều quý, tiêu dùng và đầu tư tăng rất nhanh.", "category": 0, "explanation": "Cung tiền và tín dụng mở rộng kích thích tổng cầu ⇒ cầu kéo (trong ngắn hạn)." },
+          { "text": "Hạn hán làm sản lượng lương thực giảm mạnh, giá thực phẩm tăng.", "category": 1, "explanation": "Cung hàng hóa giảm do cú sốc cung bất lợi ⇒ chi phí đẩy." },
+          { "text": "Tỷ giá đồng nội tệ giảm mạnh làm giá nguyên liệu nhập khẩu tăng, đẩy chi phí sản xuất lên.", "category": 1, "explanation": "Hàng nhập đắt hơn ⇒ cú sốc chi phí phía cung ⇒ chi phí đẩy." },
+          { "text": "Tâm lý lạc quan sau khi kinh tế phục hồi làm hộ gia đình và doanh nghiệp đồng loạt tăng chi tiêu.", "category": 0, "explanation": "Tổng cầu tăng do tiêu dùng, đầu tư mạnh lên ⇒ cầu kéo." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Giá xăng tăng 15% trong khi phần lớn hàng hóa, dịch vụ khác không đổi giá. Phát biểu nào đúng?",
+        "options": ["Lạm phát chung chắc chắn tăng 15%", "Đó là thay đổi giá tương đối; CPI chỉ tăng theo trọng số của xăng, chưa chắc là lạm phát chung cao", "Giá cả chung giảm", "CPI không bao giờ chịu ảnh hưởng của giá xăng"],
+        "answerIndex": 1,
+        "explanation": "Lạm phát là thay đổi của mức giá chung; tăng giá một mặt hàng chỉ tác động tới CPI theo quyền số của mặt hàng đó và có thể lan truyền nếu chi phí đẩy rộng."
+      },
+      {
+        "question": "Một cú sốc giá năng lượng thế giới tăng thường tạo ra loại lạm phát nào và có thể kèm hệ quả gì?",
+        "options": ["Cầu kéo và tăng trưởng tăng mạnh", "Chi phí đẩy, sản lượng có thể giảm và thất nghiệp tăng", "Không ảnh hưởng đến sản lượng", "Giảm phát"],
+        "answerIndex": 1,
+        "explanation": "Chi phí đầu vào tăng làm đường tổng cung ngắn hạn dịch trái: giá tăng, sản lượng giảm, thất nghiệp tăng (đình lạm)."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Phân loại nguyên nhân: (a) công chức được tăng lương mạnh do ngân sách tăng chi; (b) giá sắt thép thế giới tăng làm chi phí xây dựng tăng; (c) doanh nghiệp tăng giá vì nhu cầu đặt hàng cuối năm tăng vọt.",
+        "answer": "(a) cầu kéo (tăng chi tiêu công kích tổng cầu); (b) chi phí đẩy (chi phí đầu vào tăng); (c) cầu kéo (tổng cầu tăng)",
+        "steps": ["(a) Chi ngân sách tăng làm AD tăng ⇒ cầu kéo.", "(b) Chi phí đầu vào sản xuất tăng ⇒ AS giảm ⇒ chi phí đẩy.", "(c) Nhu cầu cuối năm tăng vượt cung ⇒ cầu kéo."]
+      },
+      {
+        "question": "Một người nhận lương danh nghĩa cố định 10 triệu đồng/tháng, giữ 50 triệu đồng tiền mặt và đang vay nợ ngân hàng 200 triệu đồng. Nếu lạm phát ngoài dự kiến tăng vọt, người này được lợi hay thiệt ở từng khoản?",
+        "answer": "Thiệt về lương danh nghĩa cố định (sức mua giảm) và tiền mặt (mất giá); được lợi tương đối về khoản nợ 200 triệu vì giá trị thực của nợ giảm",
+        "steps": ["Lương cố định danh nghĩa không được điều chỉnh ⇒ thu nhập thực giảm.", "Tiền mặt giữ không sinh lãi ⇒ sức mua giảm theo lạm phát.", "Nợ danh nghĩa cố định: người vay trả bằng tiền mất giá ⇒ nợ thực giảm, người vay được lợi."]
+      }
+    ],
+    "summary": [
+      "Lạm phát cầu kéo do tổng cầu tăng vượt tiềm năng; chi phí đẩy do chi phí sản xuất tăng làm tổng cung giảm.",
+      "Dài hạn, tăng cung tiền quá mức duy trì lạm phát; một món tăng giá không phải lạm phát chung.",
+      "Lạm phát cao/ngoài dự kiến bào mòn sức mua, lương cố định, tiền gửi; có lợi cho người vay nợ dài hạn; gây bất định cho đầu tư."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 11 (Đo lường chi phí sinh hoạt): chi phí của lạm phát; nguyên nhân cầu kéo – chi phí đẩy tổng hợp theo chuẩn, liên hệ Chương 17 (Tăng trưởng tiền tệ và lạm phát)",
+      "printPages": "14–22",
+      "pdfPages": "15–23",
+      "note": "Phần phân loại cầu kéo – chi phí đẩy và tác động phân phối được biên soạn theo khung nhập môn chuẩn; chương 17 bản trích nằm ở trang in 84–100 (PDF 85–101)."
+    }
+  }
+]

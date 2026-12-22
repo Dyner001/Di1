@@ -1,0 +1,320 @@
+[
+  {
+    "id": "micro-4-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch04",
+    "title": "Co giãn của cầu theo giá",
+    "slug": "co-gian-cau-theo-gia",
+    "description": "Đo mức phản ứng của lượng cầu trước thay đổi giá bằng phương pháp trung điểm và giải thích các yếu tố quyết định độ co giãn.",
+    "learningObjectives": [
+      "Tính độ co giãn của cầu theo giá bằng phương pháp trung điểm",
+      "Phân loại cầu co giãn, không co giãn và co giãn đơn vị",
+      "Nêu các yếu tố làm cầu co giãn hơn hoặc kém co giãn hơn"
+    ],
+    "prerequisites": "Hoàn thành chương Cân bằng thị trường và chính sách giá.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Quán cà phê gần trường tăng giá từ 20 lên 30 nghìn đồng/ly, lượng khách giảm nhưng doanh thu lại không đổi. Trong khi đó, khi giá xăng tăng nhẹ, người dân vẫn phải đổ xăng gần như cũ. Vì sao mức phản ứng của người mua khác nhau giữa các hàng hóa?",
+    "sections": [
+      {
+        "heading": "Khái niệm độ co giãn của cầu theo giá",
+        "explanation": "Độ co giãn của cầu theo giá (Ed) đo phần trăm thay đổi của lượng cầu khi giá thay đổi 1%. Vì quy luật cầu cho quan hệ ngược chiều, Ed thường mang dấu âm; khi phân loại ta dùng giá trị tuyệt đối |Ed|. Phương pháp trung điểm (arc elasticity) lấy trung bình của hai mức giá và hai lượng để kết quả không phụ thuộc chiều đo từ A đến B hay từ B đến A.",
+        "keyPoints": [
+          "|Ed| > 1: cầu co giãn (elastic), lượng phản ứng mạnh hơn giá.",
+          "|Ed| < 1: cầu không co giãn (inelastic), lượng phản ứng yếu hơn giá.",
+          "|Ed| = 1: co giãn đơn vị; |Ed| = 0: cầu hoàn toàn không co giãn.",
+          "Phương pháp trung điểm: chia thay đổi cho giá trị trung bình của hai điểm."
+        ]
+      },
+      {
+        "heading": "Các yếu tố quyết định độ co giãn",
+        "explanation": "Cầu co giãn hơn khi hàng hóa có nhiều hàng thay thế gần gũi, là hàng xa xỉ hoặc chiếm tỷ trọng lớn trong ngân sách, thị trường được định nghĩa hẹp và người mua có nhiều thời gian điều chỉnh. Cầu kém co giãn khi hàng hóa là thiết yếu, ít hàng thay thế, chiếm tỷ trọng nhỏ trong ngân sách và thời gian ngắn hạn.",
+        "keyPoints": [
+          "Thuốc đặc trị, xăng, gạo: cầu thường kém co giãn trong ngắn hạn.",
+          "Trà sữa thương hiệu, vé xem phim cuối tuần: cầu co giãn hơn vì có nhiều lựa chọn thay thế.",
+          "Trong dài hạn, cầu thường co giãn hơn vì người mua kịp thay đổi thói quen."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Độ co giãn của cầu theo giá (phương pháp trung điểm)",
+        "expression": "Ed = [ΔQ / ((Q₁ + Q₂)/2)] ÷ [ΔP / ((P₁ + P₂)/2)]",
+        "variables": [
+          { "symbol": "ΔQ", "meaning": "Q₂ − Q₁, thay đổi lượng cầu" },
+          { "symbol": "ΔP", "meaning": "P₂ − P₁, thay đổi giá" },
+          { "symbol": "P₁, Q₁", "meaning": "Giá và lượng ban đầu" },
+          { "symbol": "P₂, Q₂", "meaning": "Giá và lượng sau thay đổi" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Co giãn của cầu cà phê theo giá",
+        "context": "Giả định Qd = 100 − 2P (P nghìn đồng/ly). Ban đầu P₁ = 20, Q₁ = 60.",
+        "calculation": "Nếu giá giảm còn P₂ = 15 thì Q₂ = 70. ΔQ = 10, trung bình Q = 65 ⇒ %ΔQ = 10/65 ≈ 15,38%. ΔP = −5, trung bình P = 17,5 ⇒ %ΔP = −5/17,5 ≈ −28,57%. Ed = 15,38 / (−28,57) ≈ −0,54 ⇒ |Ed| = 0,54 < 1: cầu không co giãn trong đoạn này. Nếu giá tăng lên P₂ = 45 thì Q₂ = 10. ΔQ = −50, trung bình Q = 35 ⇒ −142,86%; ΔP = 25, trung bình P = 32,5 ⇒ 76,92%. Ed = −142,86/76,92 ≈ −1,86 ⇒ |Ed| = 1,86 > 1: cầu co giãn ở vùng giá cao.",
+        "interpretation": "Cùng một đường cầu tuyến tính, độ co giãn khác nhau ở các đoạn khác nhau: vùng giá thấp thường kém co giãn, vùng giá cao co giãn hơn. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "elasticity",
+      "question": "Thay đổi giá mới P₂ so với mốc P₁ = 20: độ co giãn trung điểm thuộc loại nào và doanh thu thay đổi ra sao?",
+      "assumptions": "Hàm cầu Qd = 100 − 2P (giả định), giá mốc P₁ = 20 nghìn đồng, Q₁ = 60 ly."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Nếu giá tăng 10% làm lượng cầu giảm 20% (tính theo phần trăm thay đổi thông thường), cầu thuộc loại nào?",
+        "options": ["Co giãn đơn vị", "Kém co giãn", "Co giãn", "Hoàn toàn không co giãn"],
+        "answerIndex": 2,
+        "explanation": "|Ed| = 20%/10% = 2 > 1 nên cầu co giãn: người mua phản ứng mạnh hơn mức thay đổi giá."
+      },
+      {
+        "question": "Hàng hóa nào sau đây có cầu kém co giãn theo giá nhất trong ngắn hạn?",
+        "options": ["Vé xem phim cuối tuần", "Trà sữa thương hiệu", "Thuốc đặc trị tiểu đường", "Áo thời trang mùa hè"],
+        "answerIndex": 2,
+        "explanation": "Thuốc đặc trị là hàng thiết yếu, ít hàng thay thế nên người bệnh khó giảm mua khi giá tăng."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một cửa hàng giảm giá áo từ 200 nghìn xuống 150 nghìn đồng, lượng bán tăng từ 40 lên 60 chiếc. Tính Ed bằng phương pháp trung điểm.",
+        "answer": "Ed ≈ −1,4 (cầu co giãn)",
+        "steps": ["ΔQ = 20; Q trung bình = (40 + 60)/2 = 50 ⇒ %ΔQ = 20/50 = 40%.", "ΔP = −50; P trung bình = 175 ⇒ %ΔP = −50/175 ≈ −28,57%.", "Ed = 40 / (−28,57) ≈ −1,4 ⇒ |Ed| = 1,4 > 1."]
+      },
+      {
+        "question": "Vì sao cầu xăng thường kém co giãn hơn trong ngắn hạn so với dài hạn?",
+        "answer": "Vì ngắn hạn người dân chưa kịp đổi xe, đổi tuyến đường hay nơi ở; dài hạn họ có thể chuyển sang xe điện, xe buýt hoặc nhà gần nơi làm việc nên lượng cầu phản ứng mạnh hơn",
+        "steps": ["Ngắn hạn: thói quen và hạ tầng chưa đổi kịp ⇒ ít lựa chọn thay thế.", "Dài hạn: có thời gian đầu tư, thay đổi lối sống ⇒ nhiều lựa chọn thay thế hơn.", "Do đó |Ed| dài hạn thường lớn hơn |Ed| ngắn hạn."]
+      }
+    ],
+    "summary": [
+      "Ed đo phản ứng phần trăm của lượng cầu trước thay đổi 1% của giá.",
+      "Phương pháp trung điểm cho kết quả nhất quán không phụ thuộc chiều di chuyển.",
+      "Cầu co giãn hơn khi có nhiều hàng thay thế, là hàng xa xỉ và có nhiều thời gian điều chỉnh."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.4.1 Co giãn của cầu theo giá",
+      "printPages": "80–89",
+      "pdfPages": "82–91",
+      "note": "Công thức trung điểm được trình bày theo chuẩn nhập môn; số liệu là giả định."
+    }
+  },
+  {
+    "id": "micro-4-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch04",
+    "title": "Co giãn của cung, co giãn thu nhập và co giãn chéo",
+    "slug": "co-gian-cung-thu-nhap-cheo",
+    "description": "Áp dụng độ co giãn để phân loại hàng hóa thông thường, hàng thấp, hàng thay thế và hàng bổ sung.",
+    "learningObjectives": [
+      "Phân biệt co giãn của cung theo giá, co giãn của cầu theo thu nhập và co giãn chéo",
+      "Phân loại hàng hóa dựa trên dấu và độ lớn của các hệ số co giãn",
+      "Giải thích ý nghĩa kinh doanh của từng loại co giãn"
+    ],
+    "prerequisites": "Hoàn thành bài Co giãn của cầu theo giá.",
+    "estimatedMinutes": 14,
+    "difficulty": "Trung bình",
+    "scenario": "Khi thu nhập tăng, sinh viên mua nhiều trà sữa hơn nhưng lại bớt mì gói. Khi giá trà sữa tăng, quán cà phê bên cạnh đông khách hơn. Còn nông dân trồng cà phê thì cần vài mùa vụ mới tăng được sản lượng khi giá cà phê tăng. Mỗi hiện tượng ứng với một loại co giãn khác nhau.",
+    "sections": [
+      {
+        "heading": "Ba loại co giãn cần phân biệt",
+        "explanation": "Co giãn của cung theo giá đo phản ứng của lượng cung khi giá hàng hóa thay đổi. Co giãn của cầu theo thu nhập đo phản ứng của lượng cầu khi thu nhập người tiêu dùng thay đổi. Co giãn chéo của cầu đo phản ứng của lượng cầu hàng X khi giá hàng Y thay đổi. Mỗi loại dùng đúng cặp biến của nó; không lẫn giá hàng này với thu nhập hay giá hàng khác.",
+        "keyPoints": [
+          "Es = %ΔQs / %ΔP: luôn dương theo quy luật cung, thường nhỏ trong ngắn hạn.",
+          "Ey = %ΔQ / %ΔI: dương với hàng thông thường (lớn hơn 1 là hàng xa xỉ), âm với hàng thấp.",
+          "Exy = %ΔQx / %ΔPy: dương với hàng thay thế, âm với hàng bổ sung."
+        ]
+      },
+      {
+        "heading": "Đọc dấu và độ lớn",
+        "explanation": "Với co giãn thu nhập, hàng thông thường thiết yếu có 0 < Ey < 1 vì thu nhập tăng 10% chỉ kéo cầu tăng ít hơn 10%; hàng xa xỉ có Ey > 1; hàng thấp có Ey < 0 vì thu nhập tăng lại làm giảm cầu. Với co giãn chéo, hai hàng thay thế có Exy > 0 (giá trà sữa tăng đẩy người mua sang cà phê), còn hai hàng bổ sung có Exy < 0 (giá điện thoại tăng làm cầu ốp lưng giảm).",
+        "keyPoints": [
+          "Nhìn dấu trước, rồi mới xét độ lớn.",
+          "Co giãn cung ngắn hạn nhỏ hơn dài hạn vì nhà máy, đất đai cần thời gian điều chỉnh.",
+          "Co giãn chéo bằng 0 gần như không liên quan trong tiêu dùng."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Co giãn của cung theo giá",
+        "expression": "Es = (%ΔQs) / (%ΔP)",
+        "variables": [
+          { "symbol": "Es", "meaning": "Độ co giãn của cung theo giá" },
+          { "symbol": "%ΔQs", "meaning": "Phần trăm thay đổi lượng cung" },
+          { "symbol": "%ΔP", "meaning": "Phần trăm thay đổi giá" }
+        ]
+      },
+      {
+        "name": "Co giãn của cầu theo thu nhập và co giãn chéo",
+        "expression": "Ey = (%ΔQ) / (%ΔI);  Exy = (%ΔQx) / (%ΔPy)",
+        "variables": [
+          { "symbol": "I", "meaning": "Thu nhập của người tiêu dùng" },
+          { "symbol": "Qx, Py", "meaning": "Lượng cầu hàng X và giá hàng Y" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Phân loại hàng hóa từ hệ số co giãn",
+        "context": "Một nghiên cứu giả định ước lượng trong ngắn hạn: thu nhập tăng 10% làm cầu thịt bò tăng 15%, cầu trà sữa tăng 20%, cầu mì gói giảm 8%. Giá trà sữa tăng 10% làm cầu cà phê tăng 4%. Giá cà phê tăng 10% làm lượng cung cà phê tăng 5% trong ngắn hạn và 15% trong dài hạn.",
+        "calculation": "Thịt bò: Ey = 15/10 = 1,5 > 1 ⇒ hàng xa xỉ. Trà sữa: Ey = 20/10 = 2 ⇒ hàng xa xỉ. Mì gói: Ey = −8/10 = −0,8 < 0 ⇒ hàng thấp. Co giãn chéo giữa cà phê và trà sữa: Exy = 4/10 = 0,4 > 0 ⇒ hàng thay thế. Co giãn cung cà phê: Es ngắn hạn = 5/10 = 0,5 (kém co giãn); dài hạn = 15/10 = 1,5 (co giãn).",
+        "interpretation": "Cùng một mức thay đổi giá, cung dài hạn phản ứng mạnh hơn cung ngắn hạn. Số liệu minh họa là giả định để luyện cách đọc hệ số."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi tình huống dùng loại co giãn nào?",
+      "assumptions": "Các hệ số là giả định phục vụ học tập; chú ý loại biến thay đổi ở mẫu số.",
+      "config": {
+        "title": "Phân loại loại co giãn",
+        "categories": ["Co giãn của cung theo giá", "Co giãn của cầu theo thu nhập", "Co giãn chéo của cầu"],
+        "items": [
+          { "text": "Giá cà phê tăng 10%, nông dân tăng lượng cung cà phê 5% trong ngắn hạn.", "category": 0, "explanation": "Biến thay đổi là giá của chính cà phê và biến phản ứng là lượng cung cà phê ⇒ Es = 0,5." },
+          { "text": "Thu nhập tăng 10%, người dân mua nhiều thịt bò hơn 15%.", "category": 1, "explanation": "Mẫu số là thu nhập, tử số là lượng cầu thịt bò ⇒ Ey = 1,5, hàng xa xỉ." },
+          { "text": "Giá trà sữa tăng 10%, lượng cầu cà phê tăng 4%.", "category": 2, "explanation": "Giá một hàng (trà sữa) tác động đến lượng cầu hàng khác (cà phê) ⇒ co giãn chéo Exy = +0,4, hai hàng thay thế." },
+          { "text": "Thu nhập giảm 5%, sinh viên mua mì gói nhiều hơn 8%.", "category": 1, "explanation": "Ey = +8/(−5) = −1,6 < 0 ⇒ mì gói là hàng thấp." },
+          { "text": "Giá xăng tăng 10%, nhu cầu mua xe máy điện tăng 6%.", "category": 2, "explanation": "Giá xăng thay đổi ảnh hưởng đến cầu xe máy điện ⇒ co giãn chéo dương, hai hàng thay thế." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Hệ số co giãn của cầu theo thu nhập âm (Ey < 0) cho biết hàng hóa đó là gì?",
+        "options": ["Hàng xa xỉ", "Hàng thông thường thiết yếu", "Hàng thấp (inferior)", "Hàng bổ sung"],
+        "answerIndex": 2,
+        "explanation": "Ey âm nghĩa là thu nhập tăng thì cầu giảm (hoặc ngược lại), đặc trưng của hàng thấp như mì gói khi thu nhập còn thấp."
+      },
+      {
+        "question": "Giá điện thoại thông minh tăng kéo theo lượng mua ốp lưng giảm sút. Hai hàng hóa này là gì và hệ số co giãn chéo có dấu nào?",
+        "options": ["Hàng thay thế, Exy > 0", "Hàng bổ sung, Exy < 0", "Hàng thay thế, Exy < 0", "Không liên quan, Exy = 0"],
+        "answerIndex": 1,
+        "explanation": "Điện thoại và ốp lưng được dùng cùng nhau nên là hàng bổ sung; giá điện thoại tăng làm cầu ốp lưng giảm nên Exy âm."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giá một loại nước ngọt tăng 20% làm lượng cầu nước ngọt giảm 10%. Tính độ co giãn của cầu theo giá và cho biết cầu co giãn hay kém co giãn.",
+        "answer": "Ed = −0,5; |Ed| = 0,5 < 1 nên cầu kém co giãn",
+        "steps": ["Ed = %ΔQ / %ΔP = (−10%) / 20% = −0,5.", "Giá trị tuyệt đối 0,5 nhỏ hơn 1.", "Vậy cầu kém co giãn trong khoảng giá này."]
+      },
+      {
+        "question": "Thu nhập của hộ gia đình tăng 8%, lượng mua thịt lợn tăng 4%, lượng mua vé du lịch tăng 12%. Phân loại hai hàng hóa theo co giãn thu nhập.",
+        "answer": "Thịt lợn: hàng thông thường thiết yếu (Ey = 0,5); vé du lịch: hàng xa xỉ (Ey = 1,5)",
+        "steps": ["Thịt lợn: Ey = 4/8 = 0,5, nằm giữa 0 và 1.", "Vé du lịch: Ey = 12/8 = 1,5 > 1.", "Kết luận: thịt lợn thiết yếu, du lịch xa xỉ."]
+      }
+    ],
+    "summary": [
+      "Co giãn cung theo giá luôn dương và thường nhỏ hơn trong ngắn hạn.",
+      "Co giãn thu nhập phân loại hàng thấp (Ey < 0), thiết yếu (0 < Ey < 1), xa xỉ (Ey > 1).",
+      "Co giãn chéo dương là hàng thay thế, âm là hàng bổ sung."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.4.1 và 2.4.2",
+      "printPages": "80–92",
+      "pdfPages": "82–94",
+      "note": "Phần co giãn thu nhập và co giãn chéo được trình bày theo chuẩn nhập môn; số liệu là giả định."
+    }
+  },
+  {
+    "id": "micro-4-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch04",
+    "title": "Co giãn, tổng doanh thu và chiến lược giá",
+    "slug": "co-gian-tong-doanh-thu-chien-luoc-gia",
+    "description": "Dùng độ co giãn để dự đoán doanh thu khi thay đổi giá và giải thích vì sao doanh thu đạt cực đại tại mức giá co giãn đơn vị.",
+    "learningObjectives": [
+      "Tính tổng doanh thu và nhận xét chiều biến động của nó theo độ co giãn",
+      "Liên hệ co giãn với quyết định tăng hoặc giảm giá",
+      "Xác định mức giá làm doanh thu lớn nhất trong mô hình tuyến tính đơn giản"
+    ],
+    "prerequisites": "Hoàn thành hai bài đầu chương 4.",
+    "estimatedMinutes": 14,
+    "difficulty": "Trung bình",
+    "scenario": "Một quán trà sữa đang bán 20 nghìn đồng/ly, bán được 60 ly mỗi ngày. Quán thử tăng lên 25 nghìn đồng thì bán 50 ly, doanh thu tăng lên. Tăng tiếp lên 30 nghìn đồng thì bán 40 ly, doanh thu lại quay về mức cũ. Vì sao tăng giá lúc đầu có lợi nhưng sau đó lại thôi có lợi?",
+    "sections": [
+      {
+        "heading": "Quan hệ giữa co giãn và tổng doanh thu",
+        "explanation": "Tổng doanh thu TR = P × Q. Khi giá tăng, hiệu ứng giá làm TR tăng, còn hiệu ứng lượng làm TR giảm. Bên nào thắng phụ thuộc độ co giãn: nếu cầu không co giãn (|Ed| < 1), lượng giảm ít hơn giá tăng nên TR tăng khi tăng giá; nếu cầu co giãn (|Ed| > 1), lượng giảm mạnh nên TR giảm khi tăng giá; nếu |Ed| = 1, TR không đổi và thường đạt cực đại tại điểm này với đường cầu tuyến tính.",
+        "keyPoints": [
+          "Cầu không co giãn: tăng giá làm TR tăng, giảm giá làm TR giảm.",
+          "Cầu co giãn: tăng giá làm TR giảm, giảm giá làm TR tăng.",
+          "Co giãn đơn vị: TR đạt cực đại (với đường cầu tuyến tính, tại trung điểm đường cầu)."
+        ]
+      },
+      {
+        "heading": "Ứng dụng trong kinh doanh",
+        "explanation": "Doanh nghiệp ước lượng độ co giãn của khách hàng mình để chọn chiến lược giá. Quán ăn gần trường có nhiều quán thay thế thường co giãn hơn, nên giảm giá nhẹ hoặc khuyến mãi có thể mở rộng doanh thu. Ngược lại, dịch vụ thiết yếu ít thay thế có cầu kém co giãn hơn, nên tăng giá nhẹ có thể tăng doanh thu nhưng cần cân nhắc phản ứng xã hội và dài hạn.",
+        "keyPoints": [
+          "Không kết luận “tăng giá luôn tốt” hay “giảm giá luôn tốt” nếu chưa biết độ co giãn.",
+          "Doanh thu cực đại không đồng nghĩa lợi nhuận cực đại vì còn chi phí.",
+          "Các doanh nghiệp có thể phân khúc khách hàng theo mức co giãn khác nhau."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tổng doanh thu",
+        "expression": "TR = P × Q(P)",
+        "variables": [
+          { "symbol": "TR", "meaning": "Tổng doanh thu" },
+          { "symbol": "P", "meaning": "Giá bán" },
+          { "symbol": "Q(P)", "meaning": "Lượng cầu tại mức giá P" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Doanh thu trà sữa theo các mức giá",
+        "context": "Giả định Qd = 100 − 2P (P nghìn đồng, Q ly/ngày).",
+        "calculation": "P = 15: Q = 70, TR = 1.050 nghìn đồng. P = 20: Q = 60, TR = 1.200. P = 25: Q = 50, TR = 1.250 (cao nhất trong bảng). P = 30: Q = 40, TR = 1.200. P = 45: Q = 10, TR = 450. Từ P = 20 lên 25: |Ed| trung điểm = 0,82 < 1 nên TR tăng 1.200 → 1.250. Từ P = 25 lên 30: |Ed| trung điểm = 1,22 > 1 nên TR giảm 1.250 → 1.200. Tại P = 25, Q = 50: trung điểm giữa (20; 60) và (30; 40) cho |Ed| = 1.",
+        "interpretation": "Doanh thu tối đa 1.250 nghìn đồng/ngày tại P = 25 nghìn đồng, nơi cầu co giãn đơn vị. Đây là doanh thu, chưa trừ chi phí; số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "elasticity",
+      "question": "Kéo giá mới P₂: so sánh |Ed| và tổng doanh thu TR₂ với mốc ban đầu P₁ = 20, TR₁ = 1.200 nghìn đồng.",
+      "assumptions": "Hàm cầu Qd = 100 − 2P (giả định); doanh thu tính bằng nghìn đồng/ngày, chưa xét chi phí."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Nếu cầu kém co giãn (|Ed| < 1), doanh nghiệp tăng giá sẽ làm tổng doanh thu thế nào?",
+        "options": ["Tăng", "Giảm", "Không đổi", "Giảm về 0"],
+        "answerIndex": 0,
+        "explanation": "Lượng cầu giảm ít hơn theo phần trăm so với giá tăng, nên P×Q tăng lên."
+      },
+      {
+        "question": "Với Qd = 100 − 2P, mức giá nào sau đây làm tổng doanh thu lớn nhất?",
+        "options": ["P = 20", "P = 25", "P = 30", "P = 40"],
+        "answerIndex": 1,
+        "explanation": "TR = P(100 − 2P): tại P = 25, TR = 25×50 = 1.250; P = 20 và 30 đều cho 1.200; P = 40 cho 800. Điểm giữa đường cầu cho |Ed| = 1 và TR cực đại."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giả định Qd = 120 − 2P. Tính TR tại P = 10; 20; 30; 40 và cho biết mức giá nào tối đa hóa doanh thu.",
+        "answer": "TR lần lượt 1.000; 1.600; 1.800; 1.600 — tối đa tại P = 30, Q = 60",
+        "steps": ["P = 10: Q = 100, TR = 1.000.", "P = 20: Q = 80, TR = 1.600.", "P = 30: Q = 60, TR = 1.800.", "P = 40: Q = 40, TR = 1.600.", "Doanh thu lớn nhất tại P = 30 (trung điểm của P từ 0 đến 60)."]
+      },
+      {
+        "question": "Một rạp chiếu phim ước lượng cầu co giãn |Ed| = 1,8. Rạp đang cân nhắc tăng giá vé 10%. Doanh thu vé kỳ vọng thay đổi thế nào (giả định độ co giãn không đổi)?",
+        "answer": "Doanh thu giảm khoảng 8%",
+        "steps": ["%ΔQ ≈ Ed × %ΔP = −1,8 × 10% = −18%.", "ΔTR/TR xấp xỉ %ΔP + %ΔQ = 10% − 18% = −8% (xấp xỉ khi thay đổi nhỏ; chính xác hơn: 1,1×0,82 − 1 = −9,8%).", "Vì cầu co giãn nên tăng giá làm doanh thu giảm."]
+      }
+    ],
+    "summary": [
+      "Quan hệ giữa giá và tổng doanh thu phụ thuộc độ co giãn của cầu.",
+      "Cầu kém co giãn: tăng giá tăng doanh thu; cầu co giãn: tăng giá giảm doanh thu.",
+      "Với đường cầu tuyến tính, doanh thu lớn nhất tại điểm co giãn đơn vị, chưa xét chi phí."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.4.1 (ý nghĩa của độ co giãn với doanh thu)",
+      "printPages": "80–89",
+      "pdfPages": "82–91",
+      "note": "Ví dụ số liệu là giả định; phần chiến lược giá được diễn giải thêm cho gần gũi."
+    }
+  }
+]

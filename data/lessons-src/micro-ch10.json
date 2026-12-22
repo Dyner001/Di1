@@ -1,0 +1,321 @@
+[
+  {
+    "id": "micro-10-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch10",
+    "title": "Cầu về lao động và sản phẩm doanh thu cận biên",
+    "slug": "cau-ve-lao-dong-san-pham-doanh-thu-can-bien",
+    "description": "Giải thích cầu lao động là cầu thứ phát dựa trên sản phẩm doanh thu cận biên MRP = P × MP.",
+    "learningObjectives": [
+      "Giải thích cầu lao động phụ thuộc vào năng suất và giá sản phẩm đầu ra",
+      "Tính sản phẩm doanh thu cận biên MRP = P × MP",
+      "Xác định số lao động doanh nghiệp thuê theo nguyên tắc MRP = tiền lương"
+    ],
+    "prerequisites": "Hoàn thành chương Sản xuất và chi phí, chương Cạnh tranh hoàn hảo.",
+    "estimatedMinutes": 14,
+    "difficulty": "Trung bình",
+    "scenario": "Chủ quán cà phê thuê thêm nhân viên pha chế với lương 100 nghìn đồng/giờ. Người thứ nhất giúp bán thêm nhiều ly, đến người thứ năm doanh thu tăng thêm vừa đủ trả lương, người thứ sáu thì không đáng thuê nữa. Chủ quán dựa vào đâu để biết nên thuê bao nhiêu người?",
+    "sections": [
+      {
+        "heading": "Cầu lao động là cầu thứ phát",
+        "explanation": "Doanh nghiệp không thuê lao động vì bản thân lao động mà vì lao động tạo ra sản phẩm bán được. Vì vậy cầu về lao động là cầu thứ phát (cầu dẫn xuất) từ cầu về sản phẩm đầu ra. Sản phẩm cận biên của lao động MP_L là sản lượng tăng thêm khi thuê thêm một đơn vị lao động. Khi bán trên thị trường cạnh tranh với giá P cho trước, sản phẩm doanh thu cận biên của lao động là MRP_L = P × MP_L: doanh thu tăng thêm khi thuê thêm một lao động. Đường MRP là đường cầu lao động của doanh nghiệp. Vì MP_L giảm dần trong ngắn hạn nên MRP có xu hướng dốc xuống, thấp hơn khi giá sản phẩm giảm hoặc công nghệ làm năng suất giảm.",
+        "keyPoints": [
+          "Cầu lao động là cầu dẫn xuất từ cầu sản phẩm.",
+          "MRP_L = P × MP_L (với hãng cạnh tranh).",
+          "Đường MRP dốc xuống là đường cầu lao động; dịch chuyển khi P hoặc MP thay đổi."
+        ]
+      },
+      {
+        "heading": "Nguyên tắc thuê lao động",
+        "explanation": "Doanh nghiệp tối đa hóa lợi nhuận thuê thêm lao động miễn là doanh thu tăng thêm lớn hơn hoặc bằng chi phí lao động tăng thêm. Khi thị trường lao động cạnh tranh, chi phí lao động cận biên bằng tiền lương thị trường W. Điều kiện tối ưu là MRP_L = W. Nếu MRP_L > W, thuê thêm làm tăng lợi nhuận; nếu MRP_L < W, giảm bớt lao động sẽ tốt hơn. Tiền lương tăng sẽ dẫn doanh nghiệp thuê ít lao động hơn; giá sản phẩm hoặc năng suất tăng làm cầu lao động tăng.",
+        "keyPoints": [
+          "Thuê lao động đến khi MRP_L = W.",
+          "MRP_L > W ⇒ thuê thêm; MRP_L < W ⇒ cắt giảm.",
+          "Nhân tố làm dịch chuyển cầu lao động: giá đầu ra, năng suất, công nghệ, giá yếu tố thay thế."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Sản phẩm doanh thu cận biên",
+        "expression": "MRP_L = P × MP_L;  điều kiện thuê: MRP_L = W",
+        "variables": [
+          { "symbol": "MRP_L", "meaning": "Doanh thu tăng thêm khi thêm một lao động" },
+          { "symbol": "P", "meaning": "Giá bán sản phẩm (đồng/ly)" },
+          { "symbol": "MP_L", "meaning": "Sản phẩm cận biên của lao động (ly/giờ)" },
+          { "symbol": "W", "meaning": "Tiền lương (đồng/giờ)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Thuê nhân viên cho quán cà phê",
+        "context": "Giả định giá mỗi ly cà phê là 50 nghìn đồng (P = 50), tiền lương thị trường W = 100 nghìn đồng/giờ. Sản phẩm cận biên của từng nhân viên (ly/giờ) là giả định: người 1: 7; người 2: 6; người 3: 5; người 4: 4; người 5: 3; người 6: 2.",
+        "calculation": "MRP_L = 50 × MP: người 1: 350; người 2: 300; người 3: 250; người 4: 200; người 5: 150; người 6: 100 (nghìn đồng/giờ). Vì hiện có 5 nhân viên với MRP từ 350 đến 150 đều > W = 100, nên thuê 5 người. So sánh người thứ 5: MRP = 150 > W = 100 ⇒ thuê thêm làm lợi nhuận hoạt động tăng 50 nghìn đồng/giờ. Nếu thuê người thứ 6: MRP = 100 = W nên không lỗ cũng không lời (điểm dừng). Nếu giá cà phê giảm còn 30 nghìn đồng/ly: MRP người 5 = 30×3 = 90 < W = 100 ⇒ chỉ thuê 4 người (MRP người 4 = 120 > 100).",
+        "interpretation": "Quán thuê đến khi MRP bằng lương; giá cà phê giảm làm MRP giảm và cầu lao động giảm. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "labor-market",
+      "question": "Thay đổi tiền lương W: lượng lao động doanh nghiệp muốn thuê (cầu lao động) và lượng người muốn làm (cung lao động) thay đổi thế nào?",
+      "assumptions": "Thị trường lao động cạnh tranh với cầu L_d = 100 − 2W và cung L_s = 20 + 2W (giả định), W tính bằng nghìn đồng/giờ.",
+      "config": { "wage": 20 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với hãng bán sản phẩm trên thị trường cạnh tranh, MRP của một lao động bằng gì?",
+        "options": ["P × MP_L", "P + MP_L", "W × L", "P/Q"],
+        "answerIndex": 0,
+        "explanation": "Doanh thu tăng thêm = giá bán × sản lượng tăng thêm = P × MP_L. Đây là lý do đường MRP là cầu lao động."
+      },
+      {
+        "question": "Nếu MRP của lao động cuối cùng lớn hơn tiền lương thị trường thì doanh nghiệp nên làm gì?",
+        "options": ["Giảm lao động vì đang lỗ", "Thuê thêm vì doanh thu tăng thêm lớn hơn chi phí tăng thêm", "Giữ nguyên vì đã tối ưu", "Tăng giá sản phẩm"],
+        "answerIndex": 1,
+        "explanation": "MRP > W nghĩa là lao động đó mang vào nhiều hơn chi phí, thuê thêm làm tăng lợi nhuận cho đến khi MRP = W."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một xưởng bánh có giá sản phẩm 20 nghìn đồng/cái, tiền lương 80 nghìn đồng/giờ. Các lao động có MP lần lượt: người 1: 8; người 2: 6; người 3: 4; người 4: 2 (cái/giờ). Xưởng nên thuê bao nhiêu người?",
+        "answer": "Thuê 3 người (MRP lần lượt 160, 120, 80; người thứ 4 có MRP = 40 < 80)",
+        "steps": ["MRP người 1 = 20×8 = 160 > 80 ⇒ thuê.", "Người 2: 20×6 = 120 > 80 ⇒ thuê.", "Người 3: 20×4 = 80 = 80 ⇒ thuê (vừa đủ trả lương).", "Người 4: 20×2 = 40 < 80 ⇒ không thuê."]
+      },
+      {
+        "question": "Giải thích vì sao khi giá điện thoại giảm, nhu cầu tuyển công nhân của nhà máy điện thoại có thể giảm.",
+        "answer": "Giá sản phẩm giảm làm MRP = P×MP giảm; đường cầu lao động dịch sang trái nên ở cùng mức lương doanh nghiệp thuê ít lao động hơn",
+        "steps": ["Cầu lao động là cầu dẫn xuất từ sản phẩm đầu ra.", "Giá P giảm cùng MP ⇒ MRP giảm.", "Tại mức lương W không đổi, MRP = W xảy ra ở số lao động ít hơn."]
+      }
+    ],
+    "summary": [
+      "Doanh nghiệp thuê lao động vì lao động tạo ra doanh thu; cầu lao động là cầu thứ phát.",
+      "MRP_L = P × MP_L là đường cầu lao động của hãng cạnh tranh.",
+      "Thuê tối ưu tại MRP_L = W; giá sản phẩm hoặc năng suất tăng làm cầu lao động tăng."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 7, mục 7.2 Cầu về yếu tố sản xuất; Chương 8, mục 8.1 Cầu về lao động",
+      "printPages": "236–252, 274–282",
+      "pdfPages": "238–254, 276–284",
+      "note": "Bảng năng suất và số liệu là giả định."
+    }
+  },
+  {
+    "id": "micro-10-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch10",
+    "title": "Cung lao động, tiền lương và cân bằng thị trường lao động",
+    "slug": "cung-lao-dong-tien-luong-can-bang",
+    "description": "Phân tích cung lao động, xác định tiền lương cân bằng và hệ quả của tiền lương tối thiểu.",
+    "learningObjectives": [
+      "Giải thích quyết định cung lao động cá nhân và độ co giãn của cung lao động",
+      "Xác định tiền lương và số lượng lao động cân bằng",
+      "Phân tích tác động của tiền lương tối thiểu và lợi thế cạnh tranh",
+      "Phân biệt lương danh nghĩa và lương thực tế"
+    ],
+    "prerequisites": "Hoàn thành bài Cầu về lao động và sản phẩm doanh thu cận biên.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Mùa thu hoạch cà phê ở Tây Nguyên, nhiều nông hộ cùng cần nhân công hái quả nên tiền lương ngày tăng vọt. Ở thành phố, sinh viên có thể chọn đi làm thêm hoặc dành thời gian học, nên cung lao động phụ thuộc vào mức lương. Vì sao tiền lương được xác định trên thị trường lao động?",
+    "sections": [
+      {
+        "heading": "Cung lao động",
+        "explanation": "Cung lao động là tổng thời gian người lao động sẵn lòng làm việc tại mỗi mức lương. Quyết định cá nhân là đánh đổi giữa thu nhập từ làm việc và thời gian nghỉ ngơi, học tập, việc nhà. Khi tiền lương tăng, thông thường người lao động muốn làm nhiều hơn (hiệu ứng thay thế: nghỉ ngơi đắt hơn), nên đường cung lao động dốc lên. Tuy nhiên khi thu nhập đã cao, hiệu ứng thu nhập có thể chi phối làm người lao động chọn nghỉ nhiều hơn, nên đường cung lao động cá nhân có thể uốn cong về phía sau ở mức lương rất cao; đường cung của cả thị trường vẫn dốc lên. Cung lao động ít co giãn trong ngắn hạn vì người lao động khó đổi nghề, và co giãn hơn trong dài hạn do di cư, đào tạo, thay đổi tuổi nghỉ hưu. Cung lao động dịch chuyển khi dân số, tham gia lao động của phụ nữ/người lớn tuổi, chính sách thuế, trợ cấp thất nghiệp hoặc điều kiện làm việc thay đổi.",
+        "keyPoints": [
+          "Cung lao động dốc lên do lương cao khuyến khích làm nhiều hơn.",
+          "Cung cá nhân có thể cong về sau ở lương rất cao; cung thị trường dốc lên.",
+          "Cung ít co giãn ngắn hạn, co giãn hơn dài hạn; dịch chuyển khi dân số, chính sách thay đổi."
+        ]
+      },
+      {
+        "heading": "Cân bằng thị trường lao động và tiền lương tối thiểu",
+        "explanation": "Cân bằng thị trường lao động đạt khi cầu lao động bằng cung lao động, xác định tiền lương cân bằng W* và lượng lao động L*. Khi tiền lương cao hơn W*, cung vượt cầu (nhiều người muốn làm hơn số việc) tạo ra thất nghiệp tạm thời hoặc dư lao động. Khi tiền lương dưới W*, cầu vượt cung tạo thiếu hụt lao động (nhiều doanh nghiệp tranh người). Tiền lương tối thiểu là mức sàn pháp lý: nếu đặt cao hơn W* sẽ làm tăng cung lao động, giảm cầu, tạo thất nghiệp; nếu thấp hơn hoặc bằng W* thì không ràng buộc. Tiền lương tối thiểu giúp người lao động đang có việc thu nhập cao hơn nhưng có thể làm khó người mới, thanh niên, lao động chưa có kinh nghiệm tìm việc. Tiền lương thực tế điều chỉnh lương danh nghĩa theo lạm phát, phản ánh sức mua thực." 
+        ,"keyPoints": [
+          "Cân bằng lao động tại L_d = L_s ⇒ W*, L*.",
+          "Lương tối thiểu trên W* ⇒ dư cung lao động (thất nghiệp).",
+          "Lương danh nghĩa là con số; lương thực tế phản ánh sức mua."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Cầu, cung và cân bằng lao động (ví dụ)",
+        "expression": "L_d = 100 − 2W;  L_s = 20 + 2W;  cân bằng: L_d = L_s",
+        "variables": [
+          { "symbol": "W", "meaning": "Tiền lương (nghìn đồng/giờ)" },
+          { "symbol": "L_d, L_s", "meaning": "Lượng cầu, lượng cung lao động (nghìn giờ/ngày)" }
+        ]
+      },
+      {
+        "name": "Lương thực tế (xấp xỉ)",
+        "expression": "Lương thực tế ≈ Lương danh nghĩa / Chỉ số giá × 100",
+        "variables": [
+          { "symbol": "Chỉ số giá", "meaning": "CPI hoặc chỉ số giảm phát của cùng kỳ gốc" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Thị trường lao động cơ bản",
+        "context": "Giả định cầu lao động L_d = 100 − 2W, cung lao động L_s = 20 + 2W (W: nghìn đồng/giờ; L: nghìn giờ/ngày).",
+        "calculation": "Cân bằng: 100 − 2W = 20 + 2W ⇒ 80 = 4W ⇒ W* = 20 nghìn đồng/giờ; L* = 100 − 40 = 60 (hoặc 20 + 40 = 60) nghìn giờ/ngày. Tại W = 15: L_d = 70, L_s = 50 ⇒ thiếu hụt 20 nghìn giờ/ngày (doanh nghiệp tranh người nên lương có xu hướng tăng). Tại W = 30: L_d = 40, L_s = 80 ⇒ dư cung 40 nghìn giờ/ngày (thất nghiệp/dư lao động nếu mức lương này được duy trì). Nếu chính phủ đặt lương tối thiểu 25 nghìn đồng/giờ (> W* = 20): L_d = 50, L_s = 70 ⇒ dư cung 20 nghìn giờ; một số người muốn làm nhưng không tìm được việc.",
+        "interpretation": "Thị trường lao động cân bằng ở 20 nghìn đồng/giờ và 60 nghìn giờ/ngày; lương tối thiểu cao hơn cân bằng có thể làm tăng thất nghiệp, còn đặt ở 18 nghìn thì không ràng buộc. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "labor-market",
+      "question": "Kéo tiền lương W: khi nào thị trường thiếu lao động, khi nào dư lao động? Đâu là mức lương cân bằng?",
+      "assumptions": "Thị trường lao động cạnh tranh: L_d = 100 − 2W, L_s = 20 + 2W (giả định).",
+      "config": { "wage": 20 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với L_d = 100 − 2W và L_s = 20 + 2W, tiền lương cân bằng là bao nhiêu?",
+        "options": ["15 nghìn đồng/giờ", "20 nghìn đồng/giờ", "25 nghìn đồng/giờ", "30 nghìn đồng/giờ"],
+        "answerIndex": 1,
+        "explanation": "100 − 2W = 20 + 2W ⇒ W = 20; khi đó L = 60. Tại W = 15 thiếu hụt 20; tại W = 30 dư cung 40."
+      },
+      {
+        "question": "Nếu chính phủ đặt lương tối thiểu 25 nghìn đồng/giờ (trong mô hình trên) thì điều gì xảy ra?",
+        "options": ["Thiếu hụt 20 nghìn giờ lao động", "Dư cung 20 nghìn giờ lao động", "Thị trường vẫn cân bằng ở 60 nghìn giờ", "Cung lao động giảm còn 30 nghìn giờ"],
+        "answerIndex": 1,
+        "explanation": "Lương tối thiểu 25 > W* = 20 nên là giá sàn có hiệu lực: L_d = 100 − 50 = 50, L_s = 20 + 50 = 70, dư cung 20 nghìn giờ."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với L_d = 120 − 2W và L_s = 20 + 3W. Tìm W*, L*. Nếu lương tối thiểu là 25 nghìn đồng/giờ thì có dư cung hay thiếu hụt bao nhiêu?",
+        "answer": "W* = 20 nghìn đồng/giờ; L* = 80 nghìn giờ; lương tối thiểu 25 ⇒ L_d = 70, L_s = 95 ⇒ dư cung 25 nghìn giờ",
+        "steps": ["Cân bằng: 120 − 2W = 20 + 3W ⇒ 100 = 5W ⇒ W* = 20.", "L* = 120 − 40 = 80 (kiểm tra cung: 20 + 60 = 80).", "Tại W = 25: L_d = 120 − 50 = 70; L_s = 20 + 75 = 95.", "Dư cung = 95 − 70 = 25 nghìn giờ."]
+      },
+      {
+        "question": "Lương danh nghĩa của công nhân tăng từ 6 triệu lên 6,3 triệu đồng/tháng, CPI tăng từ 100 lên 105. Lương thực tế tăng hay giảm bao nhiêu phần trăm?",
+        "answer": "Lương danh nghĩa tăng 5%; lương thực tế thay đổi ≈ (6,3/105 × 100)/(6/100 × 100) − 1 = 0% — gần như không đổi (chính xác: 1,05/1,05 − 1 = 0)",
+        "steps": ["Lương danh nghĩa tăng: 6,3/6 − 1 = 5%.", "CPI tăng: 105/100 − 1 = 5%.", "Lương thực tế = 6,3/105×100 = 6 (triệu đồng theo giá gốc) = 6/100×100 ban đầu ⇒ thực tế không đổi."]
+      }
+    ],
+    "summary": [
+      "Cung lao động dốc lên, ít co giãn ngắn hạn, phụ thuộc dân số, chính sách và điều kiện làm việc.",
+      "Cân bằng lao động xác định W* và L*; lương tối thiểu trên W* gây dư cung lao động.",
+      "Lương thực tế = lương danh nghĩa điều chỉnh theo giá."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 8, mục 8.2 Cung về lao động; mục 8.3 Cân bằng và tiền lương; mục 8.4 Tiền lương tối thiểu",
+      "printPages": "282–309",
+      "pdfPages": "284–311",
+      "note": "Hàm cung cầu và số liệu là giả định."
+    }
+  },
+  {
+    "id": "micro-10-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch10",
+    "title": "Vốn, đất đai và tổng kết phân tích vi mô",
+    "slug": "von-dat-dai-tong-ket-phan-tich-vi-mo",
+    "description": "Phân biệt các yếu tố sản xuất, giải thích giá yếu tố và hệ thống lại các mô hình vi mô cốt lõi.",
+    "learningObjectives": [
+      "Phân biệt lao động, vốn và đất đai",
+      "Giải thích cách giá yếu tố sản xuất được xác định bởi cung cầu và năng suất biên",
+      "Hệ thống hóa các mô hình vi mô chính và nêu giới hạn của mô hình"
+    ],
+    "prerequisites": "Hoàn thành các chương 1–9 môn Kinh tế vi mô.",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Một nông trại trồng cà phê thuê đất, vay vốn mua máy sấy và thuê công nhân hái quả. Tiền thuê đất, lãi vay và tiền lương đều là chi phí, nhưng đất và vốn có đặc điểm riêng. Điều gì quyết định giá thuê của từng yếu tố sản xuất?",
+    "sections": [
+      {
+        "heading": "Ba nhóm yếu tố sản xuất: lao động, vốn và đất đai",
+        "explanation": "Yếu tố sản xuất là đầu vào doanh nghiệp kết hợp để tạo ra hàng hóa và dịch vụ. Lao động là thời gian và công sức con người làm việc; giá của lao động là tiền lương. Vốn là hàng hóa được tạo ra để dùng vào sản xuất như máy móc, nhà xưởng, thiết bị, phần mềm; người tài trợ vốn nhận lãi suất hoặc tiền thuê vốn. Đất đai và tài nguyên thiên nhiên có cung gần như cố định; người sở hữu nhận tiền thuê đất (địa tô). Mỗi yếu tố đều có quyết định lựa chọn khác nhau: người lao động chọn cung lao động, chủ sở hữu vốn quyết định đầu tư dựa trên lãi suất thực, chủ đất quyết định cho thuê hay sử dụng.",
+        "keyPoints": [
+          "Lao động: thời gian và kỹ năng con người; giá là tiền lương.",
+          "Vốn: hàng hóa được sản xuất để dùng làm đầu vào; giá là lãi suất/tiền thuê vốn.",
+          "Đất đai: cung gần như cố định; giá là tiền thuê đất (địa tô)."
+        ]
+      },
+      {
+        "heading": "Giá yếu tố sản xuất và tổng kết",
+        "explanation": "Trong thị trường cạnh tranh, giá mỗi yếu tố được xác định bởi cung và cầu của yếu tố đó. Cầu có nguồn gốc từ sản phẩm doanh thu cận biên của yếu tố (MRP): hãng thuê yếu tố đến khi MRP bằng giá thuê yếu tố. Do năng suất cận biên giảm dần, đường cầu yếu tố dốc xuống. Cung yếu tố phụ thuộc đặc điểm: cung lao động phản ứng với lương; cung vốn phản ứng với lãi suất thực; cung đất gần như cố định nên tiền thuê đất chủ yếu do cầu quyết định. Phần tổng kết: kinh tế vi mô xây dựng từ lựa chọn trong khan hiếm (chương 1) → cung cầu và cân bằng (chương 2–4) → người tiêu dùng (chương 5) → sản xuất chi phí (chương 6) → các cấu trúc thị trường (chương 7–8) → khuyết tật thị trường (chương 9) → thị trường yếu tố (chương 10). Các mô hình là đơn giản hóa: giả định ceteris paribus, cạnh tranh hoàn hảo, thông tin đầy đủ; thực tế có thể lệch do hành vi, bất định và thể chế.",
+        "keyPoints": [
+          "Giá yếu tố = cung cầu yếu tố; cầu dựa trên MRP = P×MP.",
+          "Cung đất cố định nên tiền thuê đất nhạy với cầu.",
+          "Mô hình vi mô đơn giản hóa thực tế, cần kiểm tra giả định khi vận dụng."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Nguyên tắc thuê yếu tố",
+        "expression": "MRP_yếu tố = P × MP_yếu tố;  thuê đến khi MRP_yếu tố = giá yếu tố",
+        "variables": [
+          { "symbol": "P", "meaning": "Giá sản phẩm đầu ra" },
+          { "symbol": "MP_yếu tố", "meaning": "Sản phẩm cận biên của yếu tố sản xuất" },
+          { "symbol": "Giá yếu tố", "meaning": "Tiền lương, tiền thuê vốn hoặc tiền thuê đất" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Thuê đất, thuê vốn và thuê lao động ở nông trại",
+        "context": "Giả định nông trại sản xuất cà phê: giá cà phê 50.000 đồng/kg. Sản phẩm cận biên của một công nhân thêm là 4 kg/ngày; của một máy sấy bổ sung (tính theo ngày) là 500 kg/ngày; của một héc-ta đất thêm là 200 kg/ngày. Giá thuê lao động 120.000 đồng/ngày; tiền thuê máy sấy 15 triệu đồng/ngày; tiền thuê đất 8 triệu đồng/ngày.",
+        "calculation": "MRP lao động = 50.000 × 4 = 200.000 đồng/ngày > lương 120.000 ⇒ thuê thêm lao động (đến khi MP giảm cho MRP = lương). MRP máy sấy = 50.000 × 500 = 25.000.000 đồng/ngày > tiền thuê 15.000.000 ⇒ nên thuê máy. MRP đất = 50.000 × 200 = 10.000.000 đồng/ngày > tiền thuê 8.000.000 ⇒ nên thuê đất. Nếu giá cà phê giảm còn 30.000 đồng/kg: MRP đất = 6.000.000 < 8.000.000 ⇒ không thuê thêm đất.",
+        "interpretation": "Cùng nguyên tắc MRP so với giá yếu tố cho cả lao động, vốn và đất. Vì cung đất cố định, khi giá cà phê tăng, tiền thuê đất tăng mạnh. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Phân loại mỗi đầu vào sau vào lao động, vốn hay đất đai.",
+      "assumptions": "Phân loại theo định nghĩa yếu tố sản xuất trong kinh tế học.",
+      "config": {
+        "title": "Lao động, vốn hay đất đai?",
+        "categories": ["Lao động", "Vốn", "Đất đai"],
+        "items": [
+          { "text": "Công nhân may đứng máy trong xưởng.", "category": 0, "explanation": "Thời gian và công sức của con người là lao động; giá là tiền lương." },
+          { "text": "Máy CNC được mua về để sản xuất khung xe đạp.", "category": 1, "explanation": "Máy móc là hàng hóa được con người tạo ra để dùng làm đầu vào ⇒ vốn." },
+          { "text": "Thửa đất trống ven đường được nông trại thuê để trồng rau.", "category": 2, "explanation": "Tài nguyên thiên nhiên ban tặng ⇒ đất đai; giá thuê gọi là tiền thuê đất." },
+          { "text": "Kỹ sư phần mềm làm việc từ xa cho doanh nghiệp.", "category": 0, "explanation": "Đầu vào lao động, kể cả lao động trí óc." },
+          { "text": "Hệ thống dây chuyền lắp ráp đã được xây dựng trong nhà máy.", "category": 1, "explanation": "Nhà xưởng, thiết bị là vốn hiện vật." },
+          { "text": "Mỏ đá tự nhiên mà doanh nghiệp khai thác.", "category": 2, "explanation": "Tài nguyên thiên nhiên thuộc nhóm yếu tố đất đai." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Vì sao tiền thuê đất thường biến động theo giá nông sản hơn là theo số héc-ta sẵn có?",
+        "options": ["Vì cung đất gần như cố định nên tiền thuê do phía cầu quyết định", "Vì đất là hàng hóa tư nhân", "Vì người thuê đất không quan tâm giá", "Vì tiền thuê đất luôn bằng tiền lương"],
+        "answerIndex": 0,
+        "explanation": "Cung đất gần như cố định (thẳng đứng). Khi cầu tăng do giá nông sản tăng, tiền thuê đất tăng chứ không thể tăng lượng cung đất đáng kể."
+      },
+      {
+        "question": "Điều kiện tối ưu khi doanh nghiệp cạnh tranh thuê một yếu tố sản xuất là gì?",
+        "options": ["Giá yếu tố bằng 0", "MRP của yếu tố bằng giá yếu tố", "Sản phẩm cận biên bằng 0", "Giá yếu tố bằng tổng chi phí cố định"],
+        "answerIndex": 1,
+        "explanation": "Thuê thêm khi MRP > giá yếu tố và dừng khi MRP = giá yếu tố; đây là nguyên tắc chung cho lao động, vốn, đất."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một hãng cạnh tranh bán sản phẩm giá 10 nghìn đồng/chiếc. Sản phẩm cận biên của vốn là 30 chiếc/ngày. Hãng có nên thuê thêm máy với giá thuê 250 nghìn đồng/ngày không?",
+        "answer": "MRP vốn = 10×30 = 300 nghìn đồng/ngày > 250 nghìn ⇒ nên thuê thêm máy",
+        "steps": ["MRP_K = P × MP_K = 10×30 = 300 nghìn đồng/ngày.", "So sánh với giá thuê vốn 250 nghìn đồng/ngày: MRP > giá thuê.", "Thuê thêm làm lợi nhuận tăng 50 nghìn đồng/ngày."]
+      },
+      {
+        "question": "Chọn một hiện tượng đời sống (ví dụ: giá vé xe buýt, khuyến mãi trà sữa mua 1 tặng 1, phí chung cư) và chỉ ra một mô hình vi mô ở chương 2–9 có thể giải thích, cùng một giả định của mô hình có thể không đúng ngoài thực tế.",
+        "answer": "Ví dụ: khuyến mãi mua 1 tặng 1 giải thích bằng phân biệt giá theo số lượng/khuyến mãi (chương 8); giả định khách hàng biết rõ giá và không bị ảnh hưởng bởi tâm lý có thể không đúng vì mua 1 tặng 1 làm khách tưởng được lợi lớn và mua quá nhu cầu",
+        "steps": ["Nêu hiện tượng và mô hình liên quan.", "Giải thích ngắn gọn bằng mô hình.", "Chỉ ra một giả định thực tế có thể bị vi phạm: thông tin đầy đủ, hành vi duy lý, ceteris paribus, thị trường cạnh tranh."]
+      }
+    ],
+    "summary": [
+      "Ba nhóm yếu tố sản xuất: lao động (lương), vốn (lãi suất/tiền thuê vốn), đất đai (tiền thuê đất).",
+      "Giá yếu tố xác định bởi cung cầu yếu tố; cầu dựa trên MRP = P×MP.",
+      "Mô hình vi mô giúp giải thích nhiều hiện tượng nhưng là đơn giản hóa cần vận dụng có điều kiện."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 9, mục 9.1–9.3 Thị trường vốn và tài sản; tổng kết các chương 1–10",
+      "printPages": "310–340",
+      "pdfPages": "312–342",
+      "note": "Ví dụ và số liệu là giả định; phần tổng kết do tác giả biên soạn phục vụ liên kết kiến thức."
+    }
+  }
+]

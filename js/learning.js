@@ -1,14 +1,15 @@
 import { getData, normalizeData, normalizeText, saveData } from './storage.js';
 import { calculateMarket } from './learning-calculations.js';
+import { simulationMarkup, setupLessonSimulation } from './lesson-simulations.js';
 
 const courses = [
-  { id: 'microeconomics', title: 'Kinh tế vi mô', category: 'MICROECONOMICS', description: 'Tìm hiểu cách người tiêu dùng, doanh nghiệp và thị trường lựa chọn khi nguồn lực có giới hạn.', image: 'https://images.unsplash.com/photo-1724908097678-1cb50ee5e352?auto=format&fit=crop&w=900&q=76', imageAlt: 'Nông sản tại một khu chợ', chapterCount: 10, availableChapters: [2], objectives: ['Giải thích hành vi thị trường','Phân tích cung cầu và chính sách giá','Vận dụng mô hình vào tình huống thực tế'] },
-  { id: 'macroeconomics', title: 'Kinh tế vĩ mô', category: 'MACROECONOMICS', description: 'Khám phá sản lượng, giá cả, việc làm và chính sách tác động đến toàn bộ nền kinh tế.', image: 'https://images.unsplash.com/photo-1770710195407-b31627609c0b?auto=format&fit=crop&w=900&q=76', imageAlt: 'Cảng container trong hoạt động thương mại quốc tế', chapterCount: 10, availableChapters: [], objectives: ['Đọc hiểu chỉ tiêu kinh tế vĩ mô','Phân tích chính sách','Kết nối tăng trưởng với đời sống'] }
+  { id: 'microeconomics', title: 'Kinh tế vi mô', category: 'MICROECONOMICS', description: 'Tìm hiểu cách người tiêu dùng, doanh nghiệp và thị trường lựa chọn khi nguồn lực có giới hạn.', image: 'https://images.unsplash.com/photo-1724908097678-1cb50ee5e352?auto=format&fit=crop&w=900&q=76', imageAlt: 'Nông sản tại một khu chợ', chapterCount: 10, availableChapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], objectives: ['Giải thích lựa chọn và hành vi của người tiêu dùng, doanh nghiệp', 'Phân tích cung cầu, chính sách giá và các cấu trúc thị trường', 'Vận dụng mô hình vào tình huống thực tế tại Việt Nam'] },
+  { id: 'macroeconomics', title: 'Kinh tế vĩ mô', category: 'MACROECONOMICS', description: 'Khám phá sản lượng, giá cả, việc làm và các chính sách tác động đến toàn bộ nền kinh tế.', image: 'https://images.unsplash.com/photo-1770710195407-b31627609c0b?auto=format&fit=crop&w=900&q=76', imageAlt: 'Cảng container trong hoạt động thương mại quốc tế', chapterCount: 10, availableChapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], objectives: ['Đọc hiểu các chỉ tiêu kinh tế vĩ mô: GDP, CPI, thất nghiệp', 'Phân tích chính sách tài khóa và tiền tệ trong mô hình AD–AS', 'Kết nối tăng trưởng, lạm phát và thương mại với đời sống'] }
 ];
 let lessons = [];
 let curriculum = [];
 
-async function loadCurriculum(){
+async function loadCurriculum() {
   try {
     const [curriculumResponse, lessonsResponse] = await Promise.all([
       fetch('./data/curriculum.json'),
@@ -17,37 +18,7 @@ async function loadCurriculum(){
     if (!curriculumResponse.ok || !lessonsResponse.ok) throw new Error('learning data unavailable');
     [curriculum, lessons] = await Promise.all([curriculumResponse.json(), lessonsResponse.json()]);
     curriculum = normalizeData(curriculum);
-    lessons = normalizeData(lessons).map(lesson => {
-      const firstExample = lesson.examples?.[0];
-      const firstExercise = lesson.exercises?.[0];
-      const check = lesson.knowledgeCheck || {};
-      return {
-        id: lesson.id,
-        courseId: lesson.courseId,
-        chapterId: lesson.chapterId,
-        title: lesson.title,
-        minutes: lesson.estimatedMinutes,
-        intro: lesson.description,
-        concept: (lesson.sections || []).map(section => `${section.heading}: ${section.explanation}${section.keyPoints?.length ? `\n${section.keyPoints.map(point => `• ${point}`).join('\n')}` : ''}`).join('\n\n'),
-        learningObjectives: lesson.learningObjectives || [],
-        prerequisites: lesson.prerequisites,
-        difficulty: lesson.difficulty,
-        formula: (lesson.formulas || []).map(item => `${item.name}: ${item.expression}`).join(' · ') || 'Không áp dụng công thức riêng',
-        variables: (lesson.formulas || []).flatMap(item => item.variables || []).map(item => `${item.symbol}: ${item.meaning}`).join('; '),
-        example: firstExample ? `${firstExample.title}: ${firstExample.context} ${firstExample.calculation} ${firstExample.interpretation}` : 'Bài học chưa có ví dụ.',
-        simulation: lesson.simulation?.type,
-        quiz: check.question,
-        options: check.options || [],
-        correct: check.answerIndex,
-        solution: check.explanation || '',
-        exercise: firstExercise?.question || 'Chưa có bài tập.',
-        exerciseAnswer: firstExercise?.answer || '',
-        exerciseSteps: firstExercise?.steps || [],
-        summary: lesson.summary || [],
-        previousLessonId: lesson.previousLessonId,
-        nextLessonId: lesson.nextLessonId
-      };
-    });
+    lessons = normalizeData(lessons);
   } catch (error) {
     curriculum = [];
     lessons = [];
@@ -55,21 +26,143 @@ async function loadCurriculum(){
   }
 }
 
-function currentUserId(){try{return JSON.parse(localStorage.getItem('econplay_currentUser'))?.id ?? null;}catch{return null;}}
-function progress(){return getData('lessonProgress',[]).filter(item=>item.userId===currentUserId());}
-function saveLessonProgress(lessonId, state, extra={}){const list=getData('lessonProgress',[]);const entry={userId:currentUserId(),lessonId,state,updatedAt:new Date().toISOString(),...extra};const index=list.findIndex(item=>item.userId===entry.userId&&item.lessonId===lessonId);if(index<0)list.push(entry);else list[index]={...list[index],...entry};saveData('lessonProgress',list);}
-function escape(value){return normalizeText(String(value??'')).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}
+function currentUserId() { try { return JSON.parse(localStorage.getItem('econplay_currentUser'))?.id ?? null; } catch { return null; } }
+function progress() { return getData('lessonProgress', []).filter(item => item.userId === currentUserId()); }
+function saveLessonProgress(lessonId, state, extra = {}) { const list = getData('lessonProgress', []); const entry = { userId: currentUserId(), lessonId, state, updatedAt: new Date().toISOString(), ...extra }; const index = list.findIndex(item => item.userId === entry.userId && item.lessonId === lessonId); if (index < 0) list.push(entry); else list[index] = { ...list[index], ...entry }; saveData('lessonProgress', list); }
+function escape(value) { return normalizeText(String(value ?? '')).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char])); }
+function chapterOf(lesson) { return (curriculum.find(item => item.courseId === lesson.courseId)?.chapters || []).find(chapter => chapter.id === lesson.chapterId); }
+function chapterLessons(lesson) { return (curriculum.find(item => item.courseId === lesson.courseId)?.chapters || []).find(chapter => chapter.id === lesson.chapterId)?.lessons || lessons.filter(item => item.chapterId === lesson.chapterId); }
+function checkList(lesson) { return Array.isArray(lesson.knowledgeChecks) && lesson.knowledgeChecks.length ? lesson.knowledgeChecks : (lesson.knowledgeCheck ? [lesson.knowledgeCheck] : []); }
 
-export function renderCourses(){const target=document.querySelector('#course-list');if(!target)return;const all=progress();target.innerHTML=courses.map(course=>{const courseChapters=curriculum.find(item=>item.courseId===course.id)?.chapters||[];const courseLessons=lessons.filter(item=>item.courseId===course.id);const done=courseLessons.filter(lesson=>all.some(item=>item.lessonId===lesson.id&&item.state==='completed')).length;const percent=courseLessons.length?Math.round(done/courseLessons.length*100):0;return `<article class="course-card"><img class="course-card-image" src="${course.image}" alt="${escape(course.imageAlt)}" width="900" height="560" loading="lazy"><p class="eyebrow">${escape(course.category)}</p><h2>${escape(course.title)}</h2><p>${escape(course.description)}</p><div class="course-meta"><span>${courseChapters.length||course.chapterCount} chương</span><span>${courseLessons.length?courseLessons.length+' bài học có nội dung':'Lộ trình giáo trình'}</span></div>${courseLessons.length?`<div class="course-progress"><span>Tiến độ bài học</span><strong>${percent}%</strong><div class="bar-track"><i style="width:${percent}%"></i></div></div>`:''}<a class="button button-primary" href="student-course.html?id=${course.id}">Xem giáo trình →</a></article>`;}).join('');}
+export function renderCourses() {
+  const target = document.querySelector('#course-list');
+  if (!target) return;
+  const all = progress();
+  target.innerHTML = courses.map(course => {
+    const courseChapters = curriculum.find(item => item.courseId === course.id)?.chapters || [];
+    const courseLessons = lessons.filter(item => item.courseId === course.id);
+    const done = courseLessons.filter(lesson => all.some(item => item.lessonId === lesson.id && item.state === 'completed')).length;
+    const percent = courseLessons.length ? Math.round(done / courseLessons.length * 100) : 0;
+    return `<article class="course-card"><img class="course-card-image" src="${course.image}" alt="${escape(course.imageAlt)}" width="900" height="560" loading="lazy"><p class="eyebrow">${escape(course.category)}</p><h2>${escape(course.title)}</h2><p>${escape(course.description)}</p><div class="course-meta"><span>${courseChapters.length || course.chapterCount} chương</span><span>${courseLessons.length} bài học</span></div>${courseLessons.length ? `<div class="course-progress"><span>Tiến độ bài học</span><strong>${percent}%</strong><div class="bar-track"><i style="width:${percent}%"></i></div></div>` : ''}<a class="button button-primary" href="student-course.html?id=${course.id}">Xem giáo trình →</a></article>`;
+  }).join('');
+}
 
-export function renderCourseDetail(){const target=document.querySelector('#course-detail');if(!target)return;const id=new URLSearchParams(location.search).get('id')||'microeconomics';const course=courses.find(item=>item.id===id);if(!course){target.innerHTML='<p class="empty-state">Không tìm thấy khóa học.</p>';return;}const chapters=curriculum.find(item=>item.courseId===id)?.chapters||[];const list=progress();const courseLessons=lessons.filter(item=>item.courseId===id);const completed=courseLessons.filter(lesson=>list.some(item=>item.lessonId===lesson.id&&item.state==='completed')).length;const recent=courseLessons.filter(lesson=>list.some(item=>item.lessonId===lesson.id&&item.state==='in-progress')).at(-1);target.innerHTML=`<p class="eyebrow">${escape(course.category)}</p><h1 class="workspace-title">${escape(course.title)}</h1><p class="workspace-intro">${escape(course.description)}</p><section class="workspace-panel"><h2>Mục tiêu khóa học</h2><ul>${course.objectives.map(item=>`<li>${escape(item)}</li>`).join('')}</ul><div class="progress-track"><span style="width:${courseLessons.length?Math.round(completed/courseLessons.length*100):0}%"></span></div><p>${completed}/${courseLessons.length} bài có nội dung hoàn thành</p>${recent?`<p><a class="text-link" href="student-lesson.html?id=${recent.id}">Tiếp tục: ${escape(recent.title)} →</a></p>`:''}</section><section class="section-heading curriculum-heading"><p class="eyebrow">Giáo trình</p><h2>Chương trình học</h2></section>${chapters.map(item=>{const chapterLessons=lessons.filter(lesson=>lesson.courseId===id&&lesson.chapterId===item.id);const sample=chapterLessons.length>0;return `<details class="chapter-accordion" ${sample?'open':''}><summary><span>Chương ${item.number}</span><strong>${escape(item.title)}</strong><small>${chapterLessons.length?chapterLessons.length+' bài học':'Nội dung đang được phát triển'}</small></summary><p>${escape(item.description)}</p>${sample?`<ol class="lesson-list">${chapterLessons.map((lesson,i)=>{const state=list.find(progressItem=>progressItem.lessonId===lesson.id)?.state||'not-started';return `<li><a href="student-lesson.html?id=${lesson.id}"><span class="lesson-number">${item.number}.${i+1}</span><span><strong>${escape(lesson.title)}</strong><small>${lesson.minutes} phút · ${state==='completed'?'Hoàn thành':state==='in-progress'?'Đang học':'Chưa bắt đầu'}</small></span><b>→</b></a></li>`;}).join('')}</ol>`:'<p class="chapter-coming">Bài học chi tiết chưa được thêm vào chương này.</p>'}</details>`;}).join('')}`;}
+export function renderCourseDetail() {
+  const target = document.querySelector('#course-detail');
+  if (!target) return;
+  const id = new URLSearchParams(location.search).get('id') || 'microeconomics';
+  const course = courses.find(item => item.id === id);
+  if (!course) { target.innerHTML = '<p class="empty-state">Không tìm thấy khóa học.</p>'; return; }
+  const chapters = curriculum.find(item => item.courseId === id)?.chapters || [];
+  const list = progress();
+  const courseLessons = lessons.filter(item => item.courseId === id);
+  const completed = courseLessons.filter(lesson => list.some(item => item.lessonId === lesson.id && item.state === 'completed')).length;
+  const recent = courseLessons.filter(lesson => list.some(item => item.lessonId === lesson.id && item.state === 'in-progress')).at(-1);
+  const firstOpenId = recent?.chapterId || chapters[0]?.id;
+  target.innerHTML = `<p class="eyebrow">${escape(course.category)}</p><h1 class="workspace-title">${escape(course.title)}</h1><p class="workspace-intro">${escape(course.description)}</p><section class="workspace-panel"><h2>Mục tiêu khóa học</h2><ul>${course.objectives.map(item => `<li>${escape(item)}</li>`).join('')}</ul><div class="progress-track"><span style="width:${courseLessons.length ? Math.round(completed / courseLessons.length * 100) : 0}%"></span></div><p>${completed}/${courseLessons.length} bài học hoàn thành · ${chapters.length} chương · ${courseLessons.length} bài</p>${recent ? `<p><a class="text-link" href="student-lesson.html?id=${recent.id}">Tiếp tục: ${escape(recent.title)} →</a></p>` : ''}</section><section class="section-heading curriculum-heading"><p class="eyebrow">Giáo trình</p><h2>Chương trình học</h2></section>${chapters.map(item => {
+    const items = lessons.filter(lesson => lesson.courseId === id && lesson.chapterId === item.id);
+    const hasLessons = items.length > 0;
+    const hasActivity = items.some(lesson => list.some(entry => entry.lessonId === lesson.id));
+    const open = hasActivity || item.id === firstOpenId;
+    return `<details class="chapter-accordion" ${open ? 'open' : ''}><summary><span>Chương ${item.number}</span><strong>${escape(item.title)}</strong><small>${hasLessons ? `${items.length} bài học` : 'Nội dung đang được phát triển'}</small></summary><p>${escape(item.description)}</p>${hasLessons ? `<ol class="lesson-list">${items.map((lesson, i) => { const state = list.find(progressItem => progressItem.lessonId === lesson.id)?.state || 'not-started'; return `<li><a href="student-lesson.html?id=${lesson.id}"><span class="lesson-number">${item.number}.${i + 1}</span><span><strong>${escape(lesson.title)}</strong><small>${lesson.estimatedMinutes} phút · ${escape(lesson.difficulty || 'Cơ bản')} · ${state === 'completed' ? 'Hoàn thành' : state === 'in-progress' ? 'Đang học' : 'Chưa bắt đầu'}</small></span><b>→</b></a></li>`; }).join('')}</ol>` : '<p class="chapter-coming">Bài học chi tiết chưa được thêm vào chương này.</p>'}</details>`;
+  }).join('')}`;
+}
 
-function simulationMarkup(type){const demand=type==='demand',supply=type==='supply';const prompt=demand?'Quan sát đường cầu: khi giá thay đổi, lượng cầu di chuyển dọc theo đường.':supply?'Quan sát đường cung: khi giá thay đổi, lượng cung di chuyển dọc theo đường.':'Thay đổi giá để quan sát thiếu hụt, dư thừa và cân bằng; sau đó thử dịch chuyển một đường.';return `<section class="lesson-simulation" id="lesson-simulation"><p class="eyebrow">Mô phỏng cung cầu</p><h2>${demand?'Quy luật cầu':supply?'Quy luật cung':'Thử nghiệm thị trường'}</h2><p>${prompt}</p><svg class="market-chart" viewBox="0 0 420 220" role="img" aria-labelledby="market-chart-title market-chart-desc"><title id="market-chart-title">Đồ thị cung và cầu</title><desc id="market-chart-desc">Đường cầu dốc xuống và đường cung dốc lên; điểm giao thể hiện cân bằng mô hình.</desc><path d="M48 18V184H400" fill="none" stroke="currentColor" stroke-width="2"/><path id="market-demand-line" d="M55 30L385 170" fill="none" stroke="#2563eb" stroke-width="3"/><path id="market-supply-line" d="M55 165L385 35" fill="none" stroke="#ea580c" stroke-width="3"/><circle id="market-equilibrium-point" cx="220" cy="100" r="6" fill="#15803d"/><text x="12" y="28">P</text><text x="398" y="205">Q</text></svg><p class="market-legend"><span>● Cầu</span><span>● Cung</span><span>● Cân bằng</span></p><label for="lesson-price">Giá P: <strong id="lesson-price-output">20</strong></label><input id="lesson-price" type="range" min="0" max="40" value="20"><label for="lesson-demand-shift">Dịch chuyển cầu: <strong id="lesson-demand-output">0</strong></label><input id="lesson-demand-shift" type="range" min="-20" max="20" value="0"><label for="lesson-supply-shift">Dịch chuyển cung: <strong id="lesson-supply-output">0</strong></label><input id="lesson-supply-shift" type="range" min="-20" max="20" value="0"><div class="lesson-sim-results"><span>Qd <strong id="lesson-qd">60</strong></span><span>Qs <strong id="lesson-qs">60</strong></span><span id="lesson-market-state">Cân bằng</span></div><p id="lesson-sim-explanation" aria-live="polite"></p><button class="button button-ghost" id="lesson-sim-reset" type="button">Đặt lại</button><p class="simulation-assumption">Giả định: Qd = 100 + dịch chuyển cầu − 2P; Qs = 20 + dịch chuyển cung + 2P. Đây là mô hình tuyến tính tĩnh; không phản ánh toàn bộ thị trường thực.</p><p class="observation-question">Câu hỏi quan sát: Cú sốc cầu hoặc cung làm giá và lượng cân bằng đổi theo hướng nào?</p></section>`;}
+function sourceMarkup(lesson) {
+  const source = lesson.source;
+  if (!source) return '';
+  const parts = [];
+  if (source.textbook) parts.push(source.textbook);
+  if (source.section) parts.push(`Mục: ${source.section}`);
+  if (source.printPages) parts.push(`trang in ${source.printPages}`);
+  if (source.pdfPages) parts.push(`PDF ${source.pdfPages}`);
+  return `<section id="source" class="lesson-source"><h2>Nguồn tham khảo</h2><p>${escape(parts.join(' · '))}</p>${source.note ? `<p class="source-note">${escape(source.note)}</p>` : ''}</section>`;
+}
 
-function renderLesson(){const content=document.querySelector('#lesson-content');if(!content)return;const id=new URLSearchParams(location.search).get('id')||lessons[0]?.id;const lesson=lessons.find(item=>item.id===id);if(!lesson){content.innerHTML='<p class="empty-state">Không tìm thấy bài học.</p>';return;}const courseLessons=lessons.filter(item=>item.courseId===lesson.courseId);const index=courseLessons.indexOf(lesson);const previous=progress().find(item=>item.lessonId===id);if(previous?.state!=='completed')saveLessonProgress(id,'in-progress',{startedAt:previous?.startedAt||new Date().toISOString()});document.title=`${lesson.title} | EconPlay`;const objectives=lesson.learningObjectives||[];document.querySelector('#lesson-sidebar-content').innerHTML=`<p class="eyebrow">${escape(lesson.chapterId)}</p><h2>${escape(lesson.chapterId==='micro-ch02'?'Cung, cầu và thị trường':'Giáo trình')}</h2><ol>${courseLessons.map((item,i)=>`<li class="${item.id===id?'current':''}"><a href="student-lesson.html?id=${item.id}">${i+1}. ${escape(item.title)}</a></li>`).join('')}</ol>`;content.innerHTML=`<p class="eyebrow">Bài ${index+1} / ${courseLessons.length} · ${lesson.minutes} phút · ${escape(lesson.difficulty||'Cơ bản')}</p><h1 class="workspace-title">${escape(lesson.title)}</h1><p class="workspace-intro">${escape(lesson.intro)}</p><section id="objectives"><h2>Mục tiêu học tập</h2><ul>${objectives.map(item=>`<li>${escape(item)}</li>`).join('')}</ul><p class="prerequisite"><strong>Tiên quyết:</strong> ${escape(lesson.prerequisites||'Không bắt buộc.')}</p></section><section id="concept"><h2>Bản chất và khái niệm</h2><p>${escape(lesson.concept)}</p></section><section id="formula"><h2>Công thức</h2><div class="lesson-formula">${escape(lesson.formula)}</div><p>${escape(lesson.variables)}</p></section><section id="example"><h2>Ví dụ gần gũi</h2><p>${escape(lesson.example)}</p></section>${simulationMarkup(lesson.simulation)}<section id="check"><h2>Câu hỏi kiểm tra</h2><p>${escape(lesson.quiz)}</p><div class="lesson-quiz">${lesson.options.map((option,i)=>`<label><input type="radio" name="lesson-answer" value="${i}"> ${escape(option)}</label>`).join('')}</div><button class="button button-primary" id="check-lesson-answer">Kiểm tra</button><p id="lesson-quiz-feedback" aria-live="polite"></p></section><section id="exercise"><h2>Bài tập vận dụng</h2><p>${escape(lesson.exercise)}</p><details><summary>Xem lời giải</summary><p>${escape(lesson.exerciseAnswer)}</p><ol>${lesson.exerciseSteps.map(step=>`<li>${escape(step)}</li>`).join('')}</ol></details></section><section id="summary"><h2>Tóm tắt</h2><ul>${lesson.summary.map(item=>`<li>${escape(item)}</li>`).join('')}</ul></section><div class="lesson-navigation">${lesson.previousLessonId?`<a class="button button-ghost" href="student-lesson.html?id=${lesson.previousLessonId}">← Bài trước</a>`:'<span></span>'}<button class="button button-primary" id="complete-lesson">${previous?.state==='completed'?'Đã hoàn thành ✓':'Đánh dấu hoàn thành'}</button>${lesson.nextLessonId?`<a class="button button-ghost" href="student-lesson.html?id=${lesson.nextLessonId}">Bài tiếp →</a>`:`<a class="button button-ghost" href="student-course.html?id=${lesson.courseId}">Về khóa học</a>`}</div>`;document.querySelector('#lesson-toc-links').innerHTML=[['objectives','Mục tiêu'],['concept','Khái niệm'],['formula','Công thức'],['example','Ví dụ'],['lesson-simulation','Mô phỏng'],['check','Kiểm tra'],['exercise','Bài tập'],['summary','Tóm tắt']].map(([anchor,label])=>`<a href="#${anchor}">${label}</a>`).join('');setupLessonInteractions(lesson);trackLessonTime(lesson);}
+function renderLesson() {
+  const content = document.querySelector('#lesson-content');
+  if (!content) return;
+  const id = new URLSearchParams(location.search).get('id') || lessons[0]?.id;
+  const lesson = lessons.find(item => item.id === id);
+  if (!lesson) { content.innerHTML = '<p class="empty-state">Không tìm thấy bài học.</p>'; return; }
+  const chapter = chapterOf(lesson) || { number: '', title: lesson.chapterId, lessons: [] };
+  const siblings = chapterLessons(lesson);
+  const index = Math.max(0, siblings.indexOf(lesson));
+  const previousEntry = progress().find(item => item.lessonId === id);
+  if (previousEntry?.state !== 'completed') saveLessonProgress(id, 'in-progress', { startedAt: previousEntry?.startedAt || new Date().toISOString() });
+  document.title = `${lesson.title} | EconPlay`;
+  const objectives = lesson.learningObjectives || [];
+  const formulas = lesson.formulas || [];
+  const examples = lesson.examples || [];
+  const checks = checkList(lesson);
+  const exercises = lesson.exercises || [];
+  const sections = lesson.sections || [];
+  document.querySelector('#lesson-sidebar-content').innerHTML = `<p class="eyebrow"><a class="text-link" href="student-course.html?id=${lesson.courseId}">← ${escape(lesson.courseId === 'microeconomics' ? 'Kinh tế vi mô' : 'Kinh tế vĩ mô')}</a></p><h2>Chương ${chapter.number}: ${escape(chapter.title)}</h2><ol>${siblings.map((item, i) => `<li class="${item.id === id ? 'current' : ''}"><a href="student-lesson.html?id=${item.id}">${i + 1}. ${escape(item.title)}</a></li>`).join('')}</ol>`;
 
-function setupLessonInteractions(lesson){const slider=document.querySelector('#lesson-price');const demandShift=document.querySelector('#lesson-demand-shift');const supplyShift=document.querySelector('#lesson-supply-shift');const update=()=>{const p=Number(slider.value),demandOffset=Number(demandShift.value),supplyOffset=Number(supplyShift.value);const result=calculateMarket({demandIntercept:100+demandOffset,supplyIntercept:20+supplyOffset,price:p});document.querySelector('#lesson-price-output').textContent=p;document.querySelector('#lesson-demand-output').textContent=demandOffset;document.querySelector('#lesson-supply-output').textContent=supplyOffset;document.querySelector('#lesson-qd').textContent=Math.round(result.quantityDemanded);document.querySelector('#lesson-qs').textContent=Math.round(result.quantitySupplied);const stateLabels={shortage:'Thiếu hụt',surplus:'Dư thừa',equilibrium:'Cân bằng'};document.querySelector('#lesson-market-state').textContent=stateLabels[result.state];document.querySelector('#lesson-sim-explanation').textContent=result.state==='shortage'?`Ở P = ${p}, lượng cầu vượt lượng cung ${Math.round(result.shortage)} đơn vị. Người mua cạnh tranh cho lượng hàng khan hiếm.`:result.state==='surplus'?`Ở P = ${p}, lượng cung vượt lượng cầu ${Math.round(result.surplus)} đơn vị. Một phần hàng chưa bán được.`:'Ở mức giá này, lượng dự định mua bằng lượng dự định bán trong mô hình.';const qAtZero=Math.max(0,100+demandOffset),qAtMax=Math.max(0,100+demandOffset-80),sAtZero=Math.max(0,20+supplyOffset),sAtMax=Math.max(0,100+supplyOffset);const x=q=>55+Math.min(100,q)/100*330,y=price=>180-Math.min(40,price)/40*150;document.querySelector('#market-demand-line').setAttribute('d',`M${x(qAtZero)} ${y(0)}L${x(qAtMax)} ${y(40)}`);document.querySelector('#market-supply-line').setAttribute('d',`M${x(sAtZero)} ${y(0)}L${x(sAtMax)} ${y(40)}`);const equilibriumPrice=(80+demandOffset-supplyOffset)/4;const equilibriumQuantity=100+demandOffset-2*equilibriumPrice;document.querySelector('#market-equilibrium-point').setAttribute('cx',x(equilibriumQuantity));document.querySelector('#market-equilibrium-point').setAttribute('cy',y(equilibriumPrice));};[slider,demandShift,supplyShift].forEach(input=>input.addEventListener('input',update));document.querySelector('#lesson-sim-reset').addEventListener('click',()=>{slider.value=20;demandShift.value=0;supplyShift.value=0;update();});update();document.querySelector('#check-lesson-answer').addEventListener('click',()=>{const answer=document.querySelector('input[name="lesson-answer"]:checked');const feedback=document.querySelector('#lesson-quiz-feedback');if(!answer){feedback.textContent='Hãy chọn một đáp án.';return;}const correct=Number(answer.value)===lesson.correct;feedback.textContent=correct?'Chính xác. '+lesson.solution:'Chưa đúng. Hãy xem lại phần giải thích rồi thử lại.';const prior=getData('lessonProgress',[]).find(item=>item.userId===currentUserId()&&item.lessonId===lesson.id)||{};saveLessonProgress(lesson.id,prior.state||'in-progress',{...prior,lastScore:correct?100:0,lastStudiedAt:new Date().toISOString()});});document.querySelector('#complete-lesson').addEventListener('click',()=>{saveLessonProgress(lesson.id,'completed',{completedAt:new Date().toISOString()});document.querySelector('#complete-lesson').textContent='Đã hoàn thành ✓';});}
+  const tocItems = [['objectives', 'Mục tiêu']];
+  if (lesson.scenario) tocItems.push(['scenario', 'Tình huống']);
+  if (sections.length) tocItems.push(['concept', 'Khái niệm']);
+  if (formulas.length) tocItems.push(['formula', 'Công thức']);
+  if (examples.length) tocItems.push(['example', 'Ví dụ']);
+  if (lesson.simulation) tocItems.push(['lesson-simulation', 'Mô phỏng']);
+  if (checks.length) tocItems.push(['check', 'Kiểm tra']);
+  if (exercises.length) tocItems.push(['exercise', 'Bài tập']);
+  if (lesson.summary?.length) tocItems.push(['summary', 'Tóm tắt']);
+  if (lesson.source) tocItems.push(['source', 'Nguồn']);
 
-function trackLessonTime(lesson){const sessionStarted=Date.now();let recorded=false;document.querySelector('#complete-lesson').addEventListener('click',()=>{if(recorded)return;recorded=true;const entry=progress().find(item=>item.lessonId===lesson.id);const elapsed=Math.max(0,Math.floor((Date.now()-sessionStarted)/1000));const now=new Date().toISOString();saveLessonProgress(lesson.id,'completed',{completedAt:entry?.completedAt||now,lastStudiedAt:now,timeSpentSeconds:(entry?.timeSpentSeconds||0)+elapsed});});}
+  content.innerHTML = `<p class="eyebrow">Chương ${chapter.number} · Bài ${index + 1}/${siblings.length} · ${lesson.estimatedMinutes} phút · ${escape(lesson.difficulty || 'Cơ bản')}</p><h1 class="workspace-title">${escape(lesson.title)}</h1><p class="workspace-intro">${escape(lesson.description)}</p>
+<section id="objectives"><h2>Mục tiêu học tập</h2><ul>${objectives.map(item => `<li>${escape(item)}</li>`).join('')}</ul><p class="prerequisite"><strong>Tiên quyết:</strong> ${escape(lesson.prerequisites || 'Không bắt buộc.')}</p></section>
+${lesson.scenario ? `<section id="scenario"><h2>Tình huống mở đầu</h2><blockquote class="lesson-scenario">${escape(lesson.scenario)}</blockquote></section>` : ''}
+${sections.length ? `<section id="concept"><h2>Bản chất và khái niệm</h2>${sections.map(section => `<article class="lesson-section-block"><h3>${escape(section.heading)}</h3><p>${escape(section.explanation)}</p>${section.keyPoints?.length ? `<ul class="lesson-keypoints">${section.keyPoints.map(point => `<li>${escape(point)}</li>`).join('')}</ul>` : ''}</article>`).join('')}</section>` : ''}
+${formulas.length ? `<section id="formula"><h2>Công thức</h2>${formulas.map(formula => `<div class="lesson-formula-card"><p class="formula-name">${escape(formula.name)}</p><div class="lesson-formula">${escape(formula.expression)}</div>${formula.variables?.length ? `<ul class="formula-variables">${formula.variables.map(variable => `<li><strong>${escape(variable.symbol)}</strong>: ${escape(variable.meaning)}</li>`).join('')}</ul>` : ''}</div>`).join('')}</section>` : ''}
+${examples.length ? `<section id="example"><h2>Ví dụ gần gũi</h2>${examples.map((example, i) => `<article class="lesson-example"><h3>Ví dụ ${i + 1}: ${escape(example.title)}</h3><p><strong>Tình huống:</strong> ${escape(example.context)}</p><p><strong>Tính toán:</strong> ${escape(example.calculation)}</p><p><strong>Diễn giải:</strong> ${escape(example.interpretation)}</p></article>`).join('')}</section>` : ''}
+${lesson.simulation ? simulationMarkup(lesson.simulation) : ''}
+${checks.length ? `<section id="check"><h2>Câu hỏi kiểm tra</h2>${checks.map((check, checkIndex) => `<article class="lesson-check" data-check-index="${checkIndex}"><p class="lesson-check-question"><strong>Câu ${checkIndex + 1}.</strong> ${escape(check.question)}</p><div class="lesson-quiz">${(check.options || []).map((option, optionIndex) => `<label><input type="radio" name="lesson-answer-${checkIndex}" value="${optionIndex}"> ${escape(option)}</label>`).join('')}</div><button class="button button-primary" type="button" data-check-submit="${checkIndex}">Kiểm tra</button><p class="lesson-quiz-feedback" data-check-feedback="${checkIndex}" aria-live="polite"></p></article>`).join('')}</section>` : ''}
+${exercises.length ? `<section id="exercise"><h2>Bài tập vận dụng</h2>${exercises.map((exercise, i) => `<article class="lesson-exercise"><h3>Bài ${i + 1}</h3><p>${escape(exercise.question)}</p><details><summary>Xem lời giải</summary><p><strong>Đáp án:</strong> ${escape(exercise.answer)}</p>${exercise.steps?.length ? `<ol>${exercise.steps.map(step => `<li>${escape(step)}</li>`).join('')}</ol>` : ''}</details></article>`).join('')}</section>` : ''}
+${lesson.summary?.length ? `<section id="summary"><h2>Tóm tắt</h2><ul>${lesson.summary.map(item => `<li>${escape(item)}</li>`).join('')}</ul></section>` : ''}
+${sourceMarkup(lesson)}
+<div class="lesson-navigation">${lesson.previousLessonId ? `<a class="button button-ghost" href="student-lesson.html?id=${lesson.previousLessonId}">← Bài trước</a>` : '<span></span>'}<button class="button button-primary" id="complete-lesson" type="button">${previousEntry?.state === 'completed' ? 'Đã hoàn thành ✓' : 'Đánh dấu hoàn thành'}</button>${lesson.nextLessonId ? `<a class="button button-ghost" href="student-lesson.html?id=${lesson.nextLessonId}">Bài tiếp →</a>` : `<a class="button button-ghost" href="student-course.html?id=${lesson.courseId}">Về khóa học</a>`}</div>`;
+  document.querySelector('#lesson-toc-links').innerHTML = tocItems.map(([anchor, label]) => `<a href="#${anchor}">${label}</a>`).join('');
+  setupLessonInteractions(lesson, checks, previousEntry);
+}
 
-export async function setupLearning(){if(!document.querySelector('#course-list,#course-detail,#lesson-content'))return;await loadCurriculum();renderCourses();renderCourseDetail();renderLesson();}
+function setupLessonInteractions(lesson, checks, previousEntry) {
+  if (lesson.simulation) setupLessonSimulation(lesson.simulation);
+  const sessionStarted = Date.now();
+  const checkResults = new Map();
+  const persistScore = () => {
+    if (!checkResults.size) return;
+    const correct = [...checkResults.values()].filter(Boolean).length;
+    const prior = getData('lessonProgress', []).find(item => item.userId === currentUserId() && item.lessonId === lesson.id) || {};
+    saveLessonProgress(lesson.id, prior.state || 'in-progress', { lastScore: Math.round(correct / checks.length * 100), lastStudiedAt: new Date().toISOString() });
+  };
+  document.querySelectorAll('[data-check-submit]').forEach(button => button.addEventListener('click', () => {
+    const checkIndex = Number(button.dataset.checkSubmit);
+    const check = checks[checkIndex];
+    const selected = document.querySelector(`input[name="lesson-answer-${checkIndex}"]:checked`);
+    const feedback = document.querySelector(`[data-check-feedback="${checkIndex}"]`);
+    if (!selected) { feedback.textContent = 'Hãy chọn một đáp án.'; feedback.className = 'lesson-quiz-feedback'; return; }
+    const correct = Number(selected.value) === check.answerIndex;
+    checkResults.set(checkIndex, correct);
+    feedback.textContent = correct ? `Chính xác. ${check.explanation || ''}` : `Chưa đúng. Đáp án phù hợp: "${check.options[check.answerIndex]}". ${check.explanation || ''}`;
+    feedback.className = `lesson-quiz-feedback ${correct ? 'feedback-correct' : 'feedback-error'}`;
+    persistScore();
+  }));
+  document.querySelector('#complete-lesson').addEventListener('click', () => {
+    const entry = getData('lessonProgress', []).find(item => item.userId === currentUserId() && item.lessonId === lesson.id);
+    const elapsed = Math.max(0, Math.floor((Date.now() - sessionStarted) / 1000));
+    const now = new Date().toISOString();
+    saveLessonProgress(lesson.id, 'completed', { completedAt: entry?.completedAt || now, lastStudiedAt: now, timeSpentSeconds: (entry?.timeSpentSeconds || 0) + elapsed });
+    document.querySelector('#complete-lesson').textContent = 'Đã hoàn thành ✓';
+  });
+}
+
+export async function setupLearning() {
+  if (!document.querySelector('#course-list,#course-detail,#lesson-content')) return;
+  await loadCurriculum();
+  if (document.querySelector('#course-list')) renderCourses();
+  if (document.querySelector('#course-detail')) renderCourseDetail();
+  if (document.querySelector('#lesson-content')) renderLesson();
+}
+
+export { calculateMarket };

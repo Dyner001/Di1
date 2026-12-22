@@ -1,0 +1,319 @@
+[
+  {
+    "id": "macro-4-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch04",
+    "title": "Lực lượng lao động và tỷ lệ thất nghiệp",
+    "slug": "luc-luong-lao-dong-ty-le-that-nghiep",
+    "description": "Phân biệt người có việc, người thất nghiệp, người ngoài lực lượng lao động và tính các chỉ tiêu thị trường lao động.",
+    "learningObjectives": [
+      "Phân biệt người có việc, thất nghiệp và ngoài lực lượng lao động",
+      "Tính tỷ lệ thất nghiệp, tỷ lệ tham gia lực lượng lao động, tỷ lệ có việc",
+      "Giải thích điều kiện để một người được thống kê là thất nghiệp"
+    ],
+    "prerequisites": "Hoàn thành chương 2, 3 (các chỉ tiêu vĩ mô cơ bản).",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Một thành phố có 98 triệu người từ đủ tuổi lao động (giả định). Trong đó 70 triệu người đang làm hay đang tìm việc, và 4 triệu người đang tìm việc mà chưa có việc. Một người ở nhà chăm con không muốn tìm việc có tính là thất nghiệp không?",
+    "sections": [
+      {
+        "heading": "Ba nhóm dân cư trưởng thành",
+        "explanation": "Cơ quan thống kê chia dân số trong độ tuổi lao động thành ba nhóm: (1) có việc làm (employed) — người đang làm việc, kể cả làm bán thời gian hoặc tự tạo việc; (2) thất nghiệp (unemployed) — người không có việc nhưng đang tích cực tìm việc trong thời gian gần đây và sẵn sàng làm việc; (3) ngoài lực lượng lao động — người đi học toàn thời gian, về hưu, chăm sóc gia đình, ốm đau, hoặc người đã từ bỏ tìm việc. Lực lượng lao động = người có việc + người thất nghiệp. Người không tìm việc dù muốn làm (người thất nghiệp ẩn, người lao động chán nản) bị tính ngoài lực lượng lao động, không được tính là thất nghiệp theo định nghĩa chuẩn.",
+        "keyPoints": [
+          "Lực lượng lao động = có việc + thất nghiệp.",
+          "Thất nghiệp = không có việc + đang tích cực tìm việc + sẵn sàng làm.",
+          "Người không tìm việc thuộc ngoài lực lượng lao động."
+        ]
+      },
+      {
+        "heading": "Tỷ lệ thất nghiệp, tỷ lệ tham gia và tỷ lệ có việc",
+        "explanation": "Tỷ lệ thất nghiệp u = số người thất nghiệp / lực lượng lao động × 100%: cho biết trong số người đang tham gia thị trường lao động (muốn và có thể làm việc), bao nhiêu người chưa tìm được việc. Tỷ lệ tham gia lực lượng lao động = lực lượng lao động / dân số trong độ tuổi lao động × 100%: đo mức độ người dân tham gia thị trường lao động. Tỷ lệ có việc = số người có việc / dân số trong độ tuổi lao động × 100%. Tỷ lệ thất nghiệp không cho biết toàn bộ bức tranh: một nước có tỷ lệ thất nghiệp thấp nhưng tỷ lệ tham gia thấp có thể vì nhiều người đã bỏ tìm việc; người làm việc bán thời gian nhưng muốn làm toàn thời gian (bán thất nghiệp) vẫn được tính là có việc. Tổng số việc thay đổi qua dòng vào và dòng ra thị trường lao động: mất việc, nghỉ việc tự nguyện, tìm được việc, rời lực lượng lao động, gia nhập lại.",
+        "keyPoints": [
+          "u = Thất nghiệp / Lực lượng lao động × 100%.",
+          "Tỷ lệ tham gia = Lực lượng lao động / Dân số trưởng thành × 100%.",
+          "Tỷ lệ thất nghiệp thấp chưa chắc tốt nếu tỷ lệ tham gia giảm."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Các chỉ tiêu thị trường lao động",
+        "expression": "LF = E + U;  u = U/LF × 100%;  LFPR = LF/Pop × 100%;  tỷ lệ có việc = E/Pop × 100%",
+        "variables": [
+          { "symbol": "Pop", "meaning": "Dân số trong độ tuổi lao động" },
+          { "symbol": "E", "meaning": "Số người có việc" },
+          { "symbol": "U", "meaning": "Số người thất nghiệp" },
+          { "symbol": "LF", "meaning": "Lực lượng lao động" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Thị trường lao động giả định",
+        "context": "Giả định dân số trưởng thành Pop = 98 triệu người; lực lượng lao động LF = 70 triệu; số người thất nghiệp U = 4 triệu.",
+        "calculation": "Số người có việc E = LF − U = 70 − 4 = 66 triệu. Ngoài lực lượng lao động = 98 − 70 = 28 triệu. Tỷ lệ thất nghiệp u = 4/70 × 100 ≈ 5,71%. Tỷ lệ tham gia lực lượng lao động LFPR = 70/98 × 100 ≈ 71,43%. Tỷ lệ có việc = 66/98 × 100 ≈ 67,35%. Kiểm tra: 67,35% + 4,08% (4/98) + 28,57% (28/98) = 100%.",
+        "interpretation": "Cứ 100 người trong lực lượng lao động thì khoảng 5,7 người thất nghiệp; cứ 100 người trưởng thành thì khoảng 71 người tham gia lao động và 67 người có việc. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "unemployment",
+      "question": "Thay đổi số người thất nghiệp, lực lượng lao động và dân số trưởng thành: tỷ lệ thất nghiệp, tỷ lệ tham gia và tỷ lệ có việc thay đổi thế nào?",
+      "assumptions": "Mô hình dân số giả định: mọi người ngoài lực lượng lao động không tìm việc; số người thất nghiệp không vượt quá lực lượng lao động.",
+      "config": { "population": 98, "laborForce": 70, "unemployed": 4 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với Pop = 98 triệu, LF = 70 triệu, U = 4 triệu, số người có việc và tỷ lệ thất nghiệp là?",
+        "options": ["66 triệu và 5,71%", "66 triệu và 4,08%", "70 triệu và 4%", "28 triệu và 5,71%"],
+        "answerIndex": 0,
+        "explanation": "E = 70 − 4 = 66 triệu; u = 4/70 × 100 ≈ 5,71%. Mức 4,08% là tỷ lệ thất nghiệp trên dân số trưởng thành, không phải trên lực lượng lao động."
+      },
+      {
+        "question": "Một sinh viên tốt nghiệp chưa nộp hồ sơ xin việc ở đâu mà ở nhà ôn thi. Cách thống kê chuẩn xếp người này vào đâu?",
+        "options": ["Thất nghiệp", "Có việc làm", "Ngoài lực lượng lao động", "Dân số già"],
+        "answerIndex": 2,
+        "explanation": "Không có việc nhưng không đang tích cực tìm việc ⇒ ngoài lực lượng lao động, không tính là thất nghiệp."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một nền kinh tế có dân số trưởng thành 100 triệu, lực lượng lao động 65 triệu, thất nghiệp 5 triệu. Tính số người có việc, tỷ lệ thất nghiệp, tỷ lệ tham gia lực lượng lao động và tỷ lệ có việc.",
+        "answer": "E = 60 triệu; u = 5/65 ≈ 7,69%; LFPR = 65%; tỷ lệ có việc = 60%",
+        "steps": ["E = 65 − 5 = 60 triệu.", "u = 5/65×100 ≈ 7,69%.", "LFPR = 65/100×100 = 65%.", "Tỷ lệ có việc = 60/100×100 = 60%."]
+      },
+      {
+        "question": "Một người đang làm bán thời gian 4 giờ/ngày, muốn làm toàn thời gian nhưng không tìm được việc khác. Người này được thống kê là có việc hay thất nghiệp? Tên gọi hiện tượng là gì?",
+        "answer": "Được tính là có việc (bán thời gian); hiện tượng được gọi là thiếu việc làm / bán thất nghiệp (underemployment) — tỷ lệ thất nghiệp chính thức không phản ánh hết",
+        "steps": ["Tiêu chuẩn thống kê: làm việc bất kỳ số giờ nào trong kỳ cũng là có việc.", "Người làm ít giờ hơn mong muốn thuộc nhóm thiếu việc làm (underemployment).", "Vì vậy tỷ lệ thất nghiệp có thể thấp hơn mức thiếu hụt việc làm thực tế."]
+      }
+    ],
+    "summary": [
+      "Lực lượng lao động = có việc + thất nghiệp; người không tìm việc thuộc ngoài lực lượng lao động.",
+      "Tỷ lệ thất nghiệp tính trên lực lượng lao động; tỷ lệ tham gia tính trên dân số trưởng thành.",
+      "Tỷ lệ thất nghiệp không phản ánh người bỏ tìm việc hay thiếu việc làm."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 15 (Thất nghiệp): nhận diện thất nghiệp và đo lường thất nghiệp",
+      "printPages": "58–83",
+      "pdfPages": "59–84",
+      "note": "Số liệu 98, 70, 4 triệu là giả định."
+    }
+  },
+  {
+    "id": "macro-4-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch04",
+    "title": "Phân loại thất nghiệp: tạm thời, cơ cấu và chu kỳ",
+    "slug": "phan-loai-that-nghiep-tam-thoi-co-cau-chu-ky",
+    "description": "Phân biệt thất nghiệp tạm thời, cơ cấu, chu kỳ và hiểu tỷ lệ thất nghiệp tự nhiên.",
+    "learningObjectives": [
+      "Phân loại thất nghiệp tạm thời, cơ cấu và chu kỳ",
+      "Phân biệt tỷ lệ thất nghiệp tự nhiên với thất nghiệp chu kỳ",
+      "Giải thích cách chính sách tác động tới từng loại thất nghiệp"
+    ],
+    "prerequisites": "Hoàn thành bài Lực lượng lao động và tỷ lệ thất nghiệp.",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Ba người cùng thất nghiệp: bạn A mới tốt nghiệp đang phỏng vấn vài nơi; chú B làm công nhân dệt 20 năm nhưng nhà máy thay bằng máy tự động; cô C làm nhân viên khách sạn bị tạm nghỉ vì khách du lịch giảm mạnh trong suy thoái. Ba tình huống cần giải pháp khác nhau ra sao?",
+    "sections": [
+      {
+        "heading": "Ba loại thất nghiệp",
+        "explanation": "Thất nghiệp tạm thời (frictional) là thời gian ngắn giữa các việc làm, khi người lao động tìm kiếm việc phù hợp với kỹ năng, sở thích hoặc chuyển vùng; loại này thường lành mạnh vì giúp khớp việc tốt hơn và có thể giảm nhờ thông tin việc làm, dịch vụ giới thiệu việc làm, nhưng trợ cấp thất nghiệp hào phóng quá mức có thể kéo dài thời gian tìm việc. Thất nghiệp cơ cấu (structural) xảy ra khi cung và cầu lao động không khớp về kỹ năng, vùng hoặc ngành: công nghệ thay thế công việc cũ, ngành suy giảm, tiền lương thực tế giữ trên mức cân bằng (lương tối thiểu, công đoàn, lương hữu ích) làm dư cung lao động; loại này khó chữa bằng kích cầu, cần đào tạo lại, di chuyển lao động, cải thiện thông tin, chính sách lương tối thiểu hợp lý. Thất nghiệp chu kỳ (cyclical) là phần thất nghiệp do suy thoái: tổng cầu thấp, doanh nghiệp cắt giảm việc làm trên diện rộng; giảm khi kinh tế phục hồi nhờ chính sách tài khóa, tiền tệ.",
+        "keyPoints": [
+          "Tạm thời: tìm việc phù hợp, thời gian ngắn, lành mạnh.",
+          "Cơ cấu: lệch kỹ năng/ngành/vùng hoặc lương thực giữ trên cân bằng.",
+          "Chu kỳ: do suy thoái, gắn với khoảng cách sản lượng."
+        ]
+      },
+      {
+        "heading": "Tỷ lệ thất nghiệp tự nhiên",
+        "explanation": "Tỷ lệ thất nghiệp tự nhiên là tỷ lệ thất nghiệp khi nền kinh tế ở mức sản lượng tiềm năng, gồm thất nghiệp tạm thời và thất nghiệp cơ cấu, không gồm thất nghiệp chu kỳ. Tỷ lệ thất nghiệp thực tế = tự nhiên + chu kỳ (xấp xỉ). Tỷ lệ tự nhiên thay đổi theo thời gian do nhân khẩu, tỷ lệ tham gia, mức lương tối thiểu, hệ thống trợ cấp, công nghệ và toàn cầu hóa. Chính sách hỗ trợ tìm việc, đào tạo lại và di chuyển giúp giảm thất nghiệp cơ cấu, trong khi tăng trưởng tổng cầu chỉ giảm thất nghiệp chu kỳ; cố kích cầu khi đã toàn dụng dẫn tới lạm phát chứ không giảm thêm thất nghiệp tự nhiên. Một số người không được tính thất nghiệp (bỏ tìm việc, làm bán thời gian muốn làm nhiều hơn) khiến số liệu chưa phản ánh hết; thất nghiệp dài hạn gây tổn hại kỹ năng nghiêm trọng hơn thất nghiệp ngắn hạn.",
+        "keyPoints": [
+          "Tự nhiên = tạm thời + cơ cấu.",
+          "Thực tế ≈ tự nhiên + chu kỳ.",
+          "Chính sách cung (đào tạo, thông tin, di chuyển) giảm thất nghiệp cơ cấu; chính sách cầu chỉ giảm phần chu kỳ."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Phân rã thất nghiệp (xấp xỉ)",
+        "expression": "u_tổng ≈ u_tự nhiên + u_chu kỳ;  u_tự nhiên = u_tạm thời + u_cơ cấu",
+        "variables": [
+          { "symbol": "u", "meaning": "Tỷ lệ thất nghiệp (%)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Phân loại ba người thất nghiệp",
+        "context": "Giả định nền kinh tế có tỷ lệ thất nghiệp thực tế 6,5%; các nhà kinh tế ước lượng tỷ lệ tất nhiên 4,5% (gồm tạm thời 2,5% và cơ cấu 2,0%).",
+        "calculation": "Thất nghiệp chu kỳ ≈ 6,5% − 4,5% = 2,0 điểm phần trăm. Phần tạm thời 2,5% ứng với bạn A mới ra trường đang tìm việc vài tháng. Phần cơ cấu 2,0% ứng với chú B bị máy tự động thay thế, kỹ năng dệt không còn phù hợp. Phần chu kỳ 2,0% ứng với cô C bị tạm nghỉ do khách du lịch giảm trong suy thoái. Nếu chính phủ kích cầu thành công đưa thất nghiệp chu kỳ về 0 thì thất nghiệp thực tế còn 4,5% — không thể giảm thất nghiệp tạm thời + cơ cấu bằng kích cầu đơn thuần.",
+        "interpretation": "Cùng nhãn “thất nghiệp” nhưng nguyên nhân khác nhau: A cần thông tin việc làm, B cần đào tạo lại kỹ năng, C cần kinh tế phục hồi. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi tình huống sau chủ yếu là thất nghiệp tạm thời, cơ cấu hay chu kỳ?",
+      "assumptions": "Phân loại theo nguyên nhân chính; thực tế một trường hợp có thể pha trộn nhiều loại (các tình huống giả định).",
+      "config": {
+        "title": "Tạm thời, cơ cấu hay chu kỳ?",
+        "categories": ["Thất nghiệp tạm thời", "Thất nghiệp cơ cấu", "Thất nghiệp chu kỳ"],
+        "items": [
+          { "text": "Sinh viên mới tốt nghiệp đang phỏng vấn vài công ty, dự kiến có việc sau 2 tháng.", "category": 0, "explanation": "Thời gian ngắn tìm việc phù hợp giữa cung và cầu ⇒ thất nghiệp tạm thời." },
+          { "text": "Công nhân nhà máy dệt bị máy tự động thay thế, kỹ năng không còn phù hợp với ngành mới.", "category": 1, "explanation": "Lệch kỹ năng giữa cung lao động và nhu cầu công việc ⇒ thất nghiệp cơ cấu." },
+          { "text": "Sau khi tổng cầu suy giảm, doanh nghiệp trong nhiều ngành đồng loạt cắt giảm lao động.", "category": 2, "explanation": "Thất nghiệp do thiếu tổng cầu trong suy thoái ⇒ thất nghiệp chu kỳ." },
+          { "text": "Một kỹ sư chuyển thành phố làm việc và đang tìm nhà, tìm việc trong 1 tháng.", "category": 0, "explanation": "Chuyển vùng tạo khoảng thời gian tìm việc ngắn ⇒ tạm thời." },
+          { "text": "Lao động nông nghiệp chưa qua đào tạo không đáp ứng được công việc ở khu công nghiệp công nghệ cao.", "category": 1, "explanation": "Thiếu kỹ năng tương ứng với công việc mới ⇒ cơ cấu." },
+          { "text": "Cô nhân viên khách sạn bị tạm nghỉ việc vì lượng khách quốc tế giảm mạnh trong suy thoái kinh tế.", "category": 2, "explanation": "Nhu cầu hàng hóa dịch vụ giảm do suy thoái ⇒ chu kỳ." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Tỷ lệ thất nghiệp tự nhiên gồm những loại nào?",
+        "options": ["Chỉ thất nghiệp chu kỳ", "Thất nghiệp tạm thời và thất nghiệp cơ cấu", "Tất cả thất nghiệp thực tế", "Chỉ thất nghiệp cơ cấu"],
+        "answerIndex": 1,
+        "explanation": "Tự nhiên là mức thất nghiệp khi sản lượng ở tiềm năng, gồm tạm thời (tìm việc) và cơ cấu (lệch kỹ năng/ngành); không gồm phần chu kỳ do suy thoái."
+      },
+      {
+        "question": "Chính sách đào tạo lại nghề cho công nhân bị thay thế bởi công nghệ tác động trực tiếp nhất tới loại thất nghiệp nào?",
+        "options": ["Thất nghiệp tạm thời", "Thất nghiệp cơ cấu", "Thất nghiệp chu kỳ", "Không loại nào"],
+        "answerIndex": 1,
+        "explanation": "Đào tạo lại giải quyết sự lệch kỹ năng giữa lao động và việc làm mới — nguyên nhân của thất nghiệp cơ cấu. Kích cầu không trực tiếp giải quyết lệch kỹ năng."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một nền kinh tế có tỷ lệ thất nghiệp tự nhiên 4,5%, thất nghiệp thực tế 7%. Khoảng cách sản lượng theo Okun xấp xỉ −2×(u − u_n)% (mỗi 1 điểm phần trăm thất nghiệp vượt tự nhiên làm GDP thấp hơn tiềm năng 2%). Tính khoảng cách sản lượng ước lượng. Nếu GDP tiềm năng 500 nghìn tỷ thì GDP thực ước tính?",
+        "answer": "Chênh lệch thất nghiệp = 2,5 điểm phần trăm; khoảng cách sản lượng ≈ −5%; GDP thực ước tính ≈ 475 nghìn tỷ đồng",
+        "steps": ["u − u_n = 7% − 4,5% = 2,5 điểm phần trăm.", "Khoảng cách ≈ −2×2,5% = −5%.", "GDP thực ≈ 500×(1 − 0,05) = 475 nghìn tỷ đồng."]
+      },
+      {
+        "question": "Vì sao không nên dùng chính sách kích cầu liên tục để cố đưa tỷ lệ thất nghiệp về 0?",
+        "answer": "Vì một phần thất nghiệp (tạm thời, cơ cấu) là tự nhiên, không giảm bằng kích cầu; kích cầu liên tục khi sản lượng đã trên tiềm năng chỉ đẩy lạm phát tăng chứ không tạo thêm việc làm bền vững",
+        "steps": ["Thất nghiệp tự nhiên = tạm thời + cơ cấu, không phụ thuộc tổng cầu.", "Kích cầu chỉ giảm thất nghiệp chu kỳ.", "Khi kinh tế đạt tiềm năng, AD tăng thêm dẫn tới giá tăng (lạm phát) chứ không giảm thêm thất nghiệp."]
+      }
+    ],
+    "summary": [
+      "Ba loại: tạm thời (tìm việc), cơ cấu (lệch kỹ năng/ngành/lương giữ trên cân bằng), chu kỳ (suy thoái).",
+      "Tỷ lệ tự nhiên = tạm thời + cơ cấu; thực tế ≈ tự nhiên + chu kỳ.",
+      "Giải pháp khác nhau: thông tin, đào tạo lại, kích cầu đúng lúc suy thoái."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 15 (Thất nghiệp): thất nghiệp tạm thời, thất nghiệp cơ cấu, tỷ lệ thất nghiệp tự nhiên",
+      "printPages": "58–83",
+      "pdfPages": "59–84",
+      "note": "Số liệu phân rã là giả định; liên hệ Okun mang tính xấp xỉ minh họa."
+    }
+  },
+  {
+    "id": "macro-4-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch04",
+    "title": "Hệ quả của thất nghiệp và giới hạn của chỉ tiêu",
+    "slug": "he-qua-that-nghiep-gioi-han-chi-tieu",
+    "description": "Đánh giá chi phí kinh tế – xã hội của thất nghiệp và những người mà con số chính thức bỏ sót.",
+    "learningObjectives": [
+      "Nêu hệ quả kinh tế và xã hội của thất nghiệp",
+      "Giải thích vì sao tỷ lệ thất nghiệp chính thức có thể thấp giả tạo khi người lao động bỏ tìm việc",
+      "Tính ảnh hưởng của lao động chán nản tới tỷ lệ thất nghiệp công bố"
+    ],
+    "prerequisites": "Hoàn thành bài Phân loại thất nghiệp: tạm thời, cơ cấu và chu kỳ.",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Một thị trấn có nhà máy đóng cửa. Nhiều người tìm việc mãi không được bèn từ bỏ, ở nhà. Khi đó số người thất nghiệp chính thức giảm xuống, tỷ lệ thất nghiệp công bố có thể đẹp hơn — nhưng thị trấn có tốt hơn không?",
+    "sections": [
+      {
+        "heading": "Chi phí của thất nghiệp",
+        "explanation": "Thất nghiệp gây tổn thất kinh tế: sản lượng thấp hơn tiềm năng vì nguồn lực lao động không được sử dụng (theo Okun, mỗi 1 điểm phần trăm thất nghiệp vượt tự nhiên làm GDP thấp hơn tiềm năng khoảng 2% — con số gần đúng thay đổi theo thời kỳ, quốc gia); ngân sách vừa giảm thu thuế vừa tăng chi trợ cấp thất nghiệp và hỗ trợ xã hội. Với cá nhân: mất thu nhập, giảm tiêu dùng, có thể phải vay nợ; kỹ năng mai một khi thất nghiệp dài hạn làm cơ hội tìm việc sau này thấp hơn (hiệu ứng thương sẹo); giảm tự tin, tăng stress, ảnh hưởng sức khỏe thể chất và tinh thần, gia đình bất ổn. Với xã hội: tăng tội phạm, bất bình đẳng và bất ổn chính trị. Tác hại nghiêm trọng hơn khi thất nghiệp dài hạn, tập trung vào nhóm trẻ, ít kỹ năng hoặc vùng kinh tế suy giảm.",
+        "keyPoints": [
+          "Mất sản lượng so với tiềm năng; áp lực ngân sách.",
+          "Tổn thất thu nhập, kỹ năng mai một, sức khỏe tinh thần.",
+          "Thất nghiệp dài hạn và tập trung vào nhóm dễ tổn thương gây thiệt hại nặng hơn."
+        ]
+      },
+      {
+        "heading": "Giới hạn của chỉ tiêu thất nghiệp chính thức",
+        "explanation": "Tỷ lệ thất nghiệp công bố có thể thấp giả tạo vì người lao động chán nản (discouraged worker): tìm việc lâu không được nên ngừng tìm kiếm, bị tính ngoài lực lượng lao động. Khi họ rời lực lượng lao động, cả tử số (U) và mẫu số (LF) đều giảm nên tỷ lệ thất nghiệp U/LF giảm, dù thực tế khó khăn hơn. Tỷ lệ tham gia lực lượng lao động giảm là dấu hiệu cần xem xét cùng. Chỉ tiêu cũng chưa phản ánh: người làm việc bán thời gian nhưng muốn làm toàn thời gian (thiếu việc làm), người làm việc dưới năng lực (overqualification), chất lượng việc làm và mức lương thấp, lao động phi chính thức. Kinh tế phi chính thức và tự tạo việc làm ở nhiều nước đang phát triển làm thống kê khó chính xác. Vì vậy nên đọc tỷ lệ thất nghiệp cùng tỷ lệ tham gia lao động, số giờ làm việc trung bình, tiền lương thực và tỷ lệ thất nghiệp dài hạn.",
+        "keyPoints": [
+          "Người lao động chán nản rời lực lượng lao động làm tỷ lệ thất nghiệp giảm “cơ học”.",
+          "Chỉ tiêu bỏ sót thiếu việc làm, làm dưới năng lực, chất lượng việc và khu vực phi chính thức.",
+          "Cần đọc kèm tỷ lệ tham gia, giờ làm, tiền lương thực."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tỷ lệ thất nghiệp công bố",
+        "expression": "u = U / LF × 100%;  khi U và LF cùng giảm do người bỏ tìm việc, u có thể giảm",
+        "variables": [
+          { "symbol": "U", "meaning": "Số người thất nghiệp được thống kê (đang tìm việc)" },
+          { "symbol": "LF", "meaning": "Lực lượng lao động" }
+        ]
+      },
+      {
+        "name": "Ước lượng theo Okun (gần đúng)",
+        "expression": "Khoảng cách sản lượng (%) ≈ −2 × (u − u_n) (điểm phần trăm)",
+        "variables": [
+          { "symbol": "u", "meaning": "Tỷ lệ thất nghiệp thực tế" },
+          { "symbol": "u_n", "meaning": "Tỷ lệ thất nghiệp tự nhiên" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Người lao động chán nản làm đẹp con số",
+        "context": "Giả định dân số trưởng thành Pop = 98 triệu; ban đầu lực lượng lao động LF = 70 triệu, người thất nghiệp U = 4 triệu (E = 66 triệu). Nay 2 triệu người thất nghiệp chán nản, ngừng tìm việc nên rời lực lượng lao động (không ai có thêm việc).",
+        "calculation": "Ban đầu: u = 4/70 × 100 ≈ 5,71%; LFPR = 70/98 ≈ 71,43%; tỷ lệ có việc = 66/98 ≈ 67,35%. Sau khi 2 triệu người rời lực lượng lao động: LF = 68 triệu, U = 2 triệu, E vẫn 66 triệu. u mới = 2/68 × 100 ≈ 2,94%; LFPR = 68/98 ≈ 69,39%; tỷ lệ có việc vẫn 66/98 ≈ 67,35%. Tỷ lệ thất nghiệp công bố giảm hơn một nửa (5,71% → 2,94%) dù số người có việc không tăng và 2 triệu người kia còn khó khăn hơn trước.",
+        "interpretation": "Tỷ lệ thất nghiệp giảm có thể là dấu hiệu xấu nếu do lực lượng lao động co lại. Cần theo dõi tỷ lệ tham gia (giảm từ 71,43% xuống 69,39%). Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "unemployment",
+      "question": "Nếu người lao động chán nản rời lực lượng lao động (giảm LF và U cùng 2 triệu), tỷ lệ thất nghiệp và tỷ lệ tham gia thay đổi ra sao?",
+      "assumptions": "Dân số 98 triệu; kịch bản so sánh LF = 70, U = 4 với LF = 68, U = 2 (số liệu giả định).",
+      "config": { "population": 98, "laborForce": 70, "unemployed": 4 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Ba loại thất nghiệp và cách giảm tương ứng. Cặp nào đúng?",
+        "options": ["Thất nghiệp cơ cấu – giảm bằng kích cầu", "Thất nghiệp chu kỳ – giảm khi tổng cầu phục hồi nhờ chính sách kích thích", "Thất nghiệp tạm thời – xóa bỏ hoàn toàn bằng lương tối thiểu", "Thất nghiệp chu kỳ – chỉ giảm bằng đào tạo lại"],
+        "answerIndex": 1,
+        "explanation": "Thất nghiệp chu kỳ gắn với suy thoái, phục hồi tổng cầu (tài khóa, tiền tệ) giúp giảm; cơ cấu cần đào tạo lại, tạm thời cần thông tin và thời gian tìm việc."
+      },
+      {
+        "question": "Khi 2 triệu người thất nghiệp ngừng tìm việc và rời lực lượng lao động, điều gì xảy ra với tỷ lệ thất nghiệp công bố?",
+        "options": ["Tăng lên 7%", "Giảm xuống khoảng 2,94% dù số người có việc không đổi", "Không thay đổi", "Bằng 0"],
+        "answerIndex": 1,
+        "explanation": "U giảm còn 2 triệu, LF giảm còn 68 triệu nên u = 2/68 ≈ 2,94%, giảm mạnh dù thực tế người dân khó khăn hơn — con số đẹp là do lực lượng lao động bị thu hẹp."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Trong kịch bản 2 triệu người rời lực lượng lao động (Pop 98, LF 68, U 2, E 66), tính tỷ lệ tham gia lao động, tỷ lệ có việc và so sánh với trước (LFPR 71,43%, tỷ lệ có việc 67,35%). Nêu nhận xét.",
+        "answer": "LFPR = 68/98 ≈ 69,39% (giảm 2,04 điểm phần trăm); tỷ lệ có việc = 66/98 ≈ 67,35% (không đổi). Tỷ lệ thất nghiệp giảm nhưng chất lượng thị trường lao động xấu hơn vì người rời lực lượng lao động không tìm việc nữa",
+        "steps": ["LFPR mới = 68/98×100 ≈ 69,39%; trước là 71,43% ⇒ giảm khoảng 2,04 điểm phần trăm.", "Tỷ lệ có việc 66/98 ≈ 67,35% không đổi.", "Tỷ lệ thất nghiệp 2/68 ≈ 2,94% < 5,71% nhưng do mẫu số LF giảm, không phải do tạo thêm việc."]
+      },
+      {
+        "question": "Nêu hai chi phí kinh tế và một chi phí xã hội của thất nghiệp dài hạn.",
+        "answer": "Kinh tế: mất sản lượng/GDP dưới tiềm năng; giảm thu ngân sách và tăng chi trợ cấp/thất nghiệp mất kỹ năng. Xã hội: suy giảm sức khỏe tinh thần, gia đình bất ổn và gia tăng bất ổn xã hội/tội phạm",
+        "steps": ["Chi phí kinh tế vĩ mô: nguồn lực lao động nhàn rỗi, GDP thấp hơn tiềm năng.", "Chi phí tài khóa: thu thuế giảm, chi hỗ trợ tăng.", "Chi phí xã hội: stress, bệnh tật, mất lòng tin, bất ổn."]
+      }
+    ],
+    "summary": [
+      "Thất nghiệp gây mất sản lượng, tổn thất thu nhập, kỹ năng mai một, gánh nặng ngân sách và hệ quả xã hội.",
+      "Tỷ lệ thất nghiệp công bố có thể giảm giả tạo khi người lao động chán nản rời lực lượng lao động.",
+      "Cần đọc kèm tỷ lệ tham gia, thiếu việc làm, tiền lương thực và thất nghiệp dài hạn."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 15 (Thất nghiệp): thất nghiệp tạm thời, cơ cấu, chu kỳ; đánh giá thống kê thất nghiệp (người lao động chán nản, thiếu việc làm)",
+      "printPages": "58–83",
+      "pdfPages": "59–84",
+      "note": "Số liệu ví dụ là giả định; hệ số Okun 2% là quy tắc gần đúng minh họa, không phải định luật chính xác."
+    }
+  }
+]

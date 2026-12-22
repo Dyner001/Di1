@@ -1,0 +1,401 @@
+[
+  {
+    "id": "micro-2-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch02",
+    "title": "Cầu và quy luật cầu",
+    "slug": "cau-va-quy-luat-cau",
+    "description": "Phân tích quyết định mua hàng và mối quan hệ giữa giá với lượng cầu.",
+    "learningObjectives": [
+      "Phân biệt cầu với lượng cầu",
+      "Giải thích quy luật cầu bằng chi phí cơ hội và lợi ích cận biên",
+      "Tính lượng cầu từ một hàm tuyến tính"
+    ],
+    "prerequisites": "Không bắt buộc.",
+    "estimatedMinutes": 12,
+    "difficulty": "Cơ bản",
+    "scenario": "Buổi sáng trước cổng trường, quán cà phê mang đi bán một ly 20 nghìn đồng và có khá đông khách. Hôm sau quán tăng lên 30 nghìn đồng, nhiều sinh viên chuyển sang mua sữa đậu hoặc tự pha ở nhà. Vì sao giá tăng lại làm lượng mua giảm?",
+    "sections": [
+      {
+        "heading": "Bản chất của cầu",
+        "explanation": "Cầu mô tả lượng hàng hóa người mua vừa muốn vừa có khả năng mua ở các mức giá khác nhau, trong một khoảng thời gian xác định. Mong muốn đơn thuần chưa đủ để tạo thành cầu nếu người mua không có khả năng thanh toán.",
+        "keyPoints": [
+          "Cầu là mối quan hệ giữa nhiều mức giá và lượng mua tương ứng.",
+          "Lượng cầu là một con số cụ thể tại một mức giá.",
+          "Cầu gắn với một thời kỳ nhất định, ví dụ số ly mỗi ngày, không phải một khoảnh khắc."
+        ]
+      },
+      {
+        "heading": "Quy luật cầu",
+        "explanation": "Khi các yếu tố khác giữ nguyên, giá hàng hóa tăng thường làm lượng cầu giảm. Giá cao khiến người mua cân nhắc thay thế bằng hàng hóa khác và làm giảm lợi ích của đơn vị tiêu dùng tiếp theo.",
+        "keyPoints": [
+          "Giá và lượng cầu thường biến động ngược chiều.",
+          "Đây là di chuyển dọc theo đường cầu khi chỉ giá của chính hàng hóa thay đổi.",
+          "Quy luật cầu là xu hướng phổ biến, không phải định luật tuyệt đối cho mọi hàng hóa."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Hàm cầu tuyến tính",
+        "expression": "Qd = a − bP",
+        "variables": [
+          { "symbol": "Qd", "meaning": "Lượng cầu trong kỳ" },
+          { "symbol": "a", "meaning": "Lượng cầu giả định khi giá bằng 0 trong mô hình" },
+          { "symbol": "b", "meaning": "Mức giảm lượng cầu khi giá tăng một đơn vị; b > 0" },
+          { "symbol": "P", "meaning": "Giá của hàng hóa" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Cầu cà phê mang đi",
+        "context": "Một quầy ước lượng Qd = 120 − 3P (giả định), trong đó P tính bằng nghìn đồng/ly và Qd là số ly mỗi ngày.",
+        "calculation": "Nếu P = 20 nghìn đồng thì Qd = 120 − 3×20 = 60 ly. Nếu P = 30 nghìn đồng thì Qd = 120 − 3×30 = 30 ly.",
+        "interpretation": "Giá tăng 10 nghìn đồng làm lượng cầu giảm 30 ly trong mô hình. Kết quả chỉ minh họa quan hệ tuyến tính trong phạm vi giá đang xét, không phải dự báo thực tế."
+      }
+    ],
+    "simulation": {
+      "type": "demand-curve",
+      "question": "Khi tăng giá, lượng cầu trong mô hình thay đổi thế nào?",
+      "assumptions": "Thu nhập, thị hiếu, giá hàng thay thế và các yếu tố khác được giữ nguyên; hàm cầu là Qd = 100 − 2P (giả định)."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Nếu giá chính hàng hóa giảm, điều gì xảy ra với lượng cầu theo quy luật cầu?",
+        "options": ["Lượng cầu thường tăng", "Đường cầu chắc chắn dịch trái", "Cầu luôn không đổi", "Không thể xác định vì giá không liên quan"],
+        "answerIndex": 0,
+        "explanation": "Giá giảm làm lượng cầu tăng khi các yếu tố khác không đổi; đó là di chuyển dọc đường cầu."
+      },
+      {
+        "question": "Một người rất thích trà sữa nhưng không có tiền mua. Theo kinh tế học, người đó có tạo thành cầu không?",
+        "options": ["Có, vì thích là đủ", "Không, vì thiếu khả năng thanh toán", "Có, nếu quán ở gần nhà", "Không, vì trà sữa là hàng thay thế"],
+        "answerIndex": 1,
+        "explanation": "Cầu đòi hỏi cả mong muốn lẫn khả năng mua; chỉ thích mà không có khả năng thanh toán thì chưa phải cầu."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với Qd = 90 − 2P, hãy tính Qd khi P = 15.",
+        "answer": "60",
+        "steps": ["Thay P = 15 vào hàm cầu.", "Qd = 90 − 2×15 = 60 đơn vị."]
+      },
+      {
+        "question": "Giá vé xe buýt tăng từ 7 nghìn lên 10 nghìn đồng, số lượt đi của sinh viên giảm. Đây là sự thay đổi của cầu hay lượng cầu?",
+        "answer": "Lượng cầu giảm (di chuyển dọc đường cầu)",
+        "steps": ["Chỉ giá của chính dịch vụ xe buýt thay đổi.", "Các yếu tố ngoài giá như thu nhập, thời tiết giữ nguyên.", "Do đó lượng cầu giảm và đi lên theo chiều giá tăng trên cùng đường cầu."]
+      }
+    ],
+    "summary": [
+      "Cầu cần có cả mong muốn và khả năng mua.",
+      "Quy luật cầu mô tả quan hệ ngược chiều giữa giá và lượng cầu, khi yếu tố khác không đổi.",
+      "Giá thay đổi làm di chuyển dọc đường cầu chứ không làm đường cầu dịch chuyển."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.2.1 Cầu",
+      "printPages": "51–54",
+      "pdfPages": "53–56",
+      "note": "Số liệu trong ví dụ và mô phỏng là giả định phục vụ học tập."
+    }
+  },
+  {
+    "id": "micro-2-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch02",
+    "title": "Cung và quy luật cung",
+    "slug": "cung-va-quy-luat-cung",
+    "description": "Phân tích quyết định bán hàng và mối quan hệ giữa giá với lượng cung.",
+    "learningObjectives": [
+      "Phân biệt cung với lượng cung",
+      "Giải thích quy luật cung dựa trên chi phí và lợi nhuận kỳ vọng",
+      "Tính lượng cung từ một hàm tuyến tính"
+    ],
+    "prerequisites": "Nên học trước bài Cầu và quy luật cầu.",
+    "estimatedMinutes": 12,
+    "difficulty": "Cơ bản",
+    "scenario": "Sáng chủ nhật, người bán rau ở chợ quyết định mang nhiều rau ra hơn bình thường vì cuối tuần giá rau thường cao hơn. Ngược lại, khi giá cà chua xuống quá thấp, bà dọn bớt hàng vì bán không đủ bù công hái.",
+    "sections": [
+      {
+        "heading": "Cung là gì?",
+        "explanation": "Cung thể hiện lượng hàng hóa mà người bán sẵn lòng và có khả năng đưa ra thị trường ở các mức giá khác nhau trong một khoảng thời gian.",
+        "keyPoints": [
+          "Cung phụ thuộc vào giá và năng lực sản xuất.",
+          "Lượng cung là con số ứng với một mức giá cụ thể."
+        ]
+      },
+      {
+        "heading": "Quy luật cung",
+        "explanation": "Khi các yếu tố khác không đổi, giá bán cao hơn thường làm doanh nghiệp sẵn lòng cung ứng nhiều hơn vì doanh thu kỳ vọng có thể bù đắp chi phí của các đơn vị sản xuất bổ sung.",
+        "keyPoints": [
+          "Giá và lượng cung thường biến động cùng chiều.",
+          "Thay đổi giá của chính hàng hóa tạo di chuyển dọc đường cung.",
+          "Chi phí đầu vào hay công nghệ thay đổi sẽ làm dịch chuyển cả đường cung."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Hàm cung tuyến tính",
+        "expression": "Qs = c + dP",
+        "variables": [
+          { "symbol": "Qs", "meaning": "Lượng cung trong kỳ" },
+          { "symbol": "c", "meaning": "Mức lượng cung tại giá bằng 0 trong mô hình" },
+          { "symbol": "d", "meaning": "Mức tăng lượng cung khi giá tăng một đơn vị; d > 0" },
+          { "symbol": "P", "meaning": "Giá của hàng hóa" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Quầy rau buổi sáng",
+        "context": "Lượng rau người bán đem ra chợ được mô phỏng bởi Qs = 10 + 2P (giả định), P tính bằng nghìn đồng/bó.",
+        "calculation": "Nếu P = 15 nghìn đồng thì Qs = 10 + 2×15 = 40 bó. Nếu P = 5 nghìn đồng thì Qs = 10 + 2×5 = 20 bó.",
+        "interpretation": "Mô hình giả định chi phí đầu vào và điều kiện thời tiết không đổi."
+      }
+    ],
+    "simulation": {
+      "type": "supply-curve",
+      "question": "Tăng giá đầu ra tác động thế nào đến lượng cung trong mô hình?",
+      "assumptions": "Chi phí đầu vào, công nghệ và số lượng người bán giữ nguyên; hàm cung là Qs = 20 + 2P (giả định)."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Khi giá bán tăng và các yếu tố khác không đổi, lượng cung thường thế nào?",
+        "options": ["Tăng", "Giảm", "Bằng 0", "Đường cung dịch trái"],
+        "answerIndex": 0,
+        "explanation": "Giá cao hơn khuyến khích cung ứng thêm theo quy luật cung."
+      },
+      {
+        "question": "Điều gì làm đường cung dịch chuyển chứ không phải di chuyển dọc đường cung?",
+        "options": ["Giá bán của chính hàng hóa tăng", "Giá nguyên liệu đầu vào giảm", "Người mua thích hàng hơn", "Số lượng người mua tăng"],
+        "answerIndex": 1,
+        "explanation": "Giá đầu vào là yếu tố ngoài giá của hàng hóa nên làm cả đường cung dịch chuyển (sang phải khi chi phí giảm)."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Nếu Qs = 8 + 4P, hãy tính Qs khi P = 7.",
+        "answer": "36",
+        "steps": ["Thay P = 7.", "Qs = 8 + 4×7 = 36 đơn vị."]
+      },
+      {
+        "question": "Giá cà phê hạt tăng mạnh. Điều gì xảy ra với đường cung cà phê xay của các quán?",
+        "answer": "Cung giảm, đường cung dịch sang trái",
+        "steps": ["Hạt cà phê là nguyên liệu đầu vào.", "Chi phí sản xuất mỗi ly tăng.", "Ở mỗi mức giá, quán sẵn lòng bán ít hơn nên đường cung dịch trái."]
+      }
+    ],
+    "summary": [
+      "Cung là quan hệ giữa giá và lượng người bán sẵn lòng bán.",
+      "Quy luật cung: giá tăng thường làm lượng cung tăng.",
+      "Cần phân biệt thay đổi lượng cung do giá với dịch chuyển cung do yếu tố khác."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.2.2 Cung",
+      "printPages": "55–58",
+      "pdfPages": "57–60",
+      "note": "Số liệu trong ví dụ và mô phỏng là giả định phục vụ học tập."
+    }
+  },
+  {
+    "id": "micro-2-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch02",
+    "title": "Các yếu tố làm dịch chuyển cung và cầu",
+    "slug": "cac-yeu-to-dich-chuyen",
+    "description": "Phân biệt thay đổi lượng giao dịch do giá với sự thay đổi của toàn bộ điều kiện thị trường.",
+    "learningObjectives": [
+      "Nhận diện yếu tố ngoài giá làm dịch chuyển đường cầu",
+      "Nhận diện yếu tố ngoài giá làm dịch chuyển đường cung",
+      "Dự đoán hướng dịch chuyển trong tình huống đơn giản"
+    ],
+    "prerequisites": "Hoàn thành bài Cầu và quy luật cầu, Cung và quy luật cung.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Vào mùa mưa kéo dài, rau ở chợ vừa ít hơn vừa đắt hơn. Cùng lúc, một quán trà sữa mới khai trương gần trường khiến nhiều bạn chuyển sang uống trà sữa thay cà phê. Có phải giá thay đổi làm thay đổi lượng mua, hay cả đường cầu, đường cung đã dịch chuyển?",
+    "sections": [
+      {
+        "heading": "Dịch chuyển cầu",
+        "explanation": "Thu nhập, thị hiếu, kỳ vọng, số người mua và giá hàng liên quan có thể làm thay đổi lượng mua ở mọi mức giá. Khi đó toàn bộ đường cầu dịch chuyển.",
+        "keyPoints": [
+          "Thu nhập tăng có thể làm cầu hàng thông thường tăng.",
+          "Giá hàng thay thế tăng có thể làm cầu hàng đang xét tăng.",
+          "Số người mua tăng làm cầu dịch sang phải."
+        ]
+      },
+      {
+        "heading": "Dịch chuyển cung",
+        "explanation": "Chi phí đầu vào, công nghệ, thuế, trợ cấp, kỳ vọng và số người bán có thể thay đổi lượng người bán sẵn lòng cung ứng tại mọi mức giá.",
+        "keyPoints": [
+          "Chi phí đầu vào giảm thường làm cung tăng.",
+          "Công nghệ tốt hơn thường dịch chuyển cung sang phải.",
+          "Thời tiết xấu làm mùa vụ giảm thường dịch cung sang trái."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Mùa mưa và giá rau",
+        "context": "Mưa kéo dài làm giảm lượng rau thu hoạch được tại mỗi mức giá (giả định).",
+        "calculation": "Đường cung dịch sang trái; nếu cầu giữ nguyên, cân bằng mới thường có giá cao hơn và lượng thấp hơn.",
+        "interpretation": "Kết luận là dự đoán mô hình khi các yếu tố khác được giữ cố định."
+      },
+      {
+        "title": "Trà sữa mới khai trương",
+        "context": "Trà sữa là hàng thay thế gần gũi của cà phê mang đi (giả định).",
+        "calculation": "Cầu cà phê giảm tại mọi mức giá nên đường cầu dịch sang trái; nếu cung cà phê không đổi, giá và lượng cân bằng cà phê đều giảm.",
+        "interpretation": "Giá cà phê có thể không tăng, nhưng lượng bán giảm vì thị hiếu và lựa chọn thay thế đã thay đổi."
+      }
+    ],
+    "simulation": {
+      "type": "shift-curves",
+      "question": "Kéo đường cung sang trái. Điều gì xảy ra với điểm giao cung cầu?",
+      "assumptions": "Chỉ một đường dịch chuyển mỗi lần; các yếu tố còn lại cố định."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Giá phân bón tăng làm thay đổi cung rau như thế nào?",
+        "options": ["Cung rau thường giảm", "Lượng cầu rau giảm dọc đường cầu", "Cầu rau chắc chắn tăng", "Không ảnh hưởng đến người bán"],
+        "answerIndex": 0,
+        "explanation": "Phân bón là đầu vào; chi phí cao hơn làm người bán cung ứng ít hơn tại mỗi mức giá."
+      },
+      {
+        "question": "Thu nhập của sinh viên tăng nhờ học bổng, họ mua nhiều trà sữa hơn ở mọi mức giá. Điều gì đã xảy ra?",
+        "options": ["Lượng cầu tăng do giá giảm", "Đường cầu trà sữa dịch sang phải", "Đường cung trà sữa dịch sang trái", "Giá trà sữa chắc chắn giảm"],
+        "answerIndex": 1,
+        "explanation": "Thu nhập là yếu tố ngoài giá nên làm cả đường cầu dịch phải, không phải di chuyển dọc đường cầu."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một món ăn trở nên phổ biến hơn trên mạng xã hội. Yếu tố nào thay đổi?",
+        "answer": "Cầu tăng",
+        "steps": ["Thị hiếu của người mua thay đổi.", "Ở mỗi mức giá, nhiều người muốn mua hơn.", "Đường cầu dịch sang phải."]
+      },
+      {
+        "question": "Một máy móc mới giúp quán pha cà phê nhanh hơn, giảm chi phí mỗi ly. Phân tích tác động ngắn hạn đến thị trường cà phê (cung không đổi).",
+        "answer": "Đường cung dịch phải, giá cân bằng giảm và lượng cân bằng tăng",
+        "steps": ["Công nghệ tốt hơn làm chi phí giảm.", "Ở mỗi mức giá, quán sẵn lòng cung nhiều hơn nên cung dịch phải.", "Cầu giữ nguyên, giao điểm mới có giá thấp hơn và lượng cao hơn."]
+      }
+    ],
+    "summary": [
+      "Giá của chính hàng hóa làm thay đổi lượng cầu/lượng cung trên đường.",
+      "Yếu tố ngoài giá làm dịch chuyển toàn bộ đường cung hoặc cầu.",
+      "Khi chỉ một đường dịch chuyển, giá và lượng cân bằng thay đổi theo hướng dự đoán được."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.3 Sự thay đổi của giá và lượng cân bằng",
+      "printPages": "63–77",
+      "pdfPages": "65–79",
+      "note": "Các tình huống được xây dựng giả định phục vụ học tập."
+    }
+  },
+  {
+    "id": "micro-2-4",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch02",
+    "title": "Di chuyển trên đường cong và dịch chuyển đường cong",
+    "slug": "di-chuyen-va-dich-chuyen",
+    "description": "Phân biệt thay đổi lượng giao dịch do giá với sự thay đổi của toàn bộ điều kiện thị trường, kèm tác động lên cân bằng.",
+    "learningObjectives": [
+      "Phân biệt di chuyển dọc đường cung/cầu với dịch chuyển cả đường",
+      "Xác định giá và lượng cân bằng từ hàm cung, hàm cầu tuyến tính",
+      "Giải thích trạng thái thiếu hụt và dư thừa khi giá lệch cân bằng"
+    ],
+    "prerequisites": "Hoàn thành bài Các yếu tố làm dịch chuyển cung và cầu.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Quán trà sữa gần trường niêm yết giá 25 nghìn đồng/ly. Thấy đông khách, quán tăng lên 35 nghìn đồng và lượng khách giảm. Sau đó một trào lưu mới khiến nhiều bạn tìm đến trà sữa hơn ở mọi mức giá. Hai lần thay đổi này khác nhau ở điểm nào?",
+    "sections": [
+      {
+        "heading": "Di chuyển dọc đường",
+        "explanation": "Khi chỉ giá của chính hàng hóa thay đổi, lượng cung hoặc lượng cầu thay đổi tại một mức giá khác trên cùng một đường cong. Đây là sự thay đổi của lượng cầu hoặc lượng cung.",
+        "keyPoints": [
+          "Nguyên nhân duy nhất: giá của chính hàng hóa đó.",
+          "Trên đồ thị là di chuyển từ điểm này sang điểm khác dọc theo đường."
+        ]
+      },
+      {
+        "heading": "Dịch chuyển đường",
+        "explanation": "Khi các yếu tố ngoài giá thay đổi, toàn bộ đường cung hoặc cầu dịch sang phải (tăng) hay sang trái (giảm), làm thay đổi cân bằng thị trường.",
+        "keyPoints": [
+          "Dịch phải là tăng ở mọi mức giá; dịch trái là giảm.",
+          "Giá cân bằng và lượng cân bằng thay đổi tùy đường nào dịch chuyển."
+        ]
+      },
+      {
+        "heading": "Tìm cân bằng từ hàm cung, cầu",
+        "explanation": "Cân bằng xảy ra khi lượng cung bằng lượng cầu. Với hàm tuyến tính, ta đặt Qd = Qs để giải giá cân bằng rồi thay lại tìm lượng cân bằng. Nếu giá thấp hơn giá cân bằng thì Qd > Qs gây thiếu hụt; nếu giá cao hơn thì Qs > Qd gây dư thừa.",
+        "keyPoints": [
+          "Giải phương trình Qd = Qs để tìm P*, sau đó tính Q*.",
+          "Giá thấp hơn P*: thiếu hụt; giá cao hơn P*: dư thừa.",
+          "Thiếu hụt và dư thừa thường tạo áp lực kéo giá về P* theo thời gian."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Điều kiện cân bằng thị trường",
+        "expression": "Qd = Qs",
+        "variables": [
+          { "symbol": "Qd", "meaning": "Lượng cầu ở mức giá P" },
+          { "symbol": "Qs", "meaning": "Lượng cung ở mức giá P" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Cân bằng trà sữa",
+        "context": "Giả định Qd = 100 − 2P và Qs = 20 + 2P với P tính bằng nghìn đồng/ly, Q tính bằng ly/ngày.",
+        "calculation": "Đặt 100 − 2P = 20 + 2P → 80 = 4P → P* = 20 nghìn đồng. Thay lại: Q* = 100 − 2×20 = 60 ly. Nếu quán bán giá 25 nghìn đồng: Qd = 50 ly, Qs = 70 ly → dư thừa 20 ly. Nếu bán giá 15 nghìn đồng: Qd = 70 ly, Qs = 50 ly → thiếu hụt 20 ly.",
+        "interpretation": "Mô hình cho thấy giá lệch khỏi P* tạo ra thiếu hụt hoặc dư thừa; số liệu là giả định để luyện cách tính."
+      }
+    ],
+    "simulation": {
+      "type": "equilibrium-shift",
+      "question": "Tăng cầu rồi quan sát giá và lượng cân bằng mới.",
+      "assumptions": "Các hệ số cung giữ nguyên trong lần thử này; nền là Qd = 100 − 2P và Qs = 20 + 2P (giả định)."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Giá bán thịt tăng làm người bán tăng lượng đưa ra. Đây là gì?",
+        "options": ["Di chuyển dọc đường cung", "Đường cung dịch phải", "Đường cầu dịch trái", "Cung biến mất"],
+        "answerIndex": 0,
+        "explanation": "Nguyên nhân là giá của chính sản phẩm thay đổi, nên đây là di chuyển dọc đường cung."
+      },
+      {
+        "question": "Với Qd = 100 − 2P và Qs = 20 + 2P, nếu thị trường đang ở giá 25 nghìn đồng thì điều gì xảy ra?",
+        "options": ["Thiếu hụt 20 sản phẩm", "Dư thừa 20 sản phẩm", "Cân bằng tại Q = 60", "Lượng cầu lớn hơn lượng cung"],
+        "answerIndex": 1,
+        "explanation": "Tại P = 25: Qd = 100 − 50 = 50, Qs = 20 + 50 = 70, nên dư thừa 70 − 50 = 20 sản phẩm. Giá cao hơn giá cân bằng 20 tạo dư thừa."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Nêu tác động ngắn hạn khi cầu tăng còn cung không đổi.",
+        "answer": "Giá cân bằng tăng và lượng cân bằng tăng",
+        "steps": ["Cầu dịch sang phải.", "Đường cung giữ nguyên.", "Giao điểm mới nằm ở mức giá và lượng lớn hơn."]
+      },
+      {
+        "question": "Cho Qd = 120 − 2P và Qs = 2P. Tìm giá và lượng cân bằng. Nếu giá thị trường là 20 thì thiếu hụt hay dư thừa bao nhiêu?",
+        "answer": "P* = 30, Q* = 60; tại P = 20 thiếu hụt 40",
+        "steps": ["Đặt 120 − 2P = 2P → 120 = 4P → P* = 30.", "Q* = 2×30 = 60.", "Tại P = 20: Qd = 80, Qs = 40, thiếu hụt 80 − 40 = 40."]
+      }
+    ],
+    "summary": [
+      "Giá của chính hàng hóa gây di chuyển dọc đường cung/cầu.",
+      "Yếu tố ngoài giá gây dịch chuyển cả đường, làm đổi cân bằng.",
+      "Cân bằng tìm bằng Qd = Qs; lệch giá tạo thiếu hụt hoặc dư thừa."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.2.3 và 2.3",
+      "printPages": "58–78",
+      "pdfPages": "60–80",
+      "note": "Số liệu và tình huống là giả định phục vụ học tập."
+    }
+  }
+]

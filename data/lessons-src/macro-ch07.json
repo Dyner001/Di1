@@ -1,0 +1,449 @@
+[
+  {
+    "id": "macro-7-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch07",
+    "title": "Tiền là gì? Chức năng và các thước đo tiền",
+    "slug": "tien-la-gi-chuc-nang-va-cac-thuoc-do-tien",
+    "description": "Hiểu ba chức năng của tiền, khái niệm thanh khoản và phân biệt các thước đo tiền M0, M1, M2.",
+    "learningObjectives": [
+      "Nêu ba chức năng của tiền và giải thích vì sao tiền giảm chi phí trao đổi",
+      "Phân biệt tiền pháp định với tài sản không phải tiền như thẻ tín dụng",
+      "Tính M1, M2 từ các thành phần tiền và so sánh mức thanh khoản"
+    ],
+    "prerequisites": "Hoàn thành chương 3 (lạm phát) và chương 5 (mô hình AD–AS).",
+    "estimatedMinutes": 15,
+    "difficulty": "Dễ",
+    "scenario": "Hãy tưởng tượng một khu chợ không có tiền: người trồng lúa muốn đổi gạo lấy cá, nhưng người đánh cá lại chỉ cần giày. Để đổi được, người trồng lúa phải đi tìm đúng người có giày mà lại muốn lúa — rất mất thời gian. Tiền xuất hiện để giải quyết vấn đề đó. Vậy tiền phải làm được những chức năng nào, và vì sao không phải mọi thứ có giá trị đều được gọi là tiền?",
+    "sections": [
+      {
+        "heading": "Ba chức năng của tiền",
+        "explanation": "Trong kinh tế học, tiền là tập hợp các tài sản mà người ta thường xuyên dùng để mua hàng hóa, dịch vụ trong tương lai gần. Tiền có ba chức năng: (1) phương tiện trao đổi — thứ được người bán chấp nhận khi thanh toán, giúp loại bỏ yêu cầu “hàng đổi hàng phải trùng khớp nhu cầu” và giảm chi phí giao dịch; (2) đơn vị đếm (đo lường) giá trị — thước đo chung để niêm yết giá, ghi hợp đồng, hạch toán nợ, tránh phải biểu diễn vô số tỷ giá giữa các hàng hóa; (3) phương tiện cất trữ giá trị — chuyển sức mua từ hiện tại sang tương lai. Tiền mặt có tính thanh khoản cao nhất (dễ chuyển thành phương tiện trao đổi mà hầu như không mất giá), nhưng khi lạm phát cao, tiền mặt là kênh cất trữ giá trị kém, người dân có xu hướng giữ tài sản khác. Một tài sản đôi khi mất một chức năng mà vẫn được dùng ở chức năng khác: tiền pháp định (tiền giấy, tiền xu do nhà nước phát hành và bắt buộc lưu hành) không có giá trị nội tại như vàng nhưng vẫn là phương tiện trao đổi nhờ niềm tin và quy định pháp lý.",
+        "keyPoints": [
+          "Ba chức năng: phương tiện trao đổi, đơn vị đếm giá trị, phương tiện cất trữ giá trị.",
+          "Thanh khoản là mức dễ dàng chuyển một tài sản thành tiền mà không bị lỗ đáng kể.",
+          "Tiền pháp định có giá trị trao đổi nhờ được chấp nhận, không nhất thiết nhờ giá trị nội tại."
+        ]
+      },
+      {
+        "heading": "Các thước đo tiền và tài sản không phải tiền",
+        "explanation": "Vì nhiều tài sản có mức thanh khoản khác nhau, thống kê tiền được chia theo độ rộng. Tiền cơ sở (M0) hay tiền mặt lưu hành cộng dự trữ ngân hàng là tiền do ngân hàng trung ương tạo ra. M1 gồm tiền mặt ngoài hệ thống ngân hàng cộng tiền gửi không kỳ hạn (trả theo yêu cầu, rút hoặc chuyển khoản ngay) — những phương tiện thanh toán trực tiếp. M2 gồm M1 cộng tiền gửi có kỳ hạn nhỏ, tiền gửi tiết kiệm và một số quỹ thị trường tiền — kém thanh khoản hơn nhưng vẫn có thể chuyển thành tiền khi cần. Phân biệt các công cụ giao dịch với tiền: thẻ ghi nợ (debit card) rút trực tiếp từ tiền gửi không kỳ hạn nên chỉ là cách truy cập tiền; thẻ tín dụng (credit card) cho phép trả sau và tạo khoản nợ — không phải tiền, và khi trả hóa đơn thẻ thì tiền gửi mới giảm. Tiền điện tử/mobile money cũng chỉ là tiền khi được chấp nhận rộng rãi làm phương tiện thanh toán.",
+        "keyPoints": [
+          "M1 = tiền mặt ngoài ngân hàng + tiền gửi không kỳ hạn.",
+          "M2 = M1 + tiền gửi có kỳ hạn/tiết kiệm + khoản gần tiền khác.",
+          "Thẻ tín dụng là công cụ vay trả sau, không phải tiền."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Các thước đo tiền (đơn giản hóa)",
+        "expression": "M1 = C + D;  M2 = M1 + T + S",
+        "variables": [
+          { "symbol": "C", "meaning": "Tiền mặt ngoài hệ thống ngân hàng" },
+          { "symbol": "D", "meaning": "Tiền gửi không kỳ hạn tại ngân hàng" },
+          { "symbol": "T", "meaning": "Tiền gửi có kỳ hạn (quy mô nhỏ)" },
+          { "symbol": "S", "meaning": "Tiền gửi tiết kiệm và các khoản gần tiền khác" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Tính M1 và M2 từ các thành phần tiền",
+        "context": "Giả định một nền kinh tế có: tiền mặt ngoài hệ thống ngân hàng 400 nghìn tỷ đồng; tiền gửi không kỳ hạn 1.200 nghìn tỷ; tiền gửi có kỳ hạn nhỏ 600 nghìn tỷ; tiền gửi tiết kiệm 800 nghìn tỷ.",
+        "calculation": "M1 = C + D = 400 + 1.200 = 1.600 nghìn tỷ. M2 = M1 + tiền gửi có kỳ hạn + tiền gửi tiết kiệm = 1.600 + 600 + 800 = 3.000 nghìn tỷ. Tỷ trọng tiền mặt trong M1 = 400/1.600 = 25%.",
+        "interpretation": "Tiền mặt và tiền gửi không kỳ hạn đều là phương tiện thanh toán trực tiếp nên cùng nằm trong M1; tiền gửi tiết kiệm chỉ vào M2 vì muốn dùng để mua hàng ngay phải rút ra. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi tình huống minh họa rõ nhất chức năng nào của tiền?",
+      "assumptions": "Phân loại theo ba chức năng cổ điển của tiền; một vật có thể dùng ở nhiều chức năng nhưng mỗi tình huống nhấn mạnh một chức năng.",
+      "config": {
+        "title": "Chức năng nào của tiền?",
+        "categories": ["Phương tiện trao đổi", "Đơn vị đếm/đo giá trị", "Phương tiện cất trữ giá trị"],
+        "items": [
+          { "text": "Bạn trả 35 nghìn đồng tiền mặt để mua một ly trà sữa.", "category": 0, "explanation": "Tiền được dùng trực tiếp để thanh toán khi mua hàng ⇒ phương tiện trao đổi." },
+          { "text": "Một chiếc xe máy được niêm yết giá 30 triệu đồng trên tem giá.", "category": 1, "explanation": "Tiền làm thước đo chung để biểu diễn giá trị ⇒ đơn vị đếm giá trị." },
+          { "text": "Gia đình để dành 50 triệu đồng tiền mặt trong két sắt cho năm sau.", "category": 2, "explanation": "Tiền được giữ để chuyển sức mua sang tương lai ⇒ phương tiện cất trữ giá trị." },
+          { "text": "Hợp đồng vay ghi rõ khoản nợ là 10 triệu đồng phải hoàn trả sau 6 tháng.", "category": 1, "explanation": "Tiền là đơn vị ghi nhận và đo lường khoản nợ ⇒ đơn vị đếm giá trị." },
+          { "text": "Người bán nhận tiền mặt từ khách rồi dùng ngay số tiền đó trả cho nhà cung cấp.", "category": 0, "explanation": "Tiền luân chuyển để thanh toán giao dịch ⇒ phương tiện trao đổi." },
+          { "text": "Lạm phát 15% khiến 20 triệu đồng để trong tủ mua được ít hàng hơn năm ngoái.", "category": 2, "explanation": "Tình huống nói về việc giữ tiền để duy trì sức mua; lạm phát làm chức năng cất trữ giá trị của tiền bị bào mòn." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Thẻ tín dụng (credit card) có được tính là tiền không?",
+        "options": ["Có, vì nó được dùng để thanh toán ở cửa hàng", "Không, vì nó là công cụ vay trả sau; khi quẹt thẻ người dùng tạo một khoản nợ và sau đó trả bằng tiền gửi", "Có, vì nó được ngân hàng phát hành", "Không, vì nó chỉ dùng để rút tiền mặt"],
+        "answerIndex": 1,
+        "explanation": "Thẻ tín dụng cho phép trì hoãn thanh toán và tạo khoản nợ phải trả sau, không phải tài sản dùng làm phương tiện trao đổi. Ngược lại, thẻ ghi nợ chỉ là cách rút tiền gửi không kỳ hạn (thành phần của M1)."
+      },
+      {
+        "question": "Tiền gửi tiết kiệm có kỳ hạn 6 tháng tại ngân hàng thương mại được xếp vào:",
+        "options": ["M1 nhưng không thuộc M2", "Không thuộc M1 nhưng thuộc M2", "Cả M1 và M2", "Không thuộc cả M1 và M2"],
+        "answerIndex": 1,
+        "explanation": "Tiền gửi tiết kiệm kém thanh khoản hơn tiền gửi không kỳ hạn: chưa thể chi tiêu ngay nên không vào M1, nhưng vẫn là khoản tiền gửi có thể chuyển đổi nên nằm trong M2. Nhầm lẫn thường gặp là cho rằng mọi khoản tiền gửi đều là M1."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giả định một nền kinh tế có tiền mặt ngoài ngân hàng 350 nghìn tỷ; tiền gửi không kỳ hạn 1.150 nghìn tỷ; tiền gửi có kỳ hạn nhỏ 900 nghìn tỷ; tiền gửi tiết kiệm 1.100 nghìn tỷ. Tính M1, M2 và tỷ trọng tiền mặt trong M1.",
+        "answer": "M1 = 1.500 nghìn tỷ; M2 = 3.500 nghìn tỷ; tỷ trọng tiền mặt trong M1 = 350/1.500 ≈ 23,33%",
+        "steps": ["M1 = tiền mặt ngoài ngân hàng + tiền gửi không kỳ hạn = 350 + 1.150 = 1.500 nghìn tỷ.", "M2 = M1 + tiền gửi có kỳ hạn + tiền gửi tiết kiệm = 1.500 + 900 + 1.100 = 3.500 nghìn tỷ.", "Tỷ trọng tiền mặt trong M1 = 350/1.500 × 100% ≈ 23,33%."]
+      },
+      {
+        "question": "Giải thích vì sao khi có một vật trung gian được mọi người chấp nhận làm tiền, chi phí giao dịch trong nền kinh tế giảm mạnh so với hàng đổi hàng.",
+        "answer": "Tiền loại bỏ yêu cầu phải tìm người có hàng mình cần và đồng thời cần đúng hàng mình có (trùng khớp nhu cầu kép), đồng thời cung cấp thước đo giá trị chung và kênh cất trữ sức mua",
+        "steps": ["Trong hàng đổi hàng, trao đổi đòi hỏi trùng khớp nhu cầu kép ⇒ tốn thời gian tìm kiếm, thương lượng.", "Khi có tiền làm phương tiện trao đổi, người bán nhận tiền — thứ ai cũng chấp nhận — rồi dùng tiền mua thứ mình cần ở nơi khác.", "Tiền còn là đơn vị đếm chung (giảm số giá cần biết từ n(n−1)/2 xuống n giá) và phương tiện cất trữ sức mua, nhờ đó tiết kiệm thời gian và chi phí giao dịch."]
+      }
+    ],
+    "summary": [
+      "Tiền là tập hợp tài sản được dùng thường xuyên để thanh toán: phương tiện trao đổi, đơn vị đếm giá trị, phương tiện cất trữ giá trị.",
+      "Thanh khoản cao nhất thuộc về tiền mặt và tiền gửi không kỳ hạn (M1).",
+      "M2 bao gồm M1 và các khoản tiền gửi kém thanh khoản hơn; thẻ tín dụng không phải tiền."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Không nằm trong bản trích PDF; chức năng của tiền và các thước đo tiền được biên soạn theo nội dung nhập môn chuẩn",
+      "note": "Bản trích PDF được cung cấp không có chương 16 (Hệ thống tiền tệ); bài này bổ sung kiến thức chuẩn, không trích trang nào từ PDF. Số liệu là giả định."
+    }
+  },
+  {
+    "id": "macro-7-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch07",
+    "title": "Hệ thống ngân hàng thương mại và dự trữ",
+    "slug": "he-thong-ngan-hang-thuong-mai-va-du-tru",
+    "description": "Đọc bảng cân đối ngân hàng thương mại, hiểu dự trữ bắt buộc, dự trữ dư, hoạt động cho vay và rủi ro chạy ngân hàng.",
+    "learningObjectives": [
+      "Phân loại tài sản (Có) và nguồn vốn (Nợ phải trả, vốn chủ sở hữu) của ngân hàng",
+      "Tính dự trữ bắt buộc, dự trữ dư và số tiền có thể cho vay",
+      "Giải thích vì sao hệ thống ngân hàng dự trữ một phần có thể gặp rủi ro chạy ngân hàng"
+    ],
+    "prerequisites": "Hoàn thành bài Tiền là gì? Chức năng và các thước đo tiền.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Bạn gửi tiết kiệm 100 tỷ đồng vào ngân hàng. Vài ngày sau, bạn thấy ngân hàng cho một doanh nghiệp vay tới 90 tỷ. Bạn thắc mắc: “Tiền của tôi vẫn nằm trong tài khoản, sao ngân hàng lại cho vay gần hết?” Ngân hàng thực sự đang làm gì, và điều gì xảy ra nếu nhiều người cùng đến rút tiền một lúc?",
+    "sections": [
+      {
+        "heading": "Bảng cân đối của ngân hàng thương mại",
+        "explanation": "Ngân hàng thương mại là trung gian tài chính: nhận tiền gửi ngắn hạn của người tiết kiệm và cho vay dài hạn hơn cho hộ gia đình, doanh nghiệp. Bảng cân đối gồm hai phía bằng nhau: Tài sản (Có) và Nguồn vốn (Nợ phải trả + Vốn chủ sở hữu). Tài sản (Có): dự trữ (tiền mặt tại quầy và tiền gửi tại ngân hàng trung ương), các khoản cho vay, chứng khoán nắm giữ, tài sản cố định. Nguồn vốn: tiền gửi của dân cư và doanh nghiệp (khoản nợ lớn nhất của ngân hàng — ngân hàng phải trả khi khách yêu cầu), vay liên ngân hàng, vay ngân hàng trung ương, và vốn chủ sở hữu của cổ đông. Điểm then chốt: tiền gửi không kỳ hạn là khoản nợ của ngân hàng nhưng khách hàng vẫn dùng như tiền; ngân hàng chỉ giữ một phần nhỏ dự trữ để đáp ứng rút tiền thường ngày và dùng phần lớn còn lại cho vay — gọi là ngân hàng dự trữ một phần.",
+        "keyPoints": [
+          "Tổng tài sản (Có) = Nợ phải trả + Vốn chủ sở hữu.",
+          "Dự trữ và cho vay là tài sản; tiền gửi là khoản nợ của ngân hàng.",
+          "Ngân hàng dự trữ một phần: chỉ giữ một phần tiền gửi dưới dạng dự trữ."
+        ]
+      },
+      {
+        "heading": "Dự trữ bắt buộc, dự trữ dư và rủi ro chạy ngân hàng",
+        "explanation": "Ngân hàng trung ương quy định tỷ lệ dự trữ bắt buộc rr: ví dụ rr = 10% nghĩa là với 100 tỷ tiền gửi, ngân hàng phải giữ ít nhất 10 tỷ dự trữ. Dự trữ bắt buộc = rr × tiền gửi; dự trữ dư = dự trữ thực tế − dự trữ bắt buộc; ngân hàng có thể cho vay tối đa bằng dự trữ dư. Tỷ lệ dự trữ bắt buộc là một công cụ của chính sách tiền tệ, đồng thời là chuẩn thanh khoản tối thiểu. Tuy nhiên, ngân hàng tạo lợi nhuận từ chênh lệch lãi suất cho vay và lãi suất trả cho tiền gửi, nên có động lực cho vay phần lớn dự trữ dư. Rủi ro: nếu nhiều người gửi đồng loạt rút tiền (chạy ngân hàng), ngân hàng không thể thu hồi khoản cho vay dài hạn ngay để trả; nó mất thanh khoản dù tài sản vẫn có thể lớn hơn nợ (chưa mất khả năng thanh toán). Các thiết chế giảm rủi ro: bảo hiểm tiền gửi (người gửi được trả đến hạn mức nếu ngân hàng đổ vỡ), vai trò người cho vay cuối cùng của ngân hàng trung ương, quy định vốn tự có tối thiểu và giám sát cho vay rủi ro.",
+        "keyPoints": [
+          "Dự trữ bắt buộc = rr × tiền gửi; dự trữ dư = dự trữ thực tế − dự trữ bắt buộc.",
+          "Ngân hàng chỉ giữ phần nhỏ tiền gửi để chi trả, phần lớn dùng cho vay.",
+          "Chạy ngân hàng gây mất thanh khoản; bảo hiểm tiền gửi và NHTW giảm rủi ro lan truyền."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Dự trữ và khả năng cho vay",
+        "expression": "Dự trữ bắt buộc = rr × D;  Dự trữ dư = Dự trữ thực tế − Dự trữ bắt buộc;  Cho vay tối đa = Dự trữ dư",
+        "variables": [
+          { "symbol": "rr", "meaning": "Tỷ lệ dự trữ bắt buộc (dạng thập phân)" },
+          { "symbol": "D", "meaning": "Tiền gửi tại ngân hàng" }
+        ]
+      },
+      {
+        "name": "Bảng cân đối giản lược",
+        "expression": "Dự trữ + Cho vay + Tài sản khác = Tiền gửi + Nợ khác + Vốn chủ sở hữu",
+        "variables": [
+          { "symbol": "Vốn chủ sở hữu", "meaning": "Giá trị còn lại của cổ đông sau khi trừ nợ; đóng vai trò đệm hấp thụ lỗ" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Nhận tiền gửi 100 tỷ, rr = 10%",
+        "context": "Giả định ngân hàng mới nhận khoản tiền gửi không kỳ hạn 100 tỷ đồng, trước đó chưa có tài sản khác ngoài vốn chủ sở hữu (đơn giản hóa bằng 0). Tỷ lệ dự trữ bắt buộc rr = 10%.",
+        "calculation": "Dự trữ bắt buộc = 10% × 100 = 10 tỷ. Nếu giữ đúng 10 tỷ dự trữ (dự trữ dư = 0), ngân hàng cho vay tối đa 100 − 10 = 90 tỷ. Bảng cân đối sau khi cho vay hết: Tài sản (Có): dự trữ 10 + cho vay 90 = 100; Nguồn vốn: tiền gửi 100. Nếu ngân hàng muốn giữ thêm 5 tỷ dự trữ dư: dự trữ thực tế 15, dự trữ bắt buộc 10, dự trữ dư 5, cho vay 85; tổng tài sản 15 + 85 = 100.",
+        "interpretation": "Tiền gửi của khách vẫn là 100 tỷ (khoản nợ ngân hàng phải trả), đồng thời người vay có 90 tỷ tiêu được — khoản cho vay đã “tạo thêm” sức mua. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi khoản sau thuộc Tài sản (Có) hay Nguồn vốn (Nợ phải trả và vốn chủ sở hữu) của ngân hàng thương mại?",
+      "assumptions": "Phân loại theo bảng cân đối kế toán của ngân hàng thương mại.",
+      "config": {
+        "title": "Tài sản hay nguồn vốn?",
+        "categories": ["Tài sản (Có) của ngân hàng", "Nguồn vốn (Nợ phải trả và vốn chủ sở hữu)"],
+        "items": [
+          { "text": "Tiền mặt tại quầy và dự trữ gửi tại ngân hàng trung ương.", "category": 0, "explanation": "Đây là tài sản có tính thanh khoản cao nhất mà ngân hàng nắm giữ." },
+          { "text": "Các khoản cho vay khách hàng doanh nghiệp và hộ gia đình.", "category": 0, "explanation": "Khoản cho vay là tài sản sinh lãi của ngân hàng (quyền thu nợ từ người vay)." },
+          { "text": "Trái phiếu chính phủ mà ngân hàng nắm giữ.", "category": 0, "explanation": "Chứng khoán nắm giữ là tài sản đầu tư của ngân hàng." },
+          { "text": "Tiền gửi của dân cư và doanh nghiệp tại ngân hàng.", "category": 1, "explanation": "Ngân hàng nợ người gửi tiền và phải hoàn trả theo yêu cầu ⇒ nguồn vốn." },
+          { "text": "Khoản ngân hàng vay từ các ngân hàng khác trên thị trường liên ngân hàng.", "category": 1, "explanation": "Đây là khoản nợ phải trả ⇒ nguồn vốn." },
+          { "text": "Vốn chủ sở hữu của các cổ đông ngân hàng.", "category": 1, "explanation": "Vốn chủ sở hữu là nguồn vốn từ chủ sở hữu; nó nằm phía nguồn vốn và là khoản đệm chịu lỗ trước người gửi tiền." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Ngân hàng nhận tiền gửi 200 tỷ, tỷ lệ dự trữ bắt buộc 10%, dự trữ thực tế đúng bằng dự trữ bắt buộc. Số tiền ngân hàng có thể cho vay là:",
+        "options": ["20 tỷ", "180 tỷ", "200 tỷ", "0 đồng"],
+        "answerIndex": 1,
+        "explanation": "Dự trữ bắt buộc = 10% × 200 = 20 tỷ; dự trữ dư = 20 − 20 = 0; ngân hàng cho vay phần còn lại 200 − 20 = 180 tỷ. Nhầm lẫn hay gặp là lấy 10% làm số cho vay hoặc cho rằng ngân hàng phải giữ toàn bộ."
+      },
+      {
+        "question": "Vì sao ngân hàng dự trữ một phần có thể bị “chạy ngân hàng”?",
+        "options": ["Vì ngân hàng nắm quá nhiều trái phiếu chính phủ", "Vì phần lớn tiền gửi được cho vay dài hạn, trong khi khách được quyền rút ngay; nếu nhiều khách rút đồng loạt thì ngân hàng thiếu tiền mặt", "Vì ngân hàng không được phép cho vay", "Vì tỷ lệ dự trữ bắt buộc luôn bằng 100%"],
+        "answerIndex": 1,
+        "explanation": "Đây là sự lệch kỳ hạn: nợ ngắn hạn (tiền gửi rút theo yêu cầu) nhưng tài sản dài hạn (khoản cho vay khó thu hồi ngay). Tin đồn xấu có thể khiến nhiều người rút cùng lúc ⇒ mất thanh khoản. Bảo hiểm tiền gửi và NHTW giúp hạn chế tâm lý hoảng loạn."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một ngân hàng thương mại nhận 300 tỷ đồng tiền gửi. Tỷ lệ dự trữ bắt buộc là 12%. Ngân hàng đang giữ tổng dự trữ thực tế 50 tỷ. Hãy tính dự trữ bắt buộc, dự trữ dư và số tiền tối đa ngân hàng có thể cho vay thêm. Lập bảng cân đối giản lược sau khi cho vay tối đa (bỏ qua vốn chủ sở hữu).",
+        "answer": "Dự trữ bắt buộc 36 tỷ; dự trữ dư 14 tỷ; cho vay thêm tối đa 14 tỷ; sau khi cho vay và người vay chuyển tiền sang ngân hàng khác: dự trữ 36 + cho vay 264 = 300 = tiền gửi 300",
+        "steps": ["Dự trữ bắt buộc = 12% × 300 = 36 tỷ.", "Dự trữ dư = 50 − 36 = 14 tỷ; đây là mức cho vay thêm tối đa.", "Cho vay hiện có = tổng tài sản − dự trữ = 300 − 50 = 250 tỷ (giả sử chưa có tài sản khác và vốn chủ sở hữu bằng 0 để đơn giản hóa).", "Khi cho vay thêm 14 tỷ và người vay chi trả cho khách hàng của ngân hàng khác, ngân hàng này mất 14 tỷ dự trữ nhưng tăng 14 tỷ khoản cho vay: dự trữ còn 36 tỷ (đúng bằng dự trữ bắt buộc), cho vay 264 tỷ, tổng tài sản 36 + 264 = 300 tỷ = tiền gửi 300 tỷ."]
+      },
+      {
+        "question": "Giải thích vì sao khoản tiền gửi 100 tỷ của khách vẫn được coi là tiền của khách dù ngân hàng đã cho vay 90 tỷ. Nếu tất cả khách hàng cùng đến rút tiền ngay lập tức thì điều gì xảy ra?",
+        "answer": "Tiền gửi là quyền đòi của khách đối với ngân hàng, được chấp nhận làm phương tiện thanh toán; ngân hàng chỉ giữ 10 tỷ dự trữ, 90 tỷ còn lại nằm trong khoản cho vay. Nếu mọi khách rút đồng loạt, ngân hàng chỉ có 10 tỷ tiền sẵn, phải bán tài sản/thu hồi nợ gấp nên có thể mất thanh khoản",
+        "steps": ["Về pháp lý và kinh tế, tiền gửi không kỳ hạn là khoản nợ ngân hàng phải trả theo yêu cầu và được dùng để thanh toán ⇒ vẫn là tiền (M1) đối với người gửi.", "Ngân hàng cho vay 90 tỷ còn 10 tỷ dự trữ (rr 10%); đó là hoạt động trung gian bình thường, có lãi từ chênh lệch lãi suất.", "Khi rút đồng loạt (chạy ngân hàng) vượt quá dự trữ, ngân hàng phải thu hồi cho vay/bán tài sản gấp, chịu lỗ hoặc không đủ tiền trả ngay ⇒ mất thanh khoản.", "Bảo hiểm tiền gửi, giám sát ngân hàng và vai trò người cho vay cuối cùng của NHTW giúp ngăn khủng hoảng lan rộng."]
+      }
+    ],
+    "summary": [
+      "Ngân hàng thương mại nhận tiền gửi (nguồn vốn) và dùng để nắm tài sản sinh lãi (dự trữ, cho vay, chứng khoán).",
+      "Dự trữ bắt buộc = rr × tiền gửi; phần dự trữ dư có thể cho vay thêm.",
+      "Cho vay làm tăng sức mua trong khi tiền gửi vẫn tồn tại; hệ thống dự trữ một phần có rủi ro mất thanh khoản nếu chạy ngân hàng."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Không nằm trong bản trích PDF; ngân hàng thương mại, dự trữ và bảng cân đối được biên soạn theo nội dung nhập môn chuẩn",
+      "note": "Bản trích PDF được cung cấp không có chương 16 (Hệ thống tiền tệ); bài này bổ sung kiến thức chuẩn, không trích trang nào từ PDF. Số liệu là giả định."
+    }
+  },
+  {
+    "id": "macro-7-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch07",
+    "title": "Quá trình tạo tiền và số nhân tiền",
+    "slug": "qua-trinh-tao-tien-va-so-nhan-tien",
+    "description": "Theo dõi từng vòng tiền gửi – cho vay, tính số nhân tiền 1/rr và tổng lượng tiền gửi tối đa được tạo ra.",
+    "learningObjectives": [
+      "Mô tả quá trình mở rộng tiền gửi qua nhiều ngân hàng",
+      "Tính số nhân tiền, tổng tiền gửi tối đa và lượng tiền mới tạo ra",
+      "So sánh mức tạo tiền khi tỷ lệ dự trữ bắt buộc thay đổi"
+    ],
+    "prerequisites": "Hoàn thành bài Hệ thống ngân hàng thương mại và dự trữ.",
+    "estimatedMinutes": 15,
+    "difficulty": "Khá",
+    "scenario": "Một khách hàng gửi 100 tỷ đồng vào Ngân hàng A. Ngân hàng giữ 10% dự trữ và cho vay 90 tỷ. Người vay mua máy móc của một doanh nghiệp, doanh nghiệp gửi 90 tỷ vào Ngân hàng B. Ngân hàng B lại giữ 10% và cho vay 81 tỷ… Cứ thế, chỉ từ 100 tỷ ban đầu, tổng tiền gửi trong hệ thống có thể lên tới 1.000 tỷ. Vì sao con số lại lớn gấp 10 lần?",
+    "sections": [
+      {
+        "heading": "Từng vòng tiền gửi – cho vay",
+        "explanation": "Quá trình tạo tiền diễn ra khi ngân hàng thương mại cho vay phần lớn tiền gửi nhận được. Mỗi khoản cho vay được chi trả để mua hàng hóa và thường được người bán gửi vào ngân hàng (có thể là ngân hàng khác), tạo ra tiền gửi mới. Ngân hàng đó lại giữ rr làm dự trữ và cho vay phần còn lại (1 − rr), tạo vòng tiếp theo. Với tiền gửi ban đầu D0 và tỷ lệ dự trữ rr: vòng 1 = D0; vòng 2 = (1 − rr)D0; vòng 3 = (1 − rr)²D0; … Đây là cấp số nhân với công bội (1 − rr) < 1 nên tổng tiền gửi tối đa = D0 × 1/[1 − (1 − rr)] = D0/rr. Số nhân tiền đơn giản m = 1/rr. Lượng tiền mới được tạo ra (tiền gửi mới ngoài khoản ban đầu) = D0/rr − D0 = D0 × (1/rr − 1). Cần lưu ý: dự trữ của hệ thống ngân hàng không đổi qua các vòng (chỉ chuyển từ ngân hàng này sang ngân hàng khác); chính các khoản cho vay đã tạo thêm tiền gửi, tức tiền trong nghĩa M1. Quá trình dừng lại vì mỗi vòng chỉ còn (1 − rr) lần vòng trước — phần “rò rỉ” dưới dạng dự trữ ngày càng lớn dần đến toàn bộ tiền gửi ban đầu nằm dưới dạng dự trữ.",
+        "keyPoints": [
+          "Mỗi vòng: tiền gửi mới → giữ rr% dự trữ → cho vay (1 − rr) → tiền gửi vòng sau.",
+          "m = 1/rr; tổng tiền gửi tối đa = D0 × 1/rr.",
+          "rr càng nhỏ thì số nhân càng lớn và hệ thống tạo càng nhiều tiền gửi."
+        ]
+      },
+      {
+        "heading": "Số nhân tiền và giả định",
+        "explanation": "Công thức m = 1/rr cho kết quả tối đa trong các giả định ngặt: mọi khoản cho vay đều được gửi trở lại vào ngân hàng (không ai giữ tiền mặt), các ngân hàng cho vay hết dự trữ dư (không giữ dự trữ dư), người vay sẵn sàng vay đủ, và không có rò rỉ ra nước ngoài. Trong điều kiện đó, từ 100 tỷ và rr = 10%, hệ thống tạo tổng tiền gửi 1.000 tỷ; với rr = 20%, chỉ còn 500 tỷ. Thực tế các giả định này không được thỏa mãn hoàn toàn, nên mức tạo tiền thấp hơn — nội dung được phân tích ở bài tiếp theo. Việc ngân hàng trung ương thay đổi rr có ảnh hưởng rất mạnh đến cung tiền, vì chỉ cần thay đổi vài điểm phần trăm đã nhân lên thành thay đổi lớn của tiền gửi; do đó các ngân hàng trung ương hiện đại ít khi thay đổi rr thường xuyên mà dùng nghiệp vụ thị trường mở và lãi suất.",
+        "keyPoints": [
+          "Công thức m = 1/rr là giới hạn trên khi không có rò rỉ.",
+          "Tiền gửi có thể mở rộng gấp nhiều lần nhờ vòng cho vay lặp lại.",
+          "rr thấp ⇒ số nhân lớn; rr cao ⇒ số nhân nhỏ."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Số nhân tiền đơn giản",
+        "expression": "m = 1 / rr;  Tổng tiền gửi tối đa = D0 × m;  Tiền mới tạo ra = D0 × (m − 1)",
+        "variables": [
+          { "symbol": "rr", "meaning": "Tỷ lệ dự trữ bắt buộc (dạng thập phân, ví dụ 10% = 0,10)" },
+          { "symbol": "D0", "meaning": "Tiền gửi ban đầu đưa vào hệ thống ngân hàng" },
+          { "symbol": "m", "meaning": "Số nhân tiền đơn giản" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "D0 = 100 tỷ, rr = 10%",
+        "context": "Giả định không có rò rỉ tiền mặt, ngân hàng cho vay hết dự trữ dư.",
+        "calculation": "m = 1/0,10 = 10. Các vòng tiền gửi: 100; 90; 81; 72,9; 65,61; … Cộng dồn sau 8 vòng: 100 + 90 + 81 + 72,9 + 65,61 + 59,05 + 53,14 + 47,83 ≈ 569,53 tỷ. Tổng giới hạn = 100 × 10 = 1.000 tỷ. Dự trữ bắt buộc của hệ thống = 10% × 1.000 = 100 tỷ; tổng cho vay = 900 tỷ; tiền mới tạo ra = 1.000 − 100 = 900 tỷ.",
+        "interpretation": "Sau 8 vòng mới đạt 569,53/1.000 = 57% giới hạn; các vòng sau càng nhỏ nên tổng tiến dần tới 1.000 tỷ. Số liệu là giả định."
+      },
+      {
+        "title": "Tăng rr lên 20%",
+        "context": "Cùng D0 = 100 tỷ nhưng rr = 20%.",
+        "calculation": "m = 1/0,20 = 5. Các vòng: 100; 80; 64; 51,2; 40,96; 32,77; 26,21; 20,97; cộng dồn 8 vòng ≈ 416,11 tỷ. Tổng giới hạn = 100 × 5 = 500 tỷ; dự trữ bắt buộc = 20% × 500 = 100 tỷ; tổng cho vay = 400 tỷ; tiền mới tạo ra = 500 − 100 = 400 tỷ.",
+        "interpretation": "rr tăng gấp đôi làm lượng tiền gửi tối đa giảm từ 1.000 xuống 500 tỷ — minh họa sức mạnh của công cụ dự trữ bắt buộc. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "money-multiplier",
+      "question": "Với rr = 10% và tiền gửi ban đầu 100 tỷ: tổng tiền gửi tối đa và lượng tiền mới tạo ra là bao nhiêu? Hãy tăng rr lên 20% rồi 25%: số nhân và tiền gửi tối đa thay đổi thế nào?",
+      "assumptions": "Mô hình số nhân tiền đơn giản: không có tiền mặt rút ra khỏi hệ thống ngân hàng, ngân hàng cho vay hết phần dự trữ dư, không có dự trữ dư hay rò rỉ khác. Số liệu là giả định.",
+      "config": { "reserveRatio": 10, "initialDeposit": 100 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với tỷ lệ dự trữ bắt buộc rr = 10%, số nhân tiền trong mô hình đơn giản bằng:",
+        "options": ["0,1", "5", "10", "90"],
+        "answerIndex": 2,
+        "explanation": "m = 1/rr = 1/0,10 = 10. Nhầm lẫn thường gặp: lấy rr = 0,1 làm số nhân, hoặc lấy 1 − rr = 0,9 hay 1/(1 − rr) ≈ 1,11."
+      },
+      {
+        "question": "Nếu ngân hàng trung ương tăng tỷ lệ dự trữ bắt buộc từ 10% lên 20%, với 100 tỷ tiền gửi ban đầu, tổng tiền gửi tối đa của hệ thống:",
+        "options": ["Tăng lên 2.000 tỷ", "Giảm xuống 500 tỷ", "Không đổi vì vẫn là 1.000 tỷ", "Giảm xuống còn 100 tỷ"],
+        "answerIndex": 1,
+        "explanation": "Ban đầu m = 1/0,1 = 10 ⇒ 1.000 tỷ. Sau khi rr = 20%: m = 1/0,2 = 5 ⇒ 100 × 5 = 500 tỷ. rr tăng làm giảm khả năng cho vay của mỗi vòng nên tổng tiền gửi tối đa giảm."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một khoản tiền gửi ban đầu 200 tỷ đồng vào hệ thống ngân hàng, tỷ lệ dự trữ bắt buộc 8%. Giả định mô hình số nhân đơn giản. Tính số nhân tiền, tổng tiền gửi tối đa, dự trữ bắt buộc của hệ thống, tổng cho vay và tiền mới tạo ra.",
+        "answer": "m = 1/0,08 = 12,5; tổng tiền gửi tối đa = 200 × 12,5 = 2.500 tỷ; dự trữ bắt buộc = 8% × 2.500 = 200 tỷ; tổng cho vay = 2.300 tỷ; tiền mới = 2.300 tỷ",
+        "steps": ["rr = 8% = 0,08 ⇒ m = 1/0,08 = 12,5.", "Tổng tiền gửi tối đa = D0 × m = 200 × 12,5 = 2.500 tỷ.", "Dự trữ bắt buộc = rr × tổng tiền gửi = 0,08 × 2.500 = 200 tỷ (đúng bằng khoản tiền gửi ban đầu — dự trữ của hệ thống không đổi).", "Tổng cho vay = 2.500 − 200 = 2.300 tỷ; tiền mới tạo ra = 2.500 − 200 = 2.300 tỷ."]
+      },
+      {
+        "question": "Vì sao tổng tiền gửi không tăng lên vô hạn dù mỗi vòng cho vay lại tạo ra tiền gửi mới? Dùng ví dụ rr = 10% và 8 vòng để minh họa.",
+        "answer": "Vì mỗi vòng chỉ còn (1 − rr) lần vòng trước; với rr = 10%, tiền gửi mới giảm dần 100 → 90 → 81 → 72,9 → … nên tổng cộng dồn hội tụ về 100/0,1 = 1.000 tỷ; sau 8 vòng mới đạt khoảng 569,53 tỷ",
+        "steps": ["Mỗi vòng ngân hàng giữ lại rr% dự trữ, chỉ cho vay (1 − rr)% nên tiền gửi mới ở vòng sau nhỏ hơn vòng trước.", "Với rr = 10%: 100; 90; 81; 72,9; … là cấp số nhân công bội 0,9.", "Tổng cấp số nhân hội tụ: 100/(1 − 0,9) = 1.000 tỷ. Sau 8 vòng cộng dồn ≈ 569,53 tỷ; phần còn lại nhỏ dần và tiến về giới hạn.", "Nếu rr càng nhỏ thì công bội càng gần 1, giới hạn càng lớn, nhưng luôn hữu hạn khi rr > 0."]
+      }
+    ],
+    "summary": [
+      "Qua từng vòng tiền gửi – cho vay, hệ thống ngân hàng mở rộng tiền gửi gấp nhiều lần khoản gửi ban đầu.",
+      "Số nhân tiền đơn giản m = 1/rr; tổng tiền gửi tối đa D0/rr; tiền mới D0 × (1/rr − 1).",
+      "rr tăng làm giảm số nhân và lượng tiền tối đa; kết quả là giới hạn trên vì giả định không có rò rỉ."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Không nằm trong bản trích PDF; quá trình tạo tiền và số nhân tiền được biên soạn theo nội dung nhập môn chuẩn (chương 16 của bản đầy đủ)",
+      "note": "Bản trích PDF được cung cấp không có chương 16; có thể liên hệ chương 17 (Tăng trưởng tiền và lạm phát, trang in 84–100, PDF 85–101) về ảnh hưởng dài hạn của cung tiền. Số liệu là giả định."
+    }
+  },
+  {
+    "id": "macro-7-4",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch07",
+    "title": "Ngân hàng trung ương và giới hạn của mô hình số nhân tiền",
+    "slug": "ngan-hang-trung-uong-va-gioi-han-mo-hinh-so-nhan-tien",
+    "description": "Hiểu chức năng của ngân hàng trung ương và vì sao tiền gửi thực tế tăng ít hơn mức tối đa do tiền mặt, dự trữ dư và cầu vay yếu.",
+    "learningObjectives": [
+      "Nêu các chức năng chính của ngân hàng trung ương",
+      "Giải thích ba rò rỉ khiến số nhân tiền thực tế nhỏ hơn 1/rr",
+      "Tính số nhân tiền mở rộng khi có tỷ lệ tiền mặt và dự trữ dư"
+    ],
+    "prerequisites": "Hoàn thành bài Quá trình tạo tiền và số nhân tiền.",
+    "estimatedMinutes": 15,
+    "difficulty": "Khá",
+    "scenario": "Sách giáo khoa nói với rr = 10%, 100 tỷ tiền gửi ban đầu có thể tạo ra 1.000 tỷ tiền gửi. Nhưng trong một cuộc khủng hoảng, các ngân hàng thương mại sợ rủi ro nên giữ nhiều dự trữ dư, người dân lại giữ tiền mặt trong nhà thay vì gửi ngân hàng. Ngân hàng trung ương bơm thêm dự trữ nhưng cung tiền không tăng tương ứng. Vì sao “số nhân 10” không hoạt động như sách vở?",
+    "sections": [
+      {
+        "heading": "Ngân hàng trung ương làm gì?",
+        "explanation": "Ngân hàng trung ương (ở Việt Nam là Ngân hàng Nhà nước Việt Nam; ở Hoa Kỳ là Cục Dự trữ Liên bang — Fed) không nhận tiền gửi của công chúng như ngân hàng thương mại mà thực hiện các chức năng: (1) phát hành tiền mặt (tiền giấy, tiền xu); (2) là ngân hàng của chính phủ — quản lý tài khoản ngân sách, dự trữ ngoại hối, hỗ trợ phát hành trái phiếu; (3) là ngân hàng của các ngân hàng thương mại — mở tài khoản dự trữ, cung cấp thanh khoản, cho vay khi cần (người cho vay cuối cùng); (4) điều hành chính sách tiền tệ để kiểm soát tiền cơ sở, lãi suất và cung tiền; (5) giám sát, ổn định hệ thống tài chính. Tiền cơ sở (B) = tiền mặt ngoài hệ thống ngân hàng + dự trữ của các ngân hàng tại ngân hàng trung ương. Ngân hàng trung ương kiểm soát trực tiếp tiền cơ sở khá tốt, nhưng cung tiền M1/M2 còn phụ thuộc vào hành vi của ngân hàng thương mại và công chúng thông qua số nhân tiền.",
+        "keyPoints": [
+          "NHTW phát hành tiền, là ngân hàng của chính phủ và của các ngân hàng thương mại, điều hành chính sách tiền tệ và giám sát hệ thống tài chính.",
+          "Tiền cơ sở B = tiền mặt ngoài ngân hàng + dự trữ ngân hàng tại NHTW.",
+          "Cung tiền M = m × B, trong đó m thay đổi theo hành vi ngân hàng và công chúng."
+        ]
+      },
+      {
+        "heading": "Vì sao số nhân tiền thực tế nhỏ hơn 1/rr?",
+        "explanation": "Mô hình số nhân đơn giản m = 1/rr ngầm giả định không có rò rỉ. Thực tế có ba rò rỉ. Thứ nhất, công chúng giữ tiền mặt: phần cho vay/quà tặng chi trả có thể được giữ bằng tiền mặt thay vì gửi lại ngân hàng, làm giảm vòng tiền gửi. Gọi c = tiền mặt/tiền gửi (C/D); c càng cao, số nhân càng nhỏ. Thứ hai, ngân hàng thương mại giữ dự trữ dư (ER): trong suy thoái hoặc khi rủi ro cao, ngân hàng không cho vay hết dự trữ dư vì sợ mất thanh khoản, nhất là khi lãi suất dự trữ có lãi hoặc tiêu chuẩn cho vay thắt chặt. Gọi e = dự trữ dư/tiền gửi; e càng cao, số nhân càng nhỏ. Thứ ba, cầu vay yếu: doanh nghiệp bi quan không muốn vay, hoặc tiền vay được chi ra nước ngoài (nhập khẩu) nên không quay lại tiền gửi trong nước. Khi đó, ngân hàng trung ương bơm thêm tiền cơ sở B nhưng m giảm nên M tăng ít hơn dự tính — điều từng xảy ra trong khủng hoảng tài chính 2008–2009 ở nhiều nền kinh tế lớn. Công thức mở rộng hợp nhất các rò rỉ: m = (1 + c)/(rr + e + c). Khi c = e = 0, công thức trở về 1/rr.",
+        "keyPoints": [
+          "c (tiền mặt/tiền gửi) tăng ⇒ số nhân giảm.",
+          "e (dự trữ dư/tiền gửi) tăng ⇒ số nhân giảm.",
+          "m = (1 + c)/(rr + e + c); khi c = e = 0 thì m = 1/rr.",
+          "Cầu vay yếu và dòng tiền ra nước ngoài cũng làm giảm mở rộng tiền gửi."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Số nhân tiền mở rộng",
+        "expression": "m = (1 + c) / (rr + e + c);  M = m × B",
+        "variables": [
+          { "symbol": "c", "meaning": "Tỷ lệ tiền mặt trên tiền gửi (C/D)" },
+          { "symbol": "e", "meaning": "Tỷ lệ dự trữ dư trên tiền gửi (ER/D)" },
+          { "symbol": "rr", "meaning": "Tỷ lệ dự trữ bắt buộc" },
+          { "symbol": "B", "meaning": "Tiền cơ sở (tiền mặt ngoài ngân hàng + dự trữ ngân hàng tại NHTW)" },
+          { "symbol": "M", "meaning": "Cung tiền (M1)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Không có rò rỉ: giới hạn lý thuyết",
+        "context": "Giả định rr = 10%; c = 0 (không ai giữ tiền mặt); e = 0 (ngân hàng cho vay hết dự trữ dư); tiền cơ sở B = 100 tỷ.",
+        "calculation": "m = 1/0,10 = 10; M = 10 × 100 = 1.000 tỷ. Tiền mặt ngoài ngân hàng = 0 nên toàn bộ B = 100 tỷ là dự trữ ngân hàng, khớp với dự trữ bắt buộc 10% × 1.000 = 100 tỷ.",
+        "interpretation": "Đây là mức tối đa sách vở; chỉ đạt được nếu mọi khoản cho vay đều được gửi lại hệ thống ngân hàng và không có dự trữ dư. Số liệu là giả định."
+      },
+      {
+        "title": "Có tiền mặt và dự trữ dư",
+        "context": "Giả định rr = 10%; công chúng giữ tiền mặt bằng 20% tiền gửi (c = 0,20); ngân hàng giữ dự trữ dư bằng 5% tiền gửi (e = 0,05); tiền cơ sở B = 100 tỷ.",
+        "calculation": "m = (1 + 0,20)/(0,10 + 0,05 + 0,20) = 1,20/0,35 ≈ 3,43. M = 3,43 × 100 ≈ 342,86 tỷ. Nếu công chúng giảm giữ tiền mặt còn 10% và ngân hàng không giữ dự trữ dư (c = 0,10; e = 0; rr = 0,10): m = 1,10/0,20 = 5,5; M = 550 tỷ.",
+        "interpretation": "Cùng tiền cơ sở 100 tỷ nhưng cung tiền chỉ khoảng 343 tỷ thay vì 1.000 tỷ — số nhân thực tế nhỏ hơn nhiều do rò rỉ. Khi niềm tin hồi phục (c, e giảm), cùng lượng tiền cơ sở tạo được nhiều tiền hơn. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi hiện tượng sau làm lượng tiền thực tế tăng ít hơn dự tính của mô hình đơn giản, hay không làm giảm quá trình tạo tiền?",
+      "assumptions": "Phân loại theo ba rò rỉ của số nhân tiền: tiền mặt công chúng, dự trữ dư của ngân hàng, cầu vay yếu.",
+      "config": {
+        "title": "Rò rỉ hay không rò rỉ?",
+        "categories": ["Làm lượng tiền thực tế tăng ít hơn dự tính", "Không làm giảm quá trình tạo tiền"],
+        "items": [
+          { "text": "Các ngân hàng thương mại giữ thêm nhiều dự trữ dư thay vì cho vay hết.", "category": 0, "explanation": "e tăng ⇒ số nhân giảm ⇒ mở rộng tiền gửi yếu hơn mức tối đa 1/rr." },
+          { "text": "Người dân tăng tỷ lệ giữ tiền mặt so với tiền gửi ngân hàng.", "category": 0, "explanation": "c tăng ⇒ một phần tiền rời khỏi hệ thống ngân hàng, vòng tiền gửi nhỏ lại ⇒ số nhân giảm." },
+          { "text": "Doanh nghiệp bi quan nên không muốn vay vốn, ngân hàng không tìm được khách vay tốt.", "category": 0, "explanation": "Cầu vay yếu làm khoản cho vay không thể tạo thêm tiền gửi mới — quá trình mở rộng dừng lại dù ngân hàng có dự trữ dư." },
+          { "text": "Ngân hàng trung ương hạ tỷ lệ dự trữ bắt buộc.", "category": 1, "explanation": "rr giảm làm tăng tiềm năng số nhân và khả năng cho vay — không phải rò rỉ làm giảm tạo tiền." },
+          { "text": "Ngân hàng trung ương mua trái phiếu chính phủ trên thị trường mở, bơm thêm dự trữ cho các ngân hàng.", "category": 1, "explanation": "Đây là tăng tiền cơ sở B — hỗ trợ quá trình tạo tiền, không làm giảm; hiệu quả cuối cùng còn phụ thuộc m." },
+          { "text": "Thói quen thanh toán không dùng tiền mặt tăng lên, tỷ lệ tiền mặt/tiền gửi giảm.", "category": 1, "explanation": "c giảm ⇒ ít rò rỉ tiền mặt hơn ⇒ số nhân tăng, quá trình tạo tiền mạnh hơn." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Yếu tố nào làm số nhân tiền thực tế nhỏ hơn 1/rr?",
+        "options": ["Công chúng giữ ít tiền mặt hơn và ngân hàng cho vay hết dự trữ dư", "Công chúng giữ nhiều tiền mặt hơn và ngân hàng giữ nhiều dự trữ dư hơn", "Ngân hàng trung ương giảm tỷ lệ dự trữ bắt buộc", "Ngân hàng cho vay nhiều hơn dự trữ dư"],
+        "answerIndex": 1,
+        "explanation": "Theo m = (1 + c)/(rr + e + c): e tăng làm mẫu số tăng nên m giảm; c tăng làm cả tử và mẫu tăng nhưng mẫu số tăng nhanh hơn (vì rr + e < 1) nên m giảm. Kinh tế học: công chúng giữ tiền mặt nhiều hơn nghĩa là ít tiền quay lại ngân hàng để tiếp tục cho vay."
+      },
+      {
+        "question": "Vì sao ngân hàng trung ương kiểm soát tiền cơ sở tốt hơn kiểm soát cung tiền rộng M1?",
+        "options": ["Vì tiền cơ sở luôn lớn hơn M1", "Vì M1 = m × B, trong đó số nhân m phụ thuộc hành vi giữ tiền mặt của công chúng, dự trữ dư và nhu cầu vay của ngân hàng/doanh nghiệp nên biến động khó dự đoán", "Vì ngân hàng trung ương không phát hành được tiền cơ sở", "Vì M1 không bao giờ thay đổi"],
+        "answerIndex": 1,
+        "explanation": "NHTW chủ động tạo tiền cơ sở B (mua tài sản, cho vay), nhưng m biến động theo hành vi bên ngoài nên M1 tăng ít hơn hoặc nhiều hơn dự tính. Vì vậy nhiều NHTW điều hành theo lãi suất thay vì khối lượng tiền."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giả định tỷ lệ dự trữ bắt buộc rr = 10%, tỷ lệ tiền mặt/tiền gửi c = 10%, tỷ lệ dự trữ dư/tiền gửi e = 5%. Tính số nhân tiền mở rộng. Nếu tiền cơ sở là 200 tỷ đồng thì cung tiền M1 là bao nhiêu? So sánh với kết quả của mô hình đơn giản m = 1/rr.",
+        "answer": "m = 1,10/(0,10 + 0,05 + 0,10) = 1,10/0,25 = 4,4; M1 = 4,4 × 200 = 880 tỷ đồng; mô hình đơn giản cho m = 10 và M = 2.000 tỷ",
+        "steps": ["Tính mẫu số: rr + e + c = 0,10 + 0,05 + 0,10 = 0,25.", "Tử số: 1 + c = 1,10. m = 1,10/0,25 = 4,4.", "M1 = m × B = 4,4 × 200 = 880 tỷ đồng.", "Mô hình đơn giản: m = 1/0,10 = 10 ⇒ 10 × 200 = 2.000 tỷ đồng. Chênh lệch lớn vì rò rỉ tiền mặt và dự trữ dư."]
+      },
+      {
+        "question": "Trong khủng hoảng tài chính 2008–2009, nhiều ngân hàng trung ương lớn bơm mạnh tiền cơ sở nhưng cung tiền sau đó tăng chậm hơn dự kiến. Dùng các rò rỉ đã học để giải thích.",
+        "answer": "Ngân hàng thương mại giữ dự trữ dư rất lớn (e tăng), công chúng giữ thêm tiền mặt (c tăng), cầu vay yếu do bi quan và tiêu chuẩn cho vay thắt chặt; m giảm mạnh nên M = m × B tăng ít dù B tăng nhiều",
+        "steps": ["Bơm tiền cơ sở làm B tăng, nhưng M = m × B.", "Khủng hoảng làm e tăng: ngân hàng e ngại rủi ro, giữ dự trữ dư thay vì cho vay; tiêu chuẩn cho vay chặt hơn.", "c tăng: hộ gia đình e ngại rủi ro nên giữ tiền mặt nhiều hơn; cầu vay yếu vì doanh nghiệp bi quan ⇒ ít vòng tiền gửi mới.", "Kết quả: số nhân m lao dốc, hấp thụ phần lớn lượng tiền cơ sở tăng thêm; muốn kích thích phải khôi phục niềm tin, giảm rủi ro và hỗ trợ thanh khoản cho hệ thống ngân hàng."]
+      }
+    ],
+    "summary": [
+      "NHTW phát hành tiền, là ngân hàng của chính phủ và ngân hàng thương mại, điều hành chính sách tiền tệ và giám sát tài chính.",
+      "Cung tiền M = m × B; NHTW kiểm soát B trực tiếp hơn m.",
+      "Số nhân thực tế nhỏ hơn 1/rr do tiền mặt công chúng c, dự trữ dư e và cầu vay yếu; m = (1 + c)/(rr + e + c)."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Không nằm trong bản trích PDF; ngân hàng trung ương và số nhân tiền mở rộng được biên soạn theo nội dung nhập môn chuẩn (chương 16 của bản đầy đủ)",
+      "note": "Bản trích PDF được cung cấp không có chương 16; bài này bổ sung kiến thức chuẩn, không trích trang nào từ PDF. Số liệu là giả định."
+    }
+  }
+]

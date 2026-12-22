@@ -413,3 +413,55 @@ button, input { font: inherit; }
 .lesson-navigation { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; margin:30px 0; }
 .student-lesson-page .lesson-toc nav { display:grid; gap:10px; }
 .student-lesson-page .lesson-toc a { color:#69716c; font-size:12px; }
+
+/* Lesson content blocks and interactive activities */
+.lesson-content { min-width: 0; }
+.student-lesson-page .lesson-content p,
+.student-lesson-page .lesson-content li,
+.lesson-source p { overflow-wrap: anywhere; }
+.student-lesson-page .lesson-content .prerequisite { font-size: 13px; color: var(--color-muted); }
+.student-lesson-page .lesson-scenario { margin: 0; padding: 18px 20px; border-left: 4px solid var(--color-secondary); border-radius: 0 10px 10px 0; background: #f4f2ec; color: var(--color-primary); font: italic 17px/1.7 var(--font-serif); }
+.lesson-section-block { margin-bottom: 22px; }
+.lesson-section-block:last-child { margin-bottom: 0; }
+.student-lesson-page .lesson-content .lesson-section-block h3,
+.student-lesson-page .lesson-content .lesson-example h3,
+.student-lesson-page .lesson-content .lesson-exercise h3 { margin: 0 0 8px; color: var(--color-primary); font: 600 18px/1.4 var(--font-serif); }
+.lesson-keypoints { margin: 12px 0 0; padding: 14px 18px 14px 34px; border-radius: 10px; background: #f3f1ea; }
+.lesson-keypoints li { margin: 5px 0; color: var(--color-primary); font-size: 14px; }
+.lesson-formula-card { margin-bottom: 14px; padding: 16px; border: 1px solid var(--color-line); border-radius: 12px; background: #fff; }
+.lesson-formula-card .formula-name { margin: 0 0 10px; color: var(--color-primary); font-weight: 700; }
+.student-lesson-page .lesson-formula { overflow-x: auto; white-space: normal; overflow-wrap: anywhere; font-size: clamp(17px, 2.4vw, 22px); line-height: 1.5; }
+.formula-variables { margin: 12px 0 0; padding-left: 20px; color: #626b65; font-size: 13px; line-height: 1.7; }
+.lesson-example, .lesson-check, .lesson-exercise { margin-bottom: 14px; padding: 16px 18px; border: 1px solid var(--color-line); border-radius: 12px; background: #fff; }
+.lesson-check-question { margin-top: 0; color: var(--color-primary); }
+.student-lesson-page .lesson-quiz label { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; }
+.student-lesson-page .lesson-quiz input { margin-top: 5px; accent-color: var(--color-secondary); }
+.lesson-quiz-feedback { min-height: 1.4em; margin: 10px 0 0; font-size: 13px; line-height: 1.6; }
+.lesson-exercise details { margin-top: 10px; padding: 12px 14px; border-radius: 8px; background: #f6f4ee; }
+.lesson-exercise summary { color: var(--color-secondary); font-weight: 700; cursor: pointer; }
+.lesson-exercise details p, .lesson-exercise details li { margin: 8px 0 0; font-size: 14px; }
+.lesson-source { font-size: 13px; color: var(--color-muted); }
+.student-lesson-page .lesson-content .lesson-source h2 { font-size: 20px; }
+.lesson-source .source-note { padding: 10px 12px; border-radius: 8px; background: #f6f3ea; font-size: 12px; }
+.sim-question { margin: 0 0 12px; color: var(--color-primary); font-weight: 600; line-height: 1.65; }
+.sim-controls { display: grid; gap: 4px; margin-bottom: 8px; }
+.student-lesson-page .sim-controls label { margin-top: 8px; }
+.sim-chart { margin: 10px 0; overflow-x: auto; }
+.sim-chart .market-chart { max-width: 100%; }
+.chart-label { fill: #17365d; font-size: 11px; font-weight: 600; }
+.sim-classify-list { display: grid; gap: 12px; margin: 0 0 12px; padding-left: 22px; }
+.sim-classify-list li { padding: 12px 14px; border: 1px solid var(--color-line); border-radius: 10px; background: #fbfaf7; }
+.sim-classify-list li p { margin: 0; }
+.sim-classify-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.sim-classify-actions .button { padding: 8px 12px; font-size: 13px; }
+.sim-classify-actions .button:disabled { cursor: default; opacity: .75; }
+.sim-classify-feedback { margin: 8px 0 0; font-size: 13px; line-height: 1.6; }
+.sim-classify-score { margin: 10px 0 6px; color: var(--color-primary); font-size: 13px; font-weight: 700; }
+.sim-game-grid { display: grid; gap: 8px; margin: 12px 0; overflow-x: auto; }
+.sim-game-row { display: grid; grid-template-columns: repeat(2, minmax(140px, 1fr)); gap: 8px; }
+.sim-game-cell { display: grid; gap: 4px; padding: 12px; border: 1px solid var(--color-line); border-radius: 10px; background: #fbfaf7; font-size: 13px; }
+.sim-game-cell span { color: var(--color-muted); font-size: 11px; }
+.sim-game-cell strong { color: var(--color-primary); font-size: 16px; }
+.sim-game-cell.sim-game-cell-choosen { border-color: var(--color-secondary); background: #eef3f7; box-shadow: 0 0 0 2px rgba(49, 91, 133, .14); }
+.sim-game-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; margin: 10px 0 14px; }
+.student-lesson-page .sim-game-controls label { margin-top: 0; }

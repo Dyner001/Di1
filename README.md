@@ -21,13 +21,13 @@ EconPlay là frontend web application học kinh tế tương tác, được xâ
 - Ảnh học tập, thị trường, tài chính và thương mại dùng URL ảnh Unsplash được tối ưu kích thước; các ảnh tải dưới màn hình dùng lazy loading.
 - Danh sách tác giả và nguồn ảnh: `IMAGE_SOURCES.md`.
 - `js/api.js` cung cấp mock API async CRUD để có thể thay bằng backend mà ít sửa phần giao diện.
-- Phân hệ giáo trình có hai lộ trình vi mô/vĩ mô, mỗi lộ trình gồm 10 chương được mô tả trong `data/curriculum.json`; chương 2 vi mô hiện có 4 bài mẫu đầy đủ, quiz, bài tập và lưu tiến độ. Nội dung JSON được nạp trực tiếp ở runtime.
-- Mô phỏng cung cầu có đồ thị SVG tương tác; module tính toán riêng kiểm tra các công thức thị trường, CPI, lạm phát, thất nghiệp và GDP.
-- Tài liệu kiến trúc: `FILE_MAP.md`, `DATA_MODEL.md`, `ROUTES_AND_ROLES.md`, `DESIGN_SYSTEM.md`.
+- Phân hệ giáo trình có hai lộ trình vi mô/vĩ mô, mỗi lộ trình gồm 10 chương được mô tả trong `data/curriculum.json`. Toàn bộ 20 chương đã có nội dung: 69 bài học (Vi mô 33 bài, Vĩ mô 36 bài), mỗi chương 3–4 bài, giữ nguyên 4 bài mẫu `micro-2-1`–`micro-2-4`. Mỗi bài có tình huống mở đầu, giải thích khái niệm, công thức, ví dụ tính toán, mô phỏng/đồ thị SVG theo chủ đề, nhiều câu kiểm tra, bài tập có lời giải, tổng kết và liên kết bài trước/sau; tiến độ lưu trên trình duyệt. Nội dung JSON được nạp trực tiếp ở runtime.
+- Mô phỏng và đồ thị theo chủ đề (32 loại đang dùng): cung cầu/cân bằng/dịch chuyển, giá trần–sàn, thuế–trợ cấp, thặng dư, độ co giãn, đường ngân sách, lựa chọn tiêu dùng, sản xuất–chi phí, cạnh tranh hoàn hảo, độc quyền, lý thuyết trò chơi, ngoại tác, thị trường lao động, PPF, xếp loại khái niệm, chu kỳ kinh doanh, thành phần GDP, giảm phát GDP, giỏ CPI, lãi suất thực, thất nghiệp, AD–AS, số nhân tài khóa, đường nợ công, số nhân tiền, chính sách tiền tệ, tăng trưởng dài hạn và tỷ giá hối đoái. Logic tính toán tách khỏi hiển thị trong `js/learning-calculations.js`; renderer nằm ở `js/lesson-simulations.js` và `js/learning.js`.
+- Bảng đối chiếu nguồn 20 chương: `docs/source-alignment.md`. Tài liệu dự án khác: `docs/project-proposal.md`, `docs/screen-list.md`, `docs/team-assignment.md`.
 
 ## Chạy local
 
-Mở thư mục `econplay/` bằng VS Code, cài extension Live Server (nếu cần), sau đó mở `index.html` bằng Live Server. Vì dùng JavaScript module, nên chạy qua local server thay vì mở trực tiếp bằng `file://`.
+Mở thư mục dự án bằng VS Code và dùng Live Server, hoặc chạy một static server bất kỳ (ví dụ `python -m http.server 8000` hoặc `npx serve .`) rồi mở `index.html` qua địa chỉ local. Vì dùng JavaScript module và `fetch` dữ liệu JSON, cần chạy qua local server thay vì mở trực tiếp bằng `file://`.
 
 ## Tài khoản demo
 
@@ -39,7 +39,13 @@ Mở thư mục `econplay/` bằng VS Code, cài extension Live Server (nếu c�
 
 ## Cấu trúc
 
-`css/style.css` chứa quy tắc dùng chung và giới hạn theo class trang; `css/responsive.css` chứa media queries. `js/` chứa component UI, authentication, storage abstraction, graph/simulation/exercise engine và module giảng viên. `data/` chứa mock data ban đầu và danh mục giáo trình. Các chương ngoài chương 2 vi mô hiện là đề cương, chưa có bài học chi tiết.
+`css/style.css` chứa quy tắc dùng chung và giới hạn theo class trang; `css/responsive.css` chứa media queries. `js/` chứa component UI, authentication, storage abstraction, graph/simulation/exercise engine và module giảng viên. `data/` chứa mock data ban đầu, danh mục giáo trình, nội dung từng chương trong `data/lessons-src/` và dữ liệu đã build `data/lessons.json`.
+
+## Soạn nội dung và kiểm thử
+
+- Nội dung bài học được soạn theo từng chương tại `data/lessons-src/<khóa>-chNN.json` (ví dụ `micro-ch02.json`, `macro-ch10.json`).
+- `node tools/build-lessons.mjs` — validate dữ liệu nguồn, tự nối `previousLessonId`/`nextLessonId` theo thứ tự khóa → chương → bài, ghi `data/lessons.json`, cập nhật `data/courses.json` (`availableChapters`, `chapterCount`) và `data/chapters.json` (`lessonIds`, `nextChapterId`). Script báo lỗi và thoát mã 1 nếu dữ liệu không hợp lệ.
+- `node tools/verify-learning.mjs` — kiểm tra toàn bộ 20 chương/69 bài (JSON, ID/slug trùng, chapterId/courseId, liên kết trước/sau, answerIndex, nội dung tạm, nguồn, cấu hình và kết quả mọi mô phỏng) và chạy unit test số học kèm trường hợp biên (mẫu số 0, tham số âm, tham số vượt khoảng) cho các hàm trong `js/learning-calculations.js`.
 
 ## Lưu ý bảo mật
 

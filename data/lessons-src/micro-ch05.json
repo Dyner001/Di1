@@ -1,0 +1,317 @@
+[
+  {
+    "id": "micro-5-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch05",
+    "title": "Sở thích, lợi ích và đường bàng quan",
+    "slug": "so-thich-loi-ich-duong-bang-quan",
+    "description": "Mô tả sở thích người tiêu dùng bằng đường bàng quan và tỷ lệ thay thế cận biên.",
+    "learningObjectives": [
+      "Nêu các giả định cơ bản về sở thích người tiêu dùng",
+      "Giải thích các tính chất của đường bàng quan",
+      "Tính và giải thích tỷ lệ thay thế cận biên (MRS)"
+    ],
+    "prerequisites": "Không bắt buộc; nên ôn lại khái niệm chi phí cơ hội.",
+    "estimatedMinutes": 14,
+    "difficulty": "Trung bình",
+    "scenario": "Mỗi ngày bạn có thể chọn giữa suất cơm và ly trà sữa. Khi đã ăn khá no, bạn sẵn lòng đổi một suất cơm để lấy vài ly trà sữa; nhưng khi đã uống nhiều trà sữa, để có thêm một suất cơm bạn cũng sẵn lòng đổi bớt trà sữa. Sự đánh đổi này được mô tả bằng đường bàng quan.",
+    "sections": [
+      {
+        "heading": "Sở thích và lợi ích",
+        "explanation": "Kinh tế học dùng khái niệm lợi ích (utility) để biểu diễn mức hài lòng người tiêu dùng nhận được từ một giỏ hàng. Lợi ích ở đây mang tính thứ tự: ta chỉ cần biết giỏ nào được ưa thích hơn giỏ nào, không cần đo mức hài lòng bằng đơn vị chính xác. Các giả định thường dùng về sở thích gồm: tính đầy đủ (so sánh được mọi giỏ hàng), tính bắc cầu (nhất quán) và “thích nhiều hơn ít” với hàng hóa mong muốn.",
+        "keyPoints": [
+          "Lợi ích dùng để xếp hạng các giỏ hàng.",
+          "Sở thích của người tiêu dùng được giả định nhất quán và có thể so sánh.",
+          "Giỏ hàng nằm trên đường bàng quan cao hơn được ưa thích hơn."
+        ]
+      },
+      {
+        "heading": "Đường bàng quan và MRS",
+        "explanation": "Đường bàng quan là tập hợp các giỏ hàng khác nhau mang lại cùng một mức lợi ích. Đường này dốc xuống vì muốn có thêm một đơn vị hàng này mà vẫn giữ nguyên mức hài lòng thì phải bớt hàng kia. Hai đường bàng quan không thể cắt nhau vì sẽ mâu thuẫn với tính bắc cầu. Đường bàng quan thường cong lồi về gốc tọa độ do tỷ lệ thay thế cận biên (MRS) giảm dần: càng có nhiều hàng X, người tiêu dùng càng sẵn lòng đổi ít hàng Y hơn để có thêm một đơn vị X.",
+        "keyPoints": [
+          "Đường bàng quan dốc xuống, càng xa gốc thì lợi ích càng cao.",
+          "Hai đường bàng quan không cắt nhau.",
+          "Đường cong lồi: MRS giảm dần khi tăng lượng hàng X."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tỷ lệ thay thế cận biên",
+        "expression": "MRS = −ΔY / ΔX (độ lớn cho biết cần bỏ bao nhiêu Y để có thêm 1 đơn vị X)",
+        "variables": [
+          { "symbol": "ΔX", "meaning": "Thay đổi lượng hàng X" },
+          { "symbol": "ΔY", "meaning": "Thay đổi lượng hàng Y để giữ nguyên lợi ích" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Đổi cơm lấy trà sữa",
+        "context": "Giả định một sinh viên xem ba giỏ hàng sau là hài lòng như nhau: A (2 suất cơm, 6 ly trà sữa), B (3 suất cơm, 4 ly trà sữa), C (4 suất cơm, 3 ly trà sữa).",
+        "calculation": "Từ A đến B: có thêm 1 suất cơm phải bớt 2 ly trà sữa ⇒ MRS = 2 ly trà sữa/suất cơm. Từ B đến C: có thêm 1 suất cơm chỉ phải bớt 1 ly trà sữa ⇒ MRS = 1. Vì MRS giảm từ 2 xuống 1, đường bàng quan qua ba giỏ hàng này cong lồi.",
+        "interpretation": "Khi đã có nhiều cơm hơn, sinh viên ít sẵn lòng đổi thêm trà sữa để lấy thêm cơm. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi nhận định về sở thích và đường bàng quan là đúng hay không đúng theo giả định chuẩn?",
+      "assumptions": "Hàng hóa đều là hàng mong muốn; người tiêu dùng nhất quán trong so sánh.",
+      "config": {
+        "title": "Kiểm tra hiểu về sở thích và đường bàng quan",
+        "categories": ["Phù hợp với lý thuyết chuẩn", "Không phù hợp với lý thuyết chuẩn"],
+        "items": [
+          { "text": "Người tiêu dùng luôn thích giỏ có nhiều hàng hóa hơn ít nhất một loại hàng, các loại khác không đổi.", "category": 0, "explanation": "Đây là giả định “thích nhiều hơn ít” đối với hàng hóa mong muốn." },
+          { "text": "Hai đường bàng quan có thể cắt nhau tại một giỏ hàng.", "category": 1, "explanation": "Nếu cắt nhau, cùng một giỏ sẽ có hai mức lợi ích khác nhau, mâu thuẫn với tính nhất quán và bắc cầu." },
+          { "text": "Đường bàng quan dốc xuống về phía phải.", "category": 0, "explanation": "Muốn có thêm X mà vẫn giữ nguyên lợi ích thì phải giảm Y, nên đường dốc xuống." },
+          { "text": "Đường bàng quan cong lồi về gốc vì tỷ lệ thay thế cận biên giảm dần.", "category": 0, "explanation": "Càng có nhiều X, người tiêu dùng càng ít sẵn lòng bỏ Y để đổi thêm X, tạo dạng cong lồi." },
+          { "text": "Đường bàng quan càng gần gốc tọa độ thì mức lợi ích càng cao.", "category": 1, "explanation": "Với hàng mong muốn, giỏ có nhiều hàng hơn nằm trên đường bàng quan cao hơn (xa gốc hơn) nên lợi ích cao hơn." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "MRS giảm dần khi di chuyển dọc đường bàng quan xuống phía phải hàm ý điều gì?",
+        "options": ["Đường bàng quan là đường thẳng", "Đường bàng quan cong lồi về gốc tọa độ", "Hai đường bàng quan cắt nhau", "Người tiêu dùng thích ít hơn nhiều"],
+        "answerIndex": 1,
+        "explanation": "MRS giảm dần là lý do hình học khiến đường bàng quan cong lồi về gốc tọa độ."
+      },
+      {
+        "question": "Vì sao hai đường bàng quan của cùng một người không thể cắt nhau?",
+        "options": ["Vì chúng luôn song song", "Vì tại giao điểm một giỏ hàng sẽ có hai mức lợi ích và làm vi phạm tính bắc cầu, tính đầy đủ", "Vì đường bàng quan phải đi qua gốc", "Vì hàng hóa luôn thay thế hoàn hảo"],
+        "answerIndex": 1,
+        "explanation": "Giao điểm thuộc cả hai đường sẽ vừa có lợi ích thấp vừa có lợi ích cao; kết hợp với bắc cầu dẫn đến mâu thuẫn."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một người sẵn lòng đổi 3 ly trà sữa để lấy thêm 1 suất cơm và vẫn thấy hài lòng như cũ. MRS tại điểm đó bằng bao nhiêu?",
+        "answer": "MRS = 3 ly trà sữa trên 1 suất cơm",
+        "steps": ["MRS = −ΔY/ΔX với Y là trà sữa, X là cơm.", "ΔX = +1, ΔY = −3.", "Độ lớn MRS = 3/1 = 3 ly trà sữa cho một suất cơm."]
+      },
+      {
+        "question": "Giải thích vì sao đường bàng quan của hai hàng hóa thay thế hoàn hảo lại là đường thẳng.",
+        "answer": "Vì người tiêu dùng luôn sẵn lòng đổi theo một tỷ lệ cố định, MRS không đổi dọc theo đường nên đường bàng quan có độ dốc không đổi",
+        "steps": ["Thay thế hoàn hảo: tỷ lệ đổi giữa hai hàng luôn giống nhau.", "MRS = hằng số ở mọi điểm.", "Đường có độ dốc không đổi nên là đường thẳng."]
+      }
+    ],
+    "summary": [
+      "Sở thích được mô tả bằng lợi ích thứ tự và các đường bàng quan.",
+      "Đường bàng quan dốc xuống, cong lồi, không cắt nhau; xa gốc hơn thì thích hơn.",
+      "MRS giảm dần phản ánh người tiêu dùng thích đa dạng hơn."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 3, mục 3.1 Sở thích của người tiêu dùng",
+      "printPages": "99–112",
+      "pdfPages": "101–114",
+      "note": "Các ví dụ được đặt trong bối cảnh sinh viên; số liệu là giả định."
+    }
+  },
+  {
+    "id": "micro-5-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch05",
+    "title": "Đường ngân sách của người tiêu dùng",
+    "slug": "duong-ngan-sach-nguoi-tieu-dung",
+    "description": "Biểu diễn giới hạn chi tiêu bằng đường ngân sách và phân tích cách nó dịch chuyển khi thu nhập hoặc giá thay đổi.",
+    "learningObjectives": [
+      "Viết phương trình và vẽ đường ngân sách",
+      "Tính các điểm chặn và độ dốc đường ngân sách",
+      "Dự đoán đường ngân sách thay đổi khi thu nhập và giá thay đổi"
+    ],
+    "prerequisites": "Hoàn thành bài Sở thích, lợi ích và đường bàng quan.",
+    "estimatedMinutes": 13,
+    "difficulty": "Cơ bản",
+    "scenario": "Mỗi ngày bạn có 300 nghìn đồng để ăn trưa. Mỗi suất cơm giá 30 nghìn, mỗi ly trà sữa giá 15 nghìn. Nếu chỉ ăn cơm thì được 10 suất; nếu chỉ uống trà sữa thì được 20 ly. Mua 4 suất cơm rồi thì còn uống tối đa bao nhiêu ly?",
+    "sections": [
+      {
+        "heading": "Phương trình ngân sách",
+        "explanation": "Đường ngân sách gồm các kết hợp hàng hóa mà người tiêu dùng mua được khi chi hết thu nhập I, với giá hàng X là Px và hàng Y là Py. Phương trình là Px·X + Py·Y = I. Điểm chặn trên trục X là I/Px, trên trục Y là I/Py; độ dốc âm −Px/Py cho biết muốn mua thêm 1 đơn vị X phải giảm bao nhiêu đơn vị Y. Các giỏ hàng nằm dưới đường ngân sách là khả thi nhưng chưa chi hết; nằm trên là không khả thi.",
+        "keyPoints": [
+          "Phương trình: Px·X + Py·Y ≤ I; đường ngân sách ứng với dấu bằng.",
+          "Điểm chặn: I/Px suất cơm hoặc I/Py ly trà sữa.",
+          "Độ dốc = −Px/Py = chi phí cơ hội của một đơn vị X tính bằng Y."
+        ]
+      },
+      {
+        "heading": "Dịch chuyển và xoay đường ngân sách",
+        "explanation": "Khi thu nhập tăng, đường ngân sách dịch ra ngoài song song (điểm chặn tăng cùng tỷ lệ); thu nhập giảm thì dịch vào trong. Khi giá một hàng thay đổi, đường ngân sách xoay quanh điểm chặn trên trục hàng còn lại: giá cơm tăng làm điểm chặn cơm giảm, đường dốc hơn; giá trà sữa tăng làm điểm chặn trà sữa giảm, đường thoải hơn. Giá cả hai hàng tăng cùng tỷ lệ tương đương thu nhập thực giảm.",
+        "keyPoints": [
+          "Thu nhập đổi: dịch chuyển song song.",
+          "Một giá đổi: xoay quanh điểm chặn của hàng kia.",
+          "Thu nhập thực = I/P; tăng giá làm giảm sức mua dù thu nhập danh nghĩa không đổi."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Đường ngân sách",
+        "expression": "Px·X + Py·Y = I  ⇒  Y = I/Py − (Px/Py)·X",
+        "variables": [
+          { "symbol": "I", "meaning": "Thu nhập dành cho hai hàng hóa" },
+          { "symbol": "Px, Py", "meaning": "Giá hàng X và hàng Y" },
+          { "symbol": "X, Y", "meaning": "Số lượng hàng X và hàng Y" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Ngân sách ăn trưa 300 nghìn đồng",
+        "context": "I = 300 nghìn đồng/ngày; Px = 30 nghìn đồng/suất cơm; Py = 15 nghìn đồng/ly trà sữa (giả định).",
+        "calculation": "Nếu mua toàn cơm: X_max = 300/30 = 10 suất. Nếu mua toàn trà sữa: Y_max = 300/15 = 20 ly. Độ dốc = −30/15 = −2: muốn thêm 1 suất cơm phải bớt 2 ly trà sữa. Chọn 4 suất cơm: chi 4×30 = 120 nghìn, còn 180 nghìn ⇒ mua thêm tối đa 180/15 = 12 ly trà sữa (điểm 4 cơm; 12 trà sữa nằm trên đường ngân sách). Nếu thu nhập tăng lên 360 nghìn: X_max = 12, Y_max = 24, đường dịch phải song song. Nếu giá trà sữa tăng lên 20 nghìn (I vẫn 300): Y_max giảm còn 15, đường xoay vào trong.",
+        "interpretation": "Đường ngân sách ghi lại mọi khả năng chi tiêu khi dùng hết tiền; kết hợp với đường bàng quan sẽ xác định lựa chọn tối ưu ở bài sau. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "budget-line",
+      "question": "Thay đổi ngân sách, giá cơm, giá trà sữa hoặc số suất cơm muốn mua: đường ngân sách và số trà sữa còn mua được thay đổi thế nào?",
+      "assumptions": "Người tiêu dùng chi hết ngân sách cho cơm và trà sữa (giả định); đơn vị tiền là nghìn đồng."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với I = 300, Px = 30, Py = 15, độ dốc của đường ngân sách (khi vẽ X là cơm ở trục hoành, Y là trà sữa ở trục tung) là bao nhiêu?",
+        "options": ["−0,5", "−2", "−10", "−20"],
+        "answerIndex": 1,
+        "explanation": "Độ dốc = −Px/Py = −30/15 = −2: thêm 1 suất cơm phải giảm 2 ly trà sữa."
+      },
+      {
+        "question": "Giá trà sữa tăng trong khi thu nhập và giá cơm không đổi. Đường ngân sách thay đổi thế nào?",
+        "options": ["Dịch ra ngoài song song", "Dịch vào trong song song", "Xoay quanh điểm chặn trên trục cơm, điểm chặn trục trà sữa giảm", "Không thay đổi"],
+        "answerIndex": 2,
+        "explanation": "Giá cơm không đổi nên vẫn mua tối đa 10 suất cơm; giá trà sữa tăng làm số trà sữa tối đa giảm từ 20 xuống 15, đường xoay vào trong."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Thu nhập 400 nghìn đồng/ngày, giá cơm 40 nghìn/suất, giá trà sữa 20 nghìn/ly. Viết phương trình ngân sách và tính số trà sữa tối đa nếu mua 5 suất cơm.",
+        "answer": "40X + 20Y = 400; nếu X = 5 thì Y = 10 ly",
+        "steps": ["Phương trình: 40X + 20Y = 400.", "X = 5 ⇒ chi 200 nghìn cho cơm.", "Còn 200 nghìn ⇒ Y = 200/20 = 10 ly."]
+      },
+      {
+        "question": "Dùng dữ kiện trên, nếu giá cơm giảm còn 25 nghìn/suất (các yếu tố khác không đổi), điểm chặn và độ dốc thay đổi thế nào?",
+        "answer": "X_max tăng từ 10 lên 16 suất; Y_max giữ 20 ly; độ dốc từ −2 thành −1,25",
+        "steps": ["Trước: X_max = 400/40 = 10; Y_max = 400/20 = 20; độ dốc −2.", "Sau: X_max = 400/25 = 16; Y_max = 400/20 = 20.", "Độ dốc = −25/20 = −1,25: đường xoay ra ngoài quanh điểm chặn trục Y."]
+      }
+    ],
+    "summary": [
+      "Đường ngân sách mô tả các kết hợp hàng hóa mua được khi chi hết thu nhập.",
+      "Điểm chặn là I/Px và I/Py; độ dốc là −Px/Py.",
+      "Thu nhập dịch chuyển song song, giá một hàng làm đường xoay."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 3, mục 3.2 Đường ngân sách",
+      "printPages": "112–116",
+      "pdfPages": "114–118",
+      "note": "Số liệu và ví dụ là giả định phục vụ học tập."
+    }
+  },
+  {
+    "id": "micro-5-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch05",
+    "title": "Lựa chọn tiêu dùng tối ưu và phản ứng với thay đổi giá, thu nhập",
+    "slug": "lua-chon-toi-uu-phan-ung-gia-thu-nhap",
+    "description": "Kết hợp đường bàng quan và đường ngân sách để xác định giỏ hàng tối ưu, từ đó giải thích đường cầu và tác động của giá, thu nhập.",
+    "learningObjectives": [
+      "Xác định điều kiện tối ưu MRS = Px/Py",
+      "Tính giỏ hàng tối ưu trong mô hình Cobb–Douglas đơn giản",
+      "Giải thích cách thay đổi giá và thu nhập làm thay đổi lựa chọn"
+    ],
+    "prerequisites": "Hoàn thành hai bài đầu chương 5.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Bạn có 300 nghìn đồng, cơm giá 30 nghìn/suất, trà sữa giá 15 nghìn/ly. Tối ưu là chọn giỏ hàng nằm trên đường bàng quan cao nhất mà vẫn nằm trên hoặc dưới đường ngân sách. Vì sao giỏ 5 suất cơm và 10 ly trà sữa có thể là lựa chọn tốt nhất?",
+    "sections": [
+      {
+        "heading": "Điều kiện lựa chọn tối ưu",
+        "explanation": "Người tiêu dùng đạt lợi ích tối đa khi đường ngân sách tiếp xúc với đường bàng quan cao nhất có thể. Tại điểm tiếp xúc, tỷ lệ thay thế cận biên bằng tỷ số giá: MRS = Px/Py. Điều này cũng tương đương lợi ích cận biên trên một đồng chi cho mỗi hàng bằng nhau: MUx/Px = MUy/Py. Nếu không thỏa mãn, người tiêu dùng có thể tái phân bổ chi tiêu để tăng lợi ích.",
+        "keyPoints": [
+          "Tối ưu khi đường ngân sách tiếp xúc đường bàng quan: MRS = Px/Py.",
+          "Tương đương MUx/Px = MUy/Py — “một đồng cuối cùng” mang lại lợi ích cận biên như nhau.",
+          "Điều kiện này giải thích mặt cầu của người tiêu dùng."
+        ]
+      },
+      {
+        "heading": "Thay đổi giá, thu nhập và đường cầu",
+        "explanation": "Khi giá hàng X giảm, đường ngân sách xoay ra ngoài theo trục X; lượng X tối ưu thường tăng. Với mô hình Cobb–Douglas U = X^α·Y^(1−α), chi tiêu cho X luôn chiếm tỷ lệ α, nên lượng tối ưu là X* = α·I/Px và Y* = (1−α)·I/Py. Thay đổi giá X làm X* thay đổi theo chiều ngược lại, tạo ra đường cầu dốc xuống. Khi thu nhập tăng, nếu cả X* và Y* đều tăng thì hai hàng đều là hàng thông thường. Thay đổi giá còn làm thay đổi sức mua (thu nhập thực) nên có cả hiệu ứng thay thế và hiệu ứng thu nhập.",
+        "keyPoints": [
+          "Cobb–Douglas: X* = αI/Px, Y* = (1−α)I/Py.",
+          "Giá X tăng ⇒ X* giảm (và ngược lại): cơ sở của quy luật cầu.",
+          "Thu nhập tăng ⇒ hàng thông thường tăng, hàng thấp giảm."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Điều kiện tối ưu",
+        "expression": "MRS = Px/Py  hay  MUx/Px = MUy/Py",
+        "variables": [
+          { "symbol": "MRS", "meaning": "Tỷ lệ thay thế cận biên giữa X và Y" },
+          { "symbol": "MUx, MUy", "meaning": "Lợi ích cận biên của hàng X và hàng Y" },
+          { "symbol": "Px, Py", "meaning": "Giá hàng X và hàng Y" }
+        ]
+      },
+      {
+        "name": "Cầu trong mô hình Cobb–Douglas",
+        "expression": "X* = α·I/Px;  Y* = (1 − α)·I/Py",
+        "variables": [
+          { "symbol": "α", "meaning": "Tỷ trọng chi tiêu cho X (và tham số ưa thích), 0 < α < 1" },
+          { "symbol": "I", "meaning": "Thu nhập" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Lựa chọn tối ưu giữa cơm và trà sữa",
+        "context": "I = 300 nghìn đồng; Px = 30 nghìn đồng/suất cơm; Py = 15 nghìn đồng/ly trà sữa; α = 0,5 (giả định).",
+        "calculation": "X* = 0,5×300/30 = 5 suất cơm; Y* = 0,5×300/15 = 10 ly trà sữa. Chi cho cơm = 5×30 = 150 nghìn; cho trà sữa = 10×15 = 150 nghìn, vừa hết ngân sách. Tại đây MRS = (α/(1−α))·(Y/X) = 1×10/5 = 2 = Px/Py = 30/15. Lợi ích U = 5^0,5 × 10^0,5 = √50 ≈ 7,07. Nếu giá cơm tăng lên 40 nghìn: X* = 150/40 = 3,75 suất; Y* vẫn = 150/15 = 10 ly. Nếu thu nhập tăng lên 600 nghìn: X* = 10; Y* = 20.",
+        "interpretation": "Giá cơm tăng làm lượng cơm tối ưu giảm từ 5 xuống 3,75 suất dù chi tiêu cho cơm vẫn 150 nghìn — đó là cơ sở để vẽ đường cầu. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "consumer-choice",
+      "question": "Thay đổi ngân sách, giá cơm, giá trà sữa và mức ưa thích α: giỏ hàng tối ưu thay đổi thế nào?",
+      "assumptions": "Sở thích dạng Cobb–Douglas U = X^α·Y^(1−α) (giả định); chi hết ngân sách; đơn vị tiền là nghìn đồng."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Điều kiện tối ưu nào là đúng tại giỏ hàng tối ưu?",
+        "options": ["MUx/Px > MUy/Py", "MRS = Px/Py", "MRS = 0", "Người mua chỉ mua một hàng hóa"],
+        "answerIndex": 1,
+        "explanation": "Tại điểm tiếp xúc, độ dốc đường bàng quan bằng độ dốc đường ngân sách: MRS = Px/Py, tương đương MUx/Px = MUy/Py."
+      },
+      {
+        "question": "Với α = 0,5, I = 300 và Py = 15, khi giá cơm tăng từ 30 lên 40 nghìn đồng thì điều gì xảy ra với lượng cơm tối ưu?",
+        "options": ["Tăng từ 5 lên 6,67 suất", "Giữ nguyên 5 suất", "Giảm từ 5 xuống 3,75 suất", "Giảm về 0"],
+        "answerIndex": 2,
+        "explanation": "X* = 0,5×300/Px = 150/Px. Với Px = 40, X* = 150/40 = 3,75 suất."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một sinh viên có I = 400 nghìn đồng/ngày, Px = 40 nghìn/suất cơm, Py = 20 nghìn/ly trà sữa và α = 0,6. Tính giỏ hàng tối ưu và số tiền chi cho mỗi hàng.",
+        "answer": "6 suất cơm và 8 ly trà sữa; chi 240 nghìn cho cơm và 160 nghìn cho trà sữa",
+        "steps": ["X* = 0,6×400/40 = 6 suất.", "Y* = 0,4×400/20 = 8 ly.", "Chi cơm = 6×40 = 240 nghìn; chi trà sữa = 8×20 = 160 nghìn; tổng 400 nghìn."]
+      },
+      {
+        "question": "Dùng dữ kiện bài trên, nếu thu nhập tăng lên 500 nghìn đồng thì lựa chọn tối ưu thay đổi thế nào? Hai hàng hóa là hàng gì?",
+        "answer": "X* = 7,5 suất; Y* = 10 ly; cả hai đều tăng nên là hàng thông thường",
+        "steps": ["X* = 0,6×500/40 = 7,5 suất (tăng từ 6).", "Y* = 0,4×500/20 = 10 ly (tăng từ 8).", "Thu nhập tăng làm cả hai lượng tăng ⇒ cả hai là hàng thông thường trong mô hình này."]
+      }
+    ],
+    "summary": [
+      "Lựa chọn tối ưu tại điểm đường ngân sách tiếp xúc đường bàng quan cao nhất: MRS = Px/Py.",
+      "Trong mô hình Cobb–Douglas, mỗi hàng chiếm tỷ lệ chi tiêu cố định α và 1 − α.",
+      "Giá tăng làm lượng tối ưu giảm; thu nhập tăng làm hàng thông thường tăng."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 3, mục 3.3 và 3.4",
+      "printPages": "116–128",
+      "pdfPages": "118–130",
+      "note": "Mô hình Cobb–Douglas là dạng đơn giản hóa để tính toán số; số liệu là giả định."
+    }
+  }
+]

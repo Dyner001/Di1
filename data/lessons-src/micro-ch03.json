@@ -1,0 +1,419 @@
+[
+  {
+    "id": "micro-3-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch03",
+    "title": "Cân bằng thị trường: thiếu hụt và dư thừa",
+    "slug": "can-bang-thi-truong-thieu-hut-du-thua",
+    "description": "Tìm giá và lượng cân bằng từ hàm cung, cầu và giải thích điều gì xảy ra khi giá thị trường lệch khỏi cân bằng.",
+    "learningObjectives": [
+      "Giải phương trình cân bằng Qd = Qs để tìm P* và Q*",
+      "Tính thiếu hụt hoặc dư thừa khi giá khác giá cân bằng",
+      "Giải thích áp lực điều chỉnh giá về cân bằng"
+    ],
+    "prerequisites": "Hoàn thành chương Cung, cầu và thị trường.",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Quán trà sữa trước cổng trường bán 25 nghìn đồng/ly nhưng mỗi ngày có hàng chục ly bán không hết, phải đổ bỏ. Chủ quán hạ xuống 18 nghìn đồng/ly thì hết hàng trước giờ tan học. Vì sao cả hai mức giá đều không ổn định?",
+    "sections": [
+      {
+        "heading": "Trạng thái cân bằng thị trường",
+        "explanation": "Cân bằng xảy ra khi tại mức giá cân bằng P*, lượng người mua muốn mua đúng bằng lượng người bán muốn bán: Qd = Qs = Q*. Ở trạng thái này không có áp lực làm giá thay đổi. Với hàm tuyến tính, ta giải phương trình Qd = Qs để tìm P* rồi thay lại để tính Q*.",
+        "keyPoints": [
+          "Cân bằng: Qd = Qs, xác định cặp (P*, Q*).",
+          "Lượng giao dịch thực tế ở mức giá không cân bằng là min(Qd, Qs).",
+          "Đồ thị: giao điểm của đường cầu dốc xuống và đường cung dốc lên."
+        ]
+      },
+      {
+        "heading": "Thiếu hụt và dư thừa",
+        "explanation": "Nếu giá thấp hơn P*, lượng cầu vượt lượng cung: hàng khan hiếm, xếp hàng, có thể xuất hiện chợ đen; người bán có động cơ tăng giá. Nếu giá cao hơn P*, lượng cung vượt lượng cầu: hàng tồn kho, giảm giá, khuyến mãi. Cơ chế giá vì thế vận động kéo thị trường về gần P* khi các điều kiện khác không đổi.",
+        "keyPoints": [
+          "P < P*: thiếu hụt = Qd − Qs > 0, áp lực tăng giá.",
+          "P > P*: dư thừa = Qs − Qd > 0, áp lực giảm giá.",
+          "Đây là mô tả xu hướng trong mô hình, thực tế còn phụ thuộc thời gian điều chỉnh và rào cản."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Điều kiện cân bằng",
+        "expression": "Qd(P*) = Qs(P*) ⇒ Q* = Qd(P*)",
+        "variables": [
+          { "symbol": "P*", "meaning": "Giá cân bằng" },
+          { "symbol": "Q*", "meaning": "Lượng cân bằng" }
+        ]
+      },
+      {
+        "name": "Thiếu hụt / dư thừa",
+        "expression": "Thiếu hụt = Qd − Qs (khi Qd > Qs); Dư thừa = Qs − Qd (khi Qs > Qd)",
+        "variables": [
+          { "symbol": "Qd", "meaning": "Lượng cầu tại mức giá đang xét" },
+          { "symbol": "Qs", "meaning": "Lượng cung tại mức giá đang xét" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Cân bằng trà sữa quanh trường",
+        "context": "Giả định Qd = 100 − 2P và Qs = 20 + 2P, P tính bằng nghìn đồng/ly, Q tính bằng ly/ngày.",
+        "calculation": "Đặt 100 − 2P = 20 + 2P ⇒ 80 = 4P ⇒ P* = 20 nghìn đồng, Q* = 100 − 2×20 = 60 ly. Tại P = 15: Qd = 70, Qs = 50 ⇒ thiếu hụt 20 ly. Tại P = 25: Qd = 50, Qs = 70 ⇒ dư thừa 20 ly.",
+        "interpretation": "Mức giá 15 hay 25 đều tạo áp lực quay về 20 nghìn đồng. Số liệu là giả định để luyện cách tính, không phải dự báo thị trường thật."
+      }
+    ],
+    "simulation": {
+      "type": "equilibrium-shift",
+      "question": "Giữ nguyên cung, thử thay đổi giá và dịch chuyển cầu để xem thị trường thiếu hụt hay dư thừa.",
+      "assumptions": "Nền mô hình: Qd = 100 − 2P, Qs = 20 + 2P (giả định)."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với Qd = 100 − 2P và Qs = 20 + 2P, giá cân bằng là bao nhiêu?",
+        "options": ["15 nghìn đồng", "20 nghìn đồng", "25 nghìn đồng", "30 nghìn đồng"],
+        "answerIndex": 1,
+        "explanation": "Đặt 100 − 2P = 20 + 2P ⇒ 4P = 80 ⇒ P* = 20 nghìn đồng; khi đó Q* = 60 ly."
+      },
+      {
+        "question": "Nếu giá thị trường đang thấp hơn giá cân bằng thì điều gì thường xảy ra?",
+        "options": ["Dư thừa hàng hóa và giảm giá", "Thiếu hụt hàng hóa và áp lực tăng giá", "Cung và cầu cùng tăng", "Thị trường cân bằng ngay lập tức"],
+        "answerIndex": 1,
+        "explanation": "Giá thấp hơn cân bằng làm lượng cầu lớn hơn lượng cung; người mua tranh nhau, tạo áp lực đẩy giá lên."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Cho Qd = 120 − 2P và Qs = 2P. Tìm giá và lượng cân bằng.",
+        "answer": "P* = 30, Q* = 60",
+        "steps": ["Đặt 120 − 2P = 2P.", "120 = 4P ⇒ P* = 30.", "Thay vào Qs: Q* = 2×30 = 60."]
+      },
+      {
+        "question": "Vẫn với Qd = 120 − 2P và Qs = 2P. Nếu nhà nước quy định giá 40 thì thị trường ở trạng thái nào và chênh lệch bao nhiêu?",
+        "answer": "Dư thừa 40 sản phẩm",
+        "steps": ["Tại P = 40: Qd = 120 − 80 = 40.", "Qs = 2×40 = 80.", "Qs > Qd nên dư thừa 80 − 40 = 40 sản phẩm; lượng giao dịch thực tế chỉ 40."]
+      }
+    ],
+    "summary": [
+      "Cân bằng tìm bằng cách giải Qd = Qs, cho ra P* và Q*.",
+      "Giá dưới P* gây thiếu hụt; giá trên P* gây dư thừa.",
+      "Thiếu hụt tạo áp lực tăng giá, dư thừa tạo áp lực giảm giá."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.2.3 Trạng thái cân bằng thị trường",
+      "printPages": "58–63",
+      "pdfPages": "60–65",
+      "note": "Số liệu và tình huống là giả định phục vụ học tập."
+    }
+  },
+  {
+    "id": "micro-3-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch03",
+    "title": "Giá trần và giá sàn",
+    "slug": "gia-tran-va-gia-san",
+    "description": "Phân tích hệ quả của chính sách kiểm soát giá: khi nào ràng buộc thị trường, thiếu hụt, dư thừa và phi hiệu quả.",
+    "learningObjectives": [
+      "Xác định khi nào giá trần hoặc giá sàn ràng buộc thị trường",
+      "Tính thiếu hụt, dư thừa và lượng giao dịch dưới chính sách kiểm soát giá",
+      "Nêu ví dụ thực tế như giá thuê trần, giá điện và lương tối thiểu"
+    ],
+    "prerequisites": "Hoàn thành bài Cân bằng thị trường: thiếu hụt và dư thừa.",
+    "estimatedMinutes": 14,
+    "difficulty": "Trung bình",
+    "scenario": "Thành phố quy định giá thuê phòng trọ tối đa 1,5 triệu đồng/tháng để giúp sinh viên. Ở mức giá đó, rất nhiều bạn muốn thuê nhưng chủ nhà chỉ đăng cho thuê ít phòng hơn, một số chủ còn yêu cầu “phí giữ chỗ”. Vì sao chính sách có thiện ý lại tạo ra sự khan hiếm?",
+    "sections": [
+      {
+        "heading": "Giá trần",
+        "explanation": "Giá trần là mức giá tối đa người bán được phép thu. Nếu giá trần nằm cao hơn hoặc bằng giá cân bằng, nó không ràng buộc và thị trường vẫn cân bằng tại P*. Nếu giá trần thấp hơn P*, nó ràng buộc: lượng cầu lớn hơn lượng cung gây thiếu hụt, người bán giảm chất lượng hoặc cắt giảm cung, và có thể xuất hiện chợ đen hoặc khoản phụ phí.",
+        "keyPoints": [
+          "Giá trần chỉ ràng buộc khi thấp hơn giá cân bằng.",
+          "Ràng buộc tạo thiếu hụt, xếp hàng hoặc phân phối phi giá.",
+          "Ví dụ: trần giá thuê nhà, trần giá bán lẻ một số mặt hàng khi sốt giá."
+        ]
+      },
+      {
+        "heading": "Giá sàn",
+        "explanation": "Giá sàn là mức giá tối thiểu người bán được phép thu. Nếu giá sàn thấp hơn hoặc bằng P*, nó không ràng buộc. Nếu cao hơn P*, nó ràng buộc: lượng cung lớn hơn lượng cầu gây dư thừa, và chỉ một phần hàng hóa hoặc lao động được giao dịch. Lương tối thiểu là một dạng giá sàn trên thị trường lao động, thường gây dư cung lao động nếu mức lương được đặt quá cao so với cân bằng.",
+        "keyPoints": [
+          "Giá sàn chỉ ràng buộc khi cao hơn giá cân bằng.",
+          "Ràng buộc tạo dư thừa; lượng giao dịch thực tế bằng lượng cầu.",
+          "Ví dụ: lương tối thiểu, giá sàn nông sản để hỗ trợ nông dân."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Lượng giao dịch dưới kiểm soát giá",
+        "expression": "Q giao dịch = min(Qd, Qs) tại mức giá thực tế",
+        "variables": [
+          { "symbol": "Qd", "meaning": "Lượng cầu tại giá thực tế (giá quy định nếu ràng buộc, hoặc giá cân bằng nếu không)" },
+          { "symbol": "Qs", "meaning": "Lượng cung tại giá thực tế" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Giá trần và giá sàn trong mô hình trà sữa",
+        "context": "Giả định Qd = 100 − 2P, Qs = 20 + 2P; cân bằng P* = 20, Q* = 60 (nghìn đồng/ly, ly/ngày).",
+        "calculation": "Giá trần 15 nghìn đồng (< 20) ràng buộc: Qd = 100 − 30 = 70, Qs = 20 + 30 = 50 ⇒ thiếu hụt 20 ly; chỉ 50 ly được giao dịch. Giá trần 25 nghìn đồng (> 20) không ràng buộc: thị trường vẫn ở P = 20, Q = 60. Giá sàn 25 nghìn đồng (> 20) ràng buộc: Qd = 50, Qs = 70 ⇒ dư thừa 20 ly; chỉ 50 ly được giao dịch. Giá sàn 15 nghìn đồng (< 20) không ràng buộc.",
+        "interpretation": "Kiểm soát giá không xóa bỏ sự khan hiếm mà thay đổi cách phân phối; trong cả hai trường hợp ràng buộc, lượng giao dịch đều thấp hơn 60 ly."
+      }
+    ],
+    "simulation": {
+      "type": "price-controls",
+      "question": "Chọn giá trần hoặc giá sàn rồi kéo mức giá: khi nào chính sách thực sự ràng buộc thị trường?",
+      "assumptions": "Nền mô hình: Qd = 100 − 2P, Qs = 20 + 2P (giả định), giá tính bằng nghìn đồng."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Giá trần 25 nghìn đồng áp cho thị trường có giá cân bằng 20 nghìn đồng. Điều gì xảy ra?",
+        "options": ["Thị trường thiếu hụt 20 sản phẩm", "Giá trần không ràng buộc vì cao hơn giá cân bằng", "Thị trường dư thừa 20 sản phẩm", "Cung và cầu đều bằng 0"],
+        "answerIndex": 1,
+        "explanation": "Giá trần chỉ ngăn giá vượt quá mức quy định. Vì 25 > 20, mức giá cân bằng 20 vẫn hợp pháp nên thị trường không bị ảnh hưởng."
+      },
+      {
+        "question": "Chính phủ đặt lương tối thiểu cao hơn mức lương cân bằng trên thị trường lao động. Hệ quả trực tiếp trong mô hình là gì?",
+        "options": ["Thiếu lao động vì cầu lớn hơn cung", "Dư cung lao động vì lượng cung lớn hơn lượng cầu", "Thị trường lao động không thay đổi", "Tiền lương giảm xuống dưới cân bằng"],
+        "answerIndex": 1,
+        "explanation": "Lương tối thiểu là giá sàn. Khi cao hơn lương cân bằng, cung lao động vượt cầu lao động, tạo dư cung (thất nghiệp trong mô hình)."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Cho Qd = 120 − 2P, Qs = 2P (P nghìn đồng). Chính phủ áp giá trần 20 nghìn đồng. Xác định thiếu hụt và lượng giao dịch thực tế.",
+        "answer": "Thiếu hụt 40 sản phẩm, lượng giao dịch 40",
+        "steps": ["Giá cân bằng 30 nghìn đồng, nên giá trần 20 ràng buộc.", "Tại P = 20: Qd = 120 − 40 = 80; Qs = 40.", "Thiếu hụt 80 − 40 = 40; lượng giao dịch = min(80, 40) = 40."]
+      },
+      {
+        "question": "Với cùng hàm cung cầu trên, chính phủ áp giá sàn 35 nghìn đồng. Xác định dư thừa và lượng giao dịch.",
+        "answer": "Dư thừa 20 sản phẩm, lượng giao dịch 50",
+        "steps": ["Giá sàn 35 > 30 nên ràng buộc.", "Tại P = 35: Qd = 120 − 70 = 50; Qs = 70.", "Dư thừa 70 − 50 = 20 sản phẩm; lượng giao dịch = min(50, 70) = 50."]
+      }
+    ],
+    "summary": [
+      "Giá trần chỉ ràng buộc khi thấp hơn P*, gây thiếu hụt.",
+      "Giá sàn chỉ ràng buộc khi cao hơn P*, gây dư thừa.",
+      "Cả hai đều làm lượng giao dịch thực tế có thể thấp hơn mức cân bằng."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.5.2 Kiểm soát giá",
+      "printPages": "95–98",
+      "pdfPages": "97–100",
+      "note": "Số liệu mô hình là giả định; ví dụ giá thuê trần và lương tối thiểu mang tính minh họa."
+    }
+  },
+  {
+    "id": "micro-3-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch03",
+    "title": "Thuế, trợ cấp và phân bổ gánh nặng",
+    "slug": "thue-tro-cap-va-phan-bo-ganh-nang",
+    "description": "Tính tác động của thuế và trợ cấp mỗi đơn vị đến giá người mua trả, giá người bán nhận, lượng giao dịch và tổn thất vô ích.",
+    "learningObjectives": [
+      "Xác định giá người mua trả và giá người bán nhận khi có thuế hoặc trợ cấp",
+      "Tính gánh nặng thuế mỗi bên và tổn thất vô ích (DWL)",
+      "Giải thích vai trò của độ dốc cung cầu trong việc phân bổ gánh nặng"
+    ],
+    "prerequisites": "Hoàn thành bài Giá trần và giá sàn.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Chính phủ đánh thuế 5 nghìn đồng lên mỗi ly trà sữa. Người bán nói “tôi sẽ cộng toàn bộ thuế vào giá bán”. Nhưng sau đó quán bán ế hơn nên đành giảm giá bán. Ai thực sự gánh khoản thuế này?",
+    "sections": [
+      {
+        "heading": "Thuế mỗi đơn vị",
+        "explanation": "Thuế mỗi đơn vị tạo một khoảng chênh t giữa giá người mua trả và giá người bán nhận: P_buyer = P_seller + t. Khoảng chênh làm lượng giao dịch giảm so với cân bằng. Gánh nặng thuế chia giữa hai bên tùy độ co giãn: bên nào kém co giãn (đường dốc hơn) gánh nhiều hơn. Bên đặt thuế về mặt pháp lý không quyết định ai gánh thuế thực tế.",
+        "keyPoints": [
+          "Thuế làm giá người mua tăng và giá người bán nhận giảm so với giá cân bằng.",
+          "Lượng giao dịch giảm, tạo tổn thất vô ích (DWL).",
+          "Gánh nặng thực tế phụ thuộc độ co giãn tương đối của cung và cầu."
+        ]
+      },
+      {
+        "heading": "Trợ cấp mỗi đơn vị",
+        "explanation": "Trợ cấp s mỗi đơn vị tạo khoảng chênh theo hướng ngược lại: người bán nhận nhiều hơn giá người mua trả một khoản s. Trợ cấp khuyến khích giao dịch nhiều hơn cân bằng, tiêu tốn ngân sách và cũng gây tổn thất vô ích nếu giao dịch vượt quá mức tối ưu xã hội tại đó lợi ích biên thấp hơn chi phí biên.",
+        "keyPoints": [
+          "Trợ cấp: P_seller = P_buyer + s; lượng giao dịch tăng.",
+          "Chi ngân sách = s × Q; DWL xuất hiện do sản xuất quá mức cân bằng.",
+          "Trợ cấp chỉ hợp lý khi có ngoại tác tích cực hoặc mục tiêu phân phối rõ ràng."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tác động của thuế mỗi đơn vị (cung, cầu tuyến tính)",
+        "expression": "Q_t = Q* − [b·d/(b + d)]·t;  P_buyer − P* = t·d/(b + d);  P* − P_seller = t·b/(b + d)",
+        "variables": [
+          { "symbol": "t", "meaning": "Thuế mỗi đơn vị" },
+          { "symbol": "b, d", "meaning": "Độ dốc của hàm cầu Qd = a − bP và hàm cung Qs = c + dP" },
+          { "symbol": "Q*", "meaning": "Lượng cân bằng trước thuế" }
+        ]
+      },
+      {
+        "name": "Tổn thất vô ích và thu ngân sách",
+        "expression": "Thu ngân sách = t·Q_t;  DWL = ½·t·(Q* − Q_t)",
+        "variables": [
+          { "symbol": "Q_t", "meaning": "Lượng giao dịch sau thuế" },
+          { "symbol": "DWL", "meaning": "Tổn thất vô ích do giao dịch bị cắt giảm" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Thuế 5 nghìn đồng mỗi ly trà sữa",
+        "context": "Giả định Qd = 100 − 2P, Qs = 20 + 2P (P nghìn đồng, Q ly/ngày), cân bằng P* = 20, Q* = 60.",
+        "calculation": "b = d = 2 nên mỗi bên chịu một nửa thuế: người mua trả thêm 2,5 nghìn, người bán nhận ít hơn 2,5 nghìn. P_buyer = 22,5; P_seller = 17,5. Lượng Q_t = 60 − [2×2/(2+2)]×5 = 60 − 5 = 55 ly. Thu ngân sách = 5 × 55 = 275 nghìn đồng. DWL = ½ × 5 × (60 − 55) = 12,5 nghìn đồng. Trợ cấp 5 nghìn đồng: P_buyer = 17,5; P_seller = 22,5; Q = 65 ly; chi ngân sách = 5 × 65 = 325 nghìn đồng; DWL = ½ × 5 × (65 − 60) = 12,5 nghìn đồng.",
+        "interpretation": "Quán không thể chuyển toàn bộ thuế cho khách vì khách sẽ uống ít đi. Với cung cầu cùng độ dốc, gánh nặng chia đôi; nếu cầu kém co giãn hơn (dốc hơn), người mua gánh nhiều hơn."
+      }
+    ],
+    "simulation": {
+      "type": "tax-subsidy",
+      "question": "Chọn thuế hoặc trợ cấp và thay đổi mức tiền: giá người mua, giá người bán và lượng giao dịch thay đổi ra sao?",
+      "assumptions": "Nền mô hình: Qd = 100 − 2P, Qs = 20 + 2P (giả định); đơn vị tiền là nghìn đồng."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với thuế 5 nghìn đồng/ly như ví dụ, người mua trả bao nhiêu và người bán nhận bao nhiêu?",
+        "options": ["Người mua 25; người bán 20", "Người mua 22,5; người bán 17,5", "Người mua 20; người bán 15", "Người mua 17,5; người bán 22,5"],
+        "answerIndex": 1,
+        "explanation": "Khoảng chênh 5 nghìn được chia đều vì b = d = 2: người mua trả 20 + 2,5 = 22,5; người bán nhận 20 − 2,5 = 17,5."
+      },
+      {
+        "question": "Cầu rất kém co giãn (dốc), cung co giãn hơn. Khi đánh thuế, ai gánh phần lớn hơn?",
+        "options": ["Người mua vì họ khó thay đổi lượng mua", "Người bán vì họ phải nộp thuế", "Chia đều bất kể độ co giãn", "Không ai gánh vì thị trường tự điều chỉnh"],
+        "answerIndex": 0,
+        "explanation": "Bên kém co giãn hơn (ít phản ứng bằng lượng) thường gánh phần lớn thuế hơn; người mua ít bỏ hàng nên chấp nhận giá cao hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với Qd = 120 − 2P, Qs = 2P và thuế mỗi đơn vị t = 6 (nghìn đồng). Tính giá người mua trả, giá người bán nhận, lượng giao dịch và thu ngân sách.",
+        "answer": "P_buyer = 33; P_seller = 27; Q = 54; thu ngân sách = 324",
+        "steps": ["Cân bằng ban đầu: P* = 30, Q* = 60.", "b = 2, d = 2 nên mỗi bên chịu t/2 = 3: P_buyer = 33, P_seller = 27.", "Q_t = 60 − [2×2/(2+2)]×6 = 60 − 6 = 54.", "Thu ngân sách = 6 × 54 = 324 nghìn đồng."]
+      },
+      {
+        "question": "Dùng dữ kiện bài trên, tính tổn thất vô ích (DWL) của khoản thuế t = 6.",
+        "answer": "18 nghìn đồng",
+        "steps": ["Lượng giảm: 60 − 54 = 6.", "DWL = ½ × t × ΔQ = ½ × 6 × 6 = 18 nghìn đồng."]
+      }
+    ],
+    "summary": [
+      "Thuế mỗi đơn vị làm giá người mua tăng, giá người bán nhận giảm và lượng giao dịch giảm.",
+      "Gánh nặng thuế chia theo độ co giãn tương đối, không theo ai nộp thuế trên giấy tờ.",
+      "Thuế và trợ cấp đều tạo tổn thất vô ích khi đẩy giao dịch lệch khỏi mức cân bằng."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.5.1 Thuế và trợ cấp",
+      "printPages": "92–95",
+      "pdfPages": "94–97",
+      "note": "Công thức được diễn đạt theo dạng tuyến tính cho dễ học; số liệu là giả định."
+    }
+  },
+  {
+    "id": "micro-3-4",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch03",
+    "title": "Thặng dư tiêu dùng, thặng dư sản xuất và hiệu quả thị trường",
+    "slug": "thang-du-tieu-dung-san-xuat-hieu-qua",
+    "description": "Đo lợi ích người mua và người bán nhận được từ trao đổi, và giải thích vì sao tổng thặng dư đạt cực đại tại cân bằng.",
+    "learningObjectives": [
+      "Tính thặng dư tiêu dùng và thặng dư sản xuất từ đường cung, cầu",
+      "Giải thích vì sao tổng thặng dư lớn nhất tại cân bằng",
+      "Ước lượng tổn thất vô ích khi lượng giao dịch lệch khỏi cân bằng"
+    ],
+    "prerequisites": "Hoàn thành các bài trước chương 3.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Bạn sẵn lòng trả tối đa 30 nghìn đồng cho một ly trà sữa nhưng quán chỉ bán 20 nghìn đồng. Bạn thấy như vừa “lời” 10 nghìn. Chủ quán cũng nói mình có lời vì mỗi ly chỉ tốn thêm 10 nghìn để làm. Vậy ai được lợi bao nhiêu từ giao dịch này, và tổng lợi ích của thị trường là bao nhiêu?",
+    "sections": [
+      {
+        "heading": "Thặng dư tiêu dùng và thặng dư sản xuất",
+        "explanation": "Thặng dư tiêu dùng (CS) là tổng chênh lệch giữa mức giá tối đa người mua sẵn lòng trả (lợi ích biên) và giá thực tế họ trả, cộng cho các đơn vị đã mua. Trên đồ thị, CS là diện tích phía dưới đường cầu và phía trên đường giá. Thặng dư sản xuất (PS) là tổng chênh lệch giữa giá người bán nhận và chi phí biên tối thiểu họ sẵn lòng bán; trên đồ thị là diện tích phía trên đường cung và phía dưới đường giá.",
+        "keyPoints": [
+          "CS đo lợi ích ròng của người mua; PS đo lợi ích ròng của người bán.",
+          "Tổng thặng dư = CS + PS là thước đo phúc lợi kinh tế từ thị trường.",
+          "Diện tích tam giác/trapezoid tính bằng công thức hình học."
+        ]
+      },
+      {
+        "heading": "Hiệu quả tại cân bằng",
+        "explanation": "Tại cân bằng, kết hợp Q* là mức trao đổi hiệu quả: mọi đơn vị trước Q* đều có lợi ích biên của người mua lớn hơn chi phí biên của người bán, đơn vị sau Q* thì ngược lại. Khi lượng giao dịch bị hạn chế dưới Q* (do thuế, giá trần, hạn ngạch) hoặc vượt quá Q*, tổng thặng dư nhỏ hơn mức tại cân bằng; phần mất đi là tổn thất vô ích (DWL).",
+        "keyPoints": [
+          "Tổng thặng dư đạt cực đại tại Q*.",
+          "Giao dịch ít hơn Q* hoặc nhiều hơn Q* đều gây DWL.",
+          "Chính sách làm giảm tổng thặng dư có thể vẫn hợp lý nếu mục tiêu là công bằng, nhưng cần tính cả đánh đổi."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Thặng dư với đường tuyến tính",
+        "expression": "CS = ½·(P_max − P)·Q;  PS = ½·(P − P_min)·Q (với đường cung bắt đầu tại P_min)",
+        "variables": [
+          { "symbol": "P_max", "meaning": "Giá sẵn lòng trả tối đa tại Q = 0 trên đường cầu" },
+          { "symbol": "P_min", "meaning": "Mức giá tại Q = 0 trên đường cung (chi phí biên khởi điểm)" },
+          { "symbol": "Q", "meaning": "Lượng giao dịch" }
+        ]
+      },
+      {
+        "name": "Tổn thất vô ích",
+        "expression": "DWL = Tổng thặng dư tại cân bằng − Tổng thặng dư thực tế",
+        "variables": [
+          { "symbol": "DWL", "meaning": "Deadweight loss — phần phúc lợi bị mất" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Thặng dư trên thị trường trà sữa",
+        "context": "Giả định Qd = 100 − 2P (đảo lại P = 50 − 0,5Q) và Qs = 20 + 2P (đảo lại P = 0,5Q − 10). Cân bằng P* = 20, Q* = 60.",
+        "calculation": "Tại cân bằng: CS = ½ × (50 − 20) × 60 = 900 nghìn đồng. PS = ½ × (20 − (−10)) × 60 = ½ × 30 × 60 = 900 nghìn đồng. Tổng thặng dư = 1.800 nghìn đồng. Nếu bị giới hạn giá ở 25 nghìn đồng: Qd = 50, Qs = 70, lượng giao dịch = 50. CS = ½ × (50 − 25) × 50 = 625; PS = ½ × ((25 + 10) + (25 − 15)) × 50 = 1.125; tổng = 1.750 ⇒ DWL = 1.800 − 1.750 = 50 nghìn đồng.",
+        "interpretation": "Mức giá 25 làm người mua mất 275 nghìn thặng dư, người bán được thêm 225 nghìn, xã hội mất 50 nghìn do 10 ly không được giao dịch. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "surplus",
+      "question": "Thay đổi giá thị trường: thặng dư tiêu dùng, thặng dư sản xuất và tổn thất vô ích thay đổi thế nào?",
+      "assumptions": "Nền mô hình: Qd = 100 − 2P, Qs = 20 + 2P (giả định), giá tính bằng nghìn đồng."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Tổng thặng dư xã hội đạt cực đại khi nào?",
+        "options": ["Khi giá bị kiểm soát thấp để người mua được lợi", "Khi lượng giao dịch đúng bằng lượng cân bằng Q*", "Khi sản xuất vượt quá Q* để mọi người đều có hàng", "Khi thặng dư tiêu dùng bằng 0"],
+        "answerIndex": 1,
+        "explanation": "Tại Q*, mọi đơn vị có lợi ích biên ≥ chi phí biên đều được giao dịch và không có đơn vị nào lỗ. Lệch khỏi Q* (ít hơn hoặc nhiều hơn) đều làm tổng thặng dư giảm."
+      },
+      {
+        "question": "Với số liệu ví dụ (P_max = 50, P* = 20, Q* = 60), thặng dư tiêu dùng tại cân bằng là bao nhiêu?",
+        "options": ["900 nghìn đồng", "1.800 nghìn đồng", "600 nghìn đồng", "300 nghìn đồng"],
+        "answerIndex": 0,
+        "explanation": "CS = ½ × (50 − 20) × 60 = 900 nghìn đồng. Tổng thặng dư là 1.800 vì cộng thêm PS = 900."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với Qd = 120 − 2P (P = 60 − 0,5Q) và Qs = 2P (P = 0,5Q), tìm CS, PS và tổng thặng dư tại cân bằng.",
+        "answer": "CS = 900; PS = 900; tổng = 1.800",
+        "steps": ["Cân bằng: P* = 30, Q* = 60.", "P_max = 60, P_min = 0.", "CS = ½ × (60 − 30) × 60 = 900.", "PS = ½ × (30 − 0) × 60 = 900. Tổng = 1.800."]
+      },
+      {
+        "question": "Nếu một hạn ngạch chỉ cho phép giao dịch 50 sản phẩm (thay vì 60) và người mua trả giá sẵn lòng tại Q = 50 là 35, chi phí biên tại Q = 50 là 25. Tính DWL của hạn ngạch.",
+        "answer": "50",
+        "steps": ["Đơn vị từ 50 đến 60 không được giao dịch.", "Tại Q = 50, lợi ích biên 35 lớn hơn chi phí biên 25; tại Q = 60 hai bên bằng nhau ở 30.", "DWL là tam giác giữa hai đường từ Q = 50 đến 60: ½ × (60 − 50) × (35 − 25) = ½ × 10 × 10 = 50."]
+      }
+    ],
+    "summary": [
+      "CS là lợi ích ròng người mua; PS là lợi ích ròng người bán.",
+      "Tổng thặng dư CS + PS lớn nhất tại cân bằng cạnh tranh.",
+      "Hạn chế giao dịch hoặc đẩy giao dịch lệch cân bằng tạo tổn thất vô ích."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 2, mục 2.2.3 và 2.5 (phân tích phúc lợi)",
+      "printPages": "58–63, 92–98",
+      "pdfPages": "60–65, 94–100",
+      "note": "Phần diễn giải thặng dư và DWL theo chuẩn nhập môn; số liệu là giả định."
+    }
+  }
+]

@@ -1,0 +1,463 @@
+[
+  {
+    "id": "macro-10-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch10",
+    "title": "Xuất nhập khẩu và xuất khẩu ròng",
+    "slug": "xuat-nhap-khau-va-xuat-khau-rong",
+    "description": "Nhận diện khoản mục xuất khẩu, nhập khẩu của Việt Nam, tính xuất khẩu ròng và vị trí của nó trong đồng nhất thức GDP.",
+    "learningObjectives": [
+      "Phân biệt xuất khẩu hàng hóa, dịch vụ với nhập khẩu hàng hóa, dịch vụ",
+      "Tính xuất khẩu ròng NX và tỷ trọng của nó trong GDP",
+      "Giải thích vì sao giá trị xuất khẩu gộp không bằng giá trị gia tăng trong nước"
+    ],
+    "prerequisites": "Hoàn thành chương 2 (đồng nhất thức GDP = C + I + G + X − M).",
+    "estimatedMinutes": 15,
+    "difficulty": "Dễ",
+    "scenario": "Việt Nam xuất khẩu gạo, cà phê, thủy sản, điện thoại và may mặc; đồng thời nhập khẩu máy móc, vải, linh kiện điện tử, xăng dầu. Một chiếc điện thoại “xuất khẩu” có thể chứa linh kiện nhập khẩu trị giá phần lớn giá trị. Vậy xuất khẩu ròng được tính ra sao và vì sao con số xuất khẩu gộp dễ gây hiểu nhầm?",
+    "sections": [
+      {
+        "heading": "Xuất khẩu, nhập khẩu và xuất khẩu ròng",
+        "explanation": "Xuất khẩu hàng hóa, dịch vụ là hàng hóa sản xuất trong nước được bán cho người nước ngoài, cộng dịch vụ cung cấp cho người nước ngoài (vận tải, du lịch quốc tế đến, phần mềm, gia công dịch vụ...). Nhập khẩu hàng hóa, dịch vụ là hàng hóa, dịch vụ mà người trong nước mua từ nước ngoài (kể cả chi tiêu của người Việt ở nước ngoài khi đi du lịch, du học — một phần được coi là nhập khẩu dịch vụ). Xuất khẩu ròng (net exports, NX) = xuất khẩu − nhập khẩu. NX dương gọi là thặng dư thương mại, NX âm là thâm hụt thương mại, bằng 0 là cân bằng. Trong đồng nhất thức GDP theo chi tiêu: GDP = C + I + G + X − M. Việc trừ M để tránh tính hai lần: tiêu dùng C, đầu tư I, chi tiêu G đã bao gồm hàng nhập khẩu mua trong nước, nên phải trừ phần nhập khẩu ra, chỉ giữ phần chi cho hàng trong nước (C + I + G − M) và cộng thêm nhu cầu nước ngoài đối với hàng trong nước (X). Vì vậy NX là thành phần trực tiếp của tổng cầu. Cần lưu ý: số liệu thương mại gộp tính toàn bộ giá trị hàng hóa xuất nhập khẩu; khi sản phẩm lắp ráp từ nhiều linh kiện nhập khẩu, giá trị xuất khẩu có thể lớn nhưng phần giá trị gia tăng tạo ra tại Việt Nam (tiền công, lợi nhuận nội địa, thuế) nhỏ hơn nhiều. Do đó một mặt hàng có giá trị xuất khẩu lớn chưa chắc đóng góp lớn vào GDP; đồng thời nhập khẩu linh kiện cho sản xuất hàng xuất khẩu mang lại ngoại tệ ròng chỉ bằng phần giá trị gia tăng. Chuỗi giá trị toàn cầu khiến thương mại song phương (ví dụ xuất khẩu sang Mỹ hay nhập khẩu từ Trung Quốc) khó phản ánh chính xác lợi ích ròng của từng đối tác.",
+        "keyPoints": [
+          "NX = X − M; NX > 0 thặng dư, NX < 0 thâm hụt, NX = 0 cân bằng.",
+          "GDP = C + I + G + X − M; trừ M để tránh tính trùng phần tiêu dùng hàng nhập khẩu.",
+          "Giá trị xuất khẩu gộp ≠ giá trị gia tăng trong nước khi sản phẩm dùng linh kiện nhập khẩu."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Xuất khẩu ròng, độ mở thương mại và đồng nhất thức GDP",
+        "expression": "NX = X − M;  Tỷ trọng NX/GDP = (NX/GDP) × 100%;  Độ mở thương mại = (X + M)/GDP × 100%;  GDP = C + I + G + X − M",
+        "variables": [
+          { "symbol": "X", "meaning": "Xuất khẩu hàng hóa và dịch vụ" },
+          { "symbol": "M", "meaning": "Nhập khẩu hàng hóa và dịch vụ" },
+          { "symbol": "NX", "meaning": "Xuất khẩu ròng" },
+          { "symbol": "C, I, G", "meaning": "Tiêu dùng hộ gia đình, đầu tư, chi tiêu của chính phủ" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Tính xuất khẩu ròng và độ mở thương mại",
+        "context": "Giả định một nền kinh tế có GDP = 103 nghìn tỷ đồng, xuất khẩu X = 25 nghìn tỷ, nhập khẩu M = 27 nghìn tỷ.",
+        "calculation": "NX = 25 − 27 = −2 nghìn tỷ (thâm hụt thương mại). Tỷ trọng NX/GDP = (−2/103) × 100% ≈ −1,94%. Độ mở thương mại = (25 + 27)/103 × 100% = 52/103 × 100% ≈ 50,49% — tức thương mại hàng hóa dịch vụ bằng khoảng một nửa GDP.",
+        "interpretation": "Thâm hụt 2 nghìn tỷ nghe lớn nhưng tương đương khoảng 1,9% GDP; thặng dư hay thâm hụt cần đọc kèm quy mô GDP và bối cảnh chu kỳ. Số liệu là giả định."
+      },
+      {
+        "title": "Kiểm tra đồng nhất thức GDP và giá trị gia tăng xuất khẩu",
+        "context": "(a) Giả định nền kinh tế: C = 550, I = 240, G = 200, X = 260, M = 250 (nghìn tỷ). (b) Một lô hàng điện thoại xuất khẩu trị giá 200 triệu USD, trong đó linh kiện nhập khẩu trị giá 160 triệu USD.",
+        "calculation": "(a) NX = 260 − 250 = +10 nghìn tỷ. GDP theo chi tiêu = 550 + 240 + 200 + 260 − 250 = 550 + 240 + 200 + 10 = 1.000 nghìn tỷ. (b) Xuất khẩu ghi nhận 200 triệu USD và nhập khẩu linh kiện ghi nhận 160 triệu USD; NX chỉ tăng ròng khoảng 40 triệu USD — bằng phần giá trị gia tăng trong nước (tiền công, chi phí nội địa, lợi nhuận) tạo ra cho lô hàng này, chưa kể chi phí nhập khẩu khác.",
+        "interpretation": "Xuất khẩu gộp lớn chưa chắc làm GDP tăng tương ứng. Đánh giá đóng góp của xuất khẩu cần nhìn chuỗi giá trị: hàng xuất khẩu sử dụng nhiều linh kiện nhập khẩu chỉ đóng góp phần giá trị gia tăng trong nước vào GDP. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi khoản mục sau được tính vào xuất khẩu hay nhập khẩu hàng hóa, dịch vụ của Việt Nam?",
+      "assumptions": "Phân loại theo cán cân thanh toán/cán cân thương mại quốc gia; chi tiêu của khách nước ngoài tại Việt Nam là xuất khẩu dịch vụ, chi tiêu của người Việt ở nước ngoài là nhập khẩu dịch vụ.",
+      "config": {
+        "title": "Xuất khẩu hay nhập khẩu của Việt Nam?",
+        "categories": ["Xuất khẩu của Việt Nam", "Nhập khẩu của Việt Nam"],
+        "items": [
+          { "text": "Gạo và cà phê của nông dân Việt Nam được bán cho doanh nghiệp nước ngoài.", "category": 0, "explanation": "Hàng hóa sản xuất trong nước bán cho người nước ngoài ⇒ xuất khẩu." },
+          { "text": "Doanh nghiệp trong nước nhập khẩu máy móc, dây chuyền sản xuất từ Nhật Bản.", "category": 1, "explanation": "Hàng hóa nước ngoài được người trong nước mua ⇒ nhập khẩu (cũng là một bộ phận của đầu tư I)." },
+          { "text": "Khách du lịch quốc tế chi tiêu khách sạn, ăn uống tại Việt Nam.", "category": 0, "explanation": "Dịch vụ được cung cấp cho người nước ngoài tại Việt Nam ⇒ xuất khẩu dịch vụ (du lịch)." },
+          { "text": "Xưởng may nhập vải, phụ liệu từ nước ngoài để may hàng xuất khẩu.", "category": 1, "explanation": "Nguyên phụ liệu nước ngoài nhập vào Việt Nam ⇒ nhập khẩu; khi thành phẩm được bán ra nước ngoài sẽ ghi nhận xuất khẩu." },
+          { "text": "Gia đình Việt Nam đi du lịch, mua sắm tại Thái Lan.", "category": 1, "explanation": "Người trong nước mua hàng hóa, dịch vụ ở nước ngoài ⇒ nhập khẩu (dịch vụ du lịch)." },
+          { "text": "Doanh nghiệp thủy sản Việt Nam bán tôm đông lạnh cho siêu thị ở châu Âu.", "category": 0, "explanation": "Hàng hóa Việt Nam bán ra nước ngoài ⇒ xuất khẩu." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Giả định X = 32, M = 28 (nghìn tỷ). Nhận định nào đúng?",
+        "options": ["NX = −4, thâm hụt thương mại; nền kinh tế chi ròng 4 nghìn tỷ cho người nước ngoài", "NX = +4, thặng dư thương mại; nhu cầu nước ngoài ròng đối với hàng trong nước lớn hơn nhập khẩu", "NX = 60, thặng dư vì cộng X và M", "NX = +4 chỉ khi GDP tăng thêm 4"],
+        "answerIndex": 1,
+        "explanation": "NX = X − M = 32 − 28 = +4 nghìn tỷ (thặng dư). Xuất khẩu ròng dương làm tăng trực tiếp tổng cầu và GDP theo chi tiêu. Phương án 1 nhầm dấu; phương án 3 nhầm NX với tổng thương mại X + M; phương án 4 nhầm NX là mức tăng GDP tuyệt đối."
+      },
+      {
+        "question": "Vì sao trong GDP = C + I + G + X − M phải trừ đi M?",
+        "options": ["Vì nhập khẩu không bao giờ được bán tại Việt Nam", "Vì C, I, G đã tính cả hàng nhập khẩu mua trong nước; trừ M để tránh tính trùng và chỉ giữ chi tiêu cho hàng trong nước, sau đó cộng X là chi tiêu của nước ngoài cho hàng trong nước", "Vì xuất khẩu là khoản chi không tốt nên phải trừ", "Vì M luôn luôn lớn hơn X"],
+        "answerIndex": 1,
+        "explanation": "GDP đo sản lượng tạo ra trong nước. Tiêu dùng, đầu tư, chi tiêu chính phủ có thể mua hàng nhập khẩu như xe nhập, máy nhập; nếu không trừ M thì phần hàng nước ngoài bị tính vào GDP Việt Nam và bị tính trùng khi cũng được thống kê ở nước xuất khẩu. Công thức thực chất là (C + I + G − M) + X."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "(a) Giả định một nền kinh tế có GDP = 400 nghìn tỷ, X = 170, M = 160. Tính NX, tỷ trọng của NX trong GDP và độ mở thương mại (X + M)/GDP. (b) Giải thích ngắn gọn: một nước xuất khẩu nhiều linh kiện điện tử gộp 300 tỷ USD nhưng nhập khẩu nguyên phụ liệu 240 tỷ USD thì thương mại gộp lớn hơn đóng góp ròng bao nhiêu lần?",
+        "answer": "(a) NX = +10 nghìn tỷ (thặng dư); NX/GDP = 2,5%; độ mở = 330/400 = 82,5%. (b) Thương mại gộp (X + M) = 540 tỷ USD, nổi bật nhất là xuất khẩu 300 tỷ; nhưng phần giá trị gia tăng nội địa ròng ≈ 60 tỷ USD (chưa kể các linh kiện/chi phí nhập khẩu khác) — nhỏ hơn nhiều so với con số xuất khẩu gộp",
+        "steps": ["(a) NX = 170 − 160 = +10 nghìn tỷ (thặng dư thương mại).", "Tỷ trọng NX/GDP = (10/400) × 100% = 2,5%.", "Độ mở thương mại = (170 + 160)/400 × 100% = 330/400 × 100% = 82,5%.", "(b) Xuất khẩu gộp 300 tỷ, nhập khẩu nguyên phụ liệu 240 tỷ ⇒ NX từ hoạt động này ≈ 300 − 240 = 60 tỷ USD, gấp ~1/5 xuất khẩu gộp. Cần nhìn cả nhập khẩu để đánh giá đóng góp ròng vào GDP và cán cân thương mại.", "Lưu ý thêm: nếu tính chỉ xuất khẩu gộp sẽ phóng đại quy mô đóng góp; các số là giả định."]
+      },
+      {
+        "question": "Cho số liệu giả định (nghìn tỷ): C = 620, I = 180, G = 150, X = 230, M = 220. (a) Tính GDP theo chi tiêu dùng và NX. (b) Nếu nhập khẩu tăng thêm 15 (M = 235) do hộ gia đình mua thêm hàng tiêu dùng ngoại, các yếu tố khác không đổi, GDP sẽ thay đổi thế nào và vì sao?",
+        "answer": "(a) NX = +10; GDP = 620 + 180 + 150 + 10 = 960 nghìn tỷ. (b) NX giảm còn −5, GDP giảm còn 945 nghìn tỷ (giảm 15) vì phần chi tiêu chuyển sang hàng nhập khẩu không tạo sản lượng trong nước (C tăng hay không mô tả rõ: ở đây giữ C không đổi, phần nhập khẩu thêm làm rò rỉ tổng cầu)",
+        "steps": ["(a) NX = 230 − 220 = 10. GDP = 620 + 180 + 150 + 230 − 220 = 960.", "(b) M = 235 ⇒ X − M = 230 − 235 = −5; GDP = 620 + 180 + 150 − 5 = 945; giảm 15 so với 960.", "Giải thích: hàng hóa nhập khẩu được sản xuất ở nước ngoài nên khi trừ M khỏi tổng chi tiêu, 15 nghìn tỷ chi thêm được chuyển ra ngoài, không làm tăng sản lượng trong nước.", "Nhận xét: nếu hộ gia đình vừa tăng tiêu dùng thêm 15 (C = 635) thì GDP quay lại 960 — phụ thuộc nguồn tiền chi tiêu; ở câu hỏi các yếu tố khác không đổi nên GDP giảm 15."]
+      }
+    ],
+    "summary": [
+      "Xuất khẩu gồm hàng hóa, dịch vụ bán cho người nước ngoài; nhập khẩu gồm hàng hóa, dịch vụ mua từ nước ngoài.",
+      "NX = X − M; NX dương thặng dư, âm thâm hụt; GDP = C + I + G + X − M tránh tính trùng.",
+      "Giá trị xuất khẩu gộp lớn hơn giá trị gia tăng trong nước khi sản phẩm dùng linh kiện nhập khẩu.",
+      "Độ mở thương mại = (X + M)/GDP."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 18 (Các khái niệm cơ bản của kinh tế học vĩ mô trong nền kinh tế mở): xuất khẩu, nhập khẩu, xuất khẩu ròng và đồng nhất thức GDP trong nền kinh tế mở",
+      "printPages": "101–115",
+      "pdfPages": "102–116",
+      "note": "Số liệu và khoản mục minh họa là giả định mang tính khái quát cho Việt Nam."
+    }
+  },
+  {
+    "id": "macro-10-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch10",
+    "title": "Cán cân thương mại và các yếu tố ảnh hưởng",
+    "slug": "can-can-thuong-mai-va-cac-yeu-to-anh-huong",
+    "description": "Hiểu thặng dư/thâm hụt thương mại, các yếu tố làm xuất khẩu ròng thay đổi và liên hệ với tiết kiệm – đầu tư trong nền kinh tế mở.",
+    "learningObjectives": [
+      "Phân biệt thặng dư, thâm hụt, cân bằng thương mại và nhận diện các yếu tố làm NX thay đổi",
+      "Giải thích đồng nhất thức NX = S − I (tiết kiệm trong nước trừ đầu tư trong nước)",
+      "Tính toán và giải thích tác động của thay đổi thu nhập, giá tương đối, chính sách thương mại đến cán cân thương mại"
+    ],
+    "prerequisites": "Hoàn thành bài Xuất nhập khẩu và xuất khẩu ròng.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Năm nay kinh tế trong nước tăng trưởng mạnh, các doanh nghiệp nhập thêm nhiều máy móc và người dân mua nhiều hàng ngoại; trong khi đối tác lớn bị suy thoái nên mua ít hàng Việt Nam hơn. Cán cân thương mại xấu đi. Có phải “xuất khẩu kém” hay còn nguyên nhân nào khác? Và Chính phủ tăng thuế nhập khẩu có cải thiện được cán cân không?",
+    "sections": [
+      {
+        "heading": "Cán cân thương mại và các yếu tố dịch chuyển",
+        "explanation": "Cán cân thương mại chính là xuất khẩu ròng NX = X − M. Các yếu tố làm NX thay đổi: (1) Thu nhập của người tiêu dùng trong nước: khi thu nhập trong nước tăng, hộ gia đình, doanh nghiệp chi nhiều hơn cho cả hàng nội và hàng nhập khẩu ⇒ M tăng ⇒ NX giảm (đối với hàng nhập khẩu có độ co giãn thu nhập cao). Trong mô hình thu nhập quốc dân, NX là hàm nghịch với Y: NX = NX(Y). (2) Thu nhập của người nước ngoài: kinh tế đối tác tăng trưởng ⇒ người nước ngoài mua nhiều hơn, gồm cả hàng xuất khẩu của ta ⇒ X tăng ⇒ NX tăng. Vì vậy xuất khẩu ròng của một nước đi ngược chu kỳ nước mình và cùng chiều chu kỳ thế giới. (3) Giá tương đối/tỷ giá thực: hàng Việt Nam rẻ hơn tương đối (VND thực yếu) ⇒ X tăng, M giảm ⇒ NX tăng. (4) Chính sách thương mại: thuế nhập khẩu, hạn ngạch (quota) trực tiếp hạn chế M nên ở mức giá ban đầu làm NX tăng; nhưng tổng thể phân tích cân bằng sẽ thấy tác động lên NX bị bù trừ bởi thay đổi tỷ giá và mức thu nhập (xem bài 10-4). (5) Thị hiếu, chất lượng, uy tín hàng hóa, chi phí vận tải, thương hiệu: hàng trong nước được ưa chuộng hơn ⇒ M giảm, NX tăng; hàng xuất khẩu bị tẩy chay hay mất chất lượng ⇒ X giảm, NX giảm. (6) Năng suất và cơ cấu sản xuất: năng suất tăng giúp hàng hóa cạnh tranh hơn, tham gia chuỗi giá trị sâu hơn — có thể làm cả X và M tăng (M tăng do nhập máy móc, nguyên liệu), NX không nhất thiết tăng ngay. Ngoài ra, cán cân thương mại có quan hệ với tiết kiệm và đầu tư.",
+        "keyPoints": [
+          "Thu nhập trong nước tăng → M tăng → NX giảm; thu nhập nước ngoài tăng → X tăng → NX tăng.",
+          "VND thực yếu (giá tương đối thuận lợi) → X tăng, M giảm → NX tăng.",
+          "Thị hiếu, chất lượng, chính sách thương mại, năng suất ảnh hưởng X và M.",
+          "Thương mại gộp tăng (cả X, M) khi tham gia chuỗi cung ứng chưa chắc cải thiện NX."
+        ]
+      },
+      {
+        "heading": "Liên hệ tiết kiệm – đầu tư: NX = S − I",
+        "explanation": "Từ GDP = C + I + G + NX và định nghĩa tiết kiệm quốc gia S = Y − C − G (tiết kiệm tư nhân = Y − T − C cộng tiết kiệm công = T − G), suy ra NX = S − I. Đây là đồng nhất thức: thặng dư thương mại nghĩa là nước đó tiết kiệm nhiều hơn đầu tư trong nước; phần tiết kiệm dư được cho nước ngoài vay, tức nước đó đầu tư ròng ra nước ngoài (NCO = NX). Thâm hụt thương mại nghĩa là đầu tư trong nước vượt tiết kiệm quốc gia; phần thiếu được bù đắp bởi dòng vốn vào từ nước ngoài (bán tài sản trong nước cho người nước ngoài, vay nước ngoài) hay giảm dự trữ ngoại hối. Vì vậy thâm hụt thương mại không “xấu” hay “tốt” một cách tự thân: thâm hụt đi kèm đầu tư cao của khu vực doanh nghiệp (vay vốn nước ngoài để mở rộng sản xuất) khác về bản chất với thâm hụt do tiêu dùng công quá lớn/tiết kiệm thấp. Chính sách làm giảm tiết kiệm công (thâm hụt ngân sách lớn) hoặc giảm tiết kiệm tư nhân mà đầu tư không đổi sẽ làm NX giảm; chính sách khuyến khích đầu tư trong nước mạnh hơn tiết kiệm cũng làm NX giảm (thâm hụt tài khoản vãng lai). Ngược lại tăng tiết kiệm quốc gia sẽ cải thiện NX nếu đầu tư giữ nguyên. Trong ngắn hạn, AD tăng do tiêu dùng hoặc đầu tư cũng thường kéo theo nhập khẩu tăng nên NX xấu đi — liên hệ với mô hình AD–AS chương 5.",
+        "keyPoints": [
+          "Đồng nhất thức: NX = S − I = (Y − T − C) + (T − G) − I.",
+          "Thặng dư thương mại ⇒ tiết kiệm > đầu tư ⇒ cho nước ngoài vay (NCO = NX > 0).",
+          "Thâm hụt thương mại có thể tài trợ cho đầu tư cao hoặc do tiết kiệm thấp/chi tiêu vượt thu.",
+          "Chính sách thương mại thường không thay đổi NX tổng thể, chỉ thay đổi cơ cấu."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Cán cân thương mại và tiết kiệm – đầu tư",
+        "expression": "NX = X − M = (Y − T − C) + (T − G) − I = S − I",
+        "variables": [
+          { "symbol": "Y", "meaning": "GDP" },
+          { "symbol": "T", "meaning": "Thuế ròng của chính phủ" },
+          { "symbol": "C", "meaning": "Tiêu dùng hộ gia đình" },
+          { "symbol": "G", "meaning": "Chi tiêu của chính phủ" },
+          { "symbol": "S", "meaning": "Tiết kiệm quốc gia = tiết kiệm tư nhân (Y − T − C) + tiết kiệm công (T − G)" },
+          { "symbol": "I", "meaning": "Đầu tư trong nước" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Tính NX từ tiết kiệm – đầu tư",
+        "context": "Giả định Y = 1.000, T = 200, C = 650, G = 180, I = 190 (nghìn tỷ). Giả định thêm X = 150, M = 170 để kiểm tra.",
+        "calculation": "Tiết kiệm tư nhân = Y − T − C = 1.000 − 200 − 650 = 150. Tiết kiệm công = T − G = 200 − 180 = 20. Tiết kiệm quốc gia S = 150 + 20 = 170. NX = S − I = 170 − 190 = −20 (thâm hụt thương mại). Kiểm tra trực tiếp: NX = 150 − 170 = −20. Kiểm tra GDP: C + I + G + NX = 650 + 190 + 180 − 20 = 1.000 = Y.",
+        "interpretation": "Nền kinh tế tiết kiệm 170 nhưng đầu tư 190; thiếu 20 nghìn tỷ được bù bởi vốn vào từ nước ngoài, phản ánh thâm hụt thương mại 20. Thâm hụt này gắn với đầu tư cao hơn tiết kiệm. Số liệu là giả định."
+      },
+      {
+        "title": "Thu nhập trong nước và nước ngoài thay đổi",
+        "context": "Giả định ban đầu X = 200, M = 190, NX = +10. (A) Thu nhập trong nước tăng làm hộ gia đình nhập thêm 25 hàng tiêu dùng, X không đổi. (B) Thu nhập đối tác nước ngoài tăng làm họ mua thêm 18 hàng xuất khẩu của ta, M không đổi.",
+        "calculation": "(A) M = 190 + 25 = 215 ⇒ NX = 200 − 215 = −15 (từ thặng dư +10 sang thâm hụt −15, giảm 25). (B) X = 200 + 18 = 218 ⇒ NX = 218 − 190 = +28 (tăng 18).",
+        "interpretation": "NX biến động ngược chiều chu kỳ trong nước và cùng chiều chu kỳ đối tác: nước tăng trưởng mạnh thường nhập khẩu nhiều hơn, còn suy thoái toàn cầu làm X giảm. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi yếu tố sau làm xuất khẩu ròng của Việt Nam tăng lên hay giảm đi (giả định các yếu tố khác không đổi)?",
+      "assumptions": "Phân tích ceteris paribus cho NX = X − M; một số yếu tố có thể tác động hai chiều dài hạn nhưng ở đây xét tác động trực tiếp ưu thế.",
+      "config": {
+        "title": "Tác động lên xuất khẩu ròng",
+        "categories": ["Làm tăng xuất khẩu ròng NX", "Làm giảm xuất khẩu ròng NX"],
+        "items": [
+          { "text": "Thu nhập của người tiêu dùng ở các thị trường xuất khẩu chính tăng lên.", "category": 0, "explanation": "Thu nhập nước ngoài tăng ⇒ người nước ngoài mua nhiều hàng hóa, dịch vụ hơn, gồm hàng xuất khẩu của ta ⇒ X tăng ⇒ NX tăng." },
+          { "text": "Thu nhập trong nước tăng mạnh, hộ gia đình mua thêm nhiều hàng điện tử, ô tô nhập khẩu.", "category": 1, "explanation": "Thu nhập trong nước tăng ⇒ nhập khẩu tiêu dùng M tăng ⇒ NX giảm." },
+          { "text": "VND mất giá thực tế so với ngoại tệ, hàng Việt Nam rẻ hơn tương đối ở nước ngoài.", "category": 0, "explanation": "Tỷ giá thực tăng (VND yếu hơn): hàng xuất khẩu rẻ hơn ⇒ X tăng; hàng nhập khẩu đắt tương đối hơn ⇒ M giảm ⇒ NX tăng." },
+          { "text": "Đối tác thương mại lớn áp thuế nhập khẩu cao lên hàng hóa xuất khẩu của Việt Nam.", "category": 1, "explanation": "Thuế làm hàng Việt Nam đắt hơn ở thị trường đối tác ⇒ lượng xuất khẩu X giảm ⇒ NX giảm." },
+          { "text": "Chất lượng hàng xuất khẩu của Việt Nam suy giảm, bị người tiêu dùng nước ngoài tẩy chay.", "category": 1, "explanation": "Thị hiếu/uy tín xấu đi ⇒ nhu cầu nước ngoài với hàng Việt Nam giảm ⇒ X giảm ⇒ NX giảm." },
+          { "text": "Doanh nghiệp nước ngoài tăng đầu tư vào Việt Nam làm tăng năng suất và chất lượng hàng xuất khẩu, đồng thời người Việt ưa chuộng hàng nội địa hơn hàng nhập.", "category": 0, "explanation": "X tăng nhờ chất lượng/năng suất, M giảm do thị hiếu hàng nội ⇒ cả hai đều đẩy NX tăng (giả định các yếu tố khác không đổi)." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Một nền kinh tế có tiết kiệm quốc gia S = 180, đầu tư trong nước I = 205. Kết luận nào đúng?",
+        "options": ["NX = +25 (thặng dư), nước này cho nước ngoài vay ròng", "NX = −25 (thâm hụt), đầu tư trong nước vượt tiết kiệm và được bù đắp bởi dòng vốn từ nước ngoài", "NX = 0 vì S khác I không liên quan", "NX = 385 vì cộng S và I"],
+        "answerIndex": 1,
+        "explanation": "Từ đồng nhất thức NX = S − I = 180 − 205 = −25: thâm hụt thương mại 25. Khi đầu tư vượt tiết kiệm quốc gia, phần chênh được tài trợ bằng dòng vốn vào trong nước (người nước ngoài mua tài sản trong nước/cho vay). Thặng dư xảy ra khi S > I."
+      },
+      {
+        "question": "Yếu tố nào sau đây làm xuất khẩu ròng của Việt Nam tăng lên (các yếu tố khác không đổi)?",
+        "options": ["Kinh tế các thị trường xuất khẩu bị suy thoái", "Giá hàng nhập khẩu giảm mạnh nên người Việt mua nhiều hàng ngoại hơn", "Đối tác nước ngoài tăng thu nhập và VND thực yếu đi", "Chính phủ trong nước tăng trợ cấp tiêu dùng hàng nhập khẩu"],
+        "answerIndex": 2,
+        "explanation": "Thu nhập nước ngoài tăng ⇒ X tăng; VND thực yếu đi ⇒ hàng Việt rẻ tương đối, X tăng thêm và M giảm ⇒ NX tăng. Suy thoái đối tác làm X giảm; hàng nhập rẻ hay trợ cấp nhập khẩu làm M tăng, NX giảm."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giả định (nghìn tỷ): Y = 2.000, T = 380, C = 1.350, G = 320, I = 360. (a) Tính tiết kiệm tư nhân, tiết kiệm công, tiết kiệm quốc gia S và NX theo đồng nhất thức S − I. (b) Nếu công ty đầu tư thêm 30 vào nhà xưởng (I = 390) và các yếu tố khác không đổi, NX thay đổi thế nào? Giải thích bằng kinh tế.",
+        "answer": "(a) Tiết kiệm tư nhân = 2.000 − 380 − 1.350 = 270; tiết kiệm công = 380 − 320 = 60; S = 330; NX = 330 − 360 = −30 (thâm hụt). (b) NX = 330 − 390 = −60, giảm 30: đầu tư tăng vượt tiết kiệm nên phải thu hút thêm vốn nước ngoài, NX xấu đi 30",
+        "steps": ["(a) Tiết kiệm tư nhân = Y − T − C = 2.000 − 380 − 1.350 = 270.", "Tiết kiệm công = T − G = 380 − 320 = 60.", "S = 270 + 60 = 330.", "NX = S − I = 330 − 360 = −30 (thâm hụt thương mại 30 nghìn tỷ).", "(b) I = 390 ⇒ NX = 330 − 390 = −60; thay đổi = −30. Khi đầu tư cao hơn tiết kiệm quốc gia thêm 30, phần thiếu được tài trợ bởi dòng vốn vào nước ngoài; về thương mại, nhập khẩu máy móc thiết bị tăng làm M tăng, NX giảm 30."]
+      },
+      {
+        "question": "Một nền kinh tế có thặng dư thương mại lớn. Hãy giải thích bằng đồng nhất thức NX = S − I điều gì đúng hơn về bản chất: (a) thặng dư chứng tỏ chính sách thương mại của nước đó tốt hơn các nước khác; hay (b) thặng dư phản ánh nước đó tiết kiệm nhiều hơn đầu tư trong nước và đang cho nước ngoài vay ròng. Nêu một hàm ý chính sách.",
+        "answer": "Đúng hơn là (b): NX = S − I > 0 nghĩa là tiết kiệm quốc gia vượt đầu tư trong nước; phần dư được đầu tư ra nước ngoài (mua tài sản, cho vay nước ngoài). Hàm ý: muốn giảm thặng dư có thể tăng đầu tư trong nước hoặc giảm tiết kiệm; còn một nước thâm hụt lớn (S < I) muốn cải thiện không thể chỉ dựa vào thuế quan mà cần tăng tiết kiệm quốc gia hoặc điều chỉnh đầu tư, tiêu dùng",
+        "steps": ["Xuất phát từ NX = S − I: thặng dư > 0 ⇒ S > I.", "S > I nghĩa là thu nhập quốc gia dành cho tiết kiệm nhiều hơn mức đầu tư vào máy móc, nhà xưởng, nhà ở trong nước; phần còn lại cho nước ngoài vay hoặc mua tài sản nước ngoài (NCO = NX > 0).", "Do đó thặng dư không chủ yếu do thuế quan hay “thiên tài xuất khẩu” mà phản ánh cán cân tiết kiệm – đầu tư; các nước khác nhau về mức tiết kiệm, đầu tư, cơ cấu dân số và chính sách tài khóa.", "Hàm ý chính sách: muốn giảm thặng dư: khuyến khích đầu tư trong nước, giảm tiết kiệm dư thừa (tăng tiêu dùng/chi tiêu công có hiệu quả, chính sách tài khóa mở rộng); muốn giảm thâm hụt: tăng tiết kiệm quốc gia (giảm thâm hụt ngân sách, khuyến khích tiết kiệm tư nhân, khuyến khích đầu tư có chọn lọc). Thuế quan đơn phương thường không thay đổi NX tổng thể vì S và I ít thay đổi, chủ yếu thay đổi cơ cấu hàng nhập/xuất và tỷ giá."]
+      }
+    ],
+    "summary": [
+      "NX chịu ảnh hưởng của thu nhập trong nước (nghịch), thu nhập nước ngoài (thuận), tỷ giá thực, thị hiếu – chất lượng, chính sách thương mại.",
+      "Đồng nhất thức NX = S − I: thặng dư = tiết kiệm > đầu tư (cho vay ròng nước ngoài); thâm hụt = đầu tư > tiết kiệm (vay ròng nước ngoài).",
+      "Thâm hụt có thể phản ánh đầu tư cao hoặc tiết kiệm thấp; cần đọc bản chất thay vì kết luận “tốt/xấu”.",
+      "Thuế quan không cải thiện NX tổng thể trong dài hạn; chủ yếu tác động cơ cấu."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 18 (Các khái niệm cơ bản của kinh tế học vĩ mô trong nền kinh tế mở): xác định xuất khẩu ròng, các yếu tố ảnh hưởng và mối liên hệ với tiết kiệm – đầu tư",
+      "printPages": "101–115",
+      "pdfPages": "102–116",
+      "note": "Số liệu là giả định; một số nhận định về thuế quan được phân tích đầy đủ ở chương 19 và bài 10-4."
+    }
+  },
+  {
+    "id": "macro-10-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch10",
+    "title": "Tỷ giá danh nghĩa và tỷ giá thực",
+    "slug": "ty-gia-danh-nghia-va-ty-gia-thuc",
+    "description": "Phân biệt tỷ giá danh nghĩa E (VND/USD) và tỷ giá thực E×P*/P, hiểu sức mua tương đối và tính toán tác động đến xuất khẩu ròng trong mô hình.",
+    "learningObjectives": [
+      "Phân biệt tỷ giá danh nghĩa và tỷ giá thực; giải thích ý nghĩa của tỷ giá thực",
+      "Tính tỷ giá thực từ E, P, P* và nhận biết đồng tiền thực tế mất giá hay lên giá",
+      "Phân tích tác động của thay đổi tỷ giá thực đến xuất khẩu, nhập khẩu và xuất khẩu ròng"
+    ],
+    "prerequisites": "Hoàn thành các bài 10-1, 10-2.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Tỷ giá niêm yết là 24.000 VND/USD; giá hàng trong nước tăng 8% còn giá hàng nước ngoài tăng chậm hơn. Nhìn con số niêm yết, VND không đổi giá so với USD, nhưng hàng Việt Nam trở nên đắt tương đối với người nước ngoài. Để hiểu sức cạnh tranh thương mại, cần dùng tỷ giá thực — không chỉ tỷ giá danh nghĩa.",
+    "sections": [
+      {
+        "heading": "Tỷ giá danh nghĩa và tỷ giá thực",
+        "explanation": "Tỷ giá danh nghĩa E là giá của ngoại tệ tính bằng nội tệ: ví dụ 24.000 VND đổi 1 USD. E tăng nghĩa là cần nhiều VND hơn để đổi 1 USD — VND mất giá danh nghĩa (nominal depreciation); E giảm là VND lên giá danh nghĩa. Tỷ giá danh nghĩa chưa cho biết độ cạnh tranh tương đối của hàng Việt Nam vì giá cả trong nước và nước ngoài thay đổi. Tỷ giá thực được định nghĩa theo cách dùng trong mô hình bài này: Tỷ giá thực = E × P*/P, với P là chỉ số giá trong nước (rổ hàng Việt Nam) và P* là chỉ số giá nước ngoài (rổ hàng nước ngoài). Ý tưởng: đổi 1 rổ hàng nước ngoài (P* USD) cần E × P* VND; so với chi phí rổ hàng tương đương trong nước (P VND) cho ta tỷ lệ sức mua tương đối. Khi tỷ giá thực tăng: một rổ hàng nước ngoài đổi được nhiều VND hơn tương đối — VND thực yếu đi (real depreciation), hàng Việt Nam rẻ hơn tương đối so với hàng nước ngoài ⇒ xuất khẩu hấp dẫn hơn, nhập khẩu đắt tương đối hơn ⇒ X tăng, M giảm, NX cải thiện. Khi tỷ giá thực giảm: VND thực mạnh lên (real appreciation), hàng Việt Nam đắt tương đối ⇒ X giảm, M tăng, NX xấu đi. Tỷ giá thực đổi khi E, P hoặc P* đổi: VND thực yếu đi nếu E tăng (mất giá danh nghĩa), P giảm (lạm phát thấp hơn nước ngoài / giảm phát), hoặc P* tăng (lạm phát nước ngoài cao hơn). Điều quan trọng: lạm phát trong nước cao hơn nước ngoài mà E không đổi sẽ làm VND thực mạnh lên — hàng xuất khẩu mất sức cạnh tranh, đây là lý do các nước kiểm soát lạm phát và theo dõi tỷ giá thực. Chú ý nhiều giáo trình định nghĩa tỷ giá thực theo hướng ngược lại (nội tệ trên ngoại tệ hoặc hàng trong nước/hàng nước ngoài) khiến dấu diễn giải lật lại; cần nhất quán với định nghĩa E ở đầu bài. Trong bài này E luôn là VND/USD.",
+        "keyPoints": [
+          "E là VND/USD; E tăng = VND mất giá danh nghĩa.",
+          "Tỷ giá thực = E × P*/P; tăng = VND thực yếu đi (hàng Việt rẻ tương đối).",
+          "Tỷ giá thực tăng ⇒ X tăng, M giảm, NX tăng; tỷ giá thực giảm ⇒ ngược lại.",
+          "Lạm phát trong nước cao hơn nước ngoài (E không đổi) ⇒ VND thực mạnh lên, mất sức cạnh tranh."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tỷ giá thực",
+        "expression": "Tỷ giá thực = E × P*/P;  Δ% tỷ giá thực ≈ Δ% E + Δ% P* − Δ% P",
+        "variables": [
+          { "symbol": "E", "meaning": "Tỷ giá danh nghĩa (VND đổi 1 USD)" },
+          { "symbol": "P*", "meaning": "Chỉ số giá nước ngoài (quy đổi USD)" },
+          { "symbol": "P", "meaning": "Chỉ số giá trong nước (VND)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Mốc ban đầu: E = 24.000; P = 120; P* = 110",
+        "context": "Mô hình giả định X = 60 + 0,002 × (tỷ giá thực − 22.000); M = 70 − 0,002 × (tỷ giá thực − 22.000), với tỷ giá thực cơ sở 22.000 (đơn vị: tỷ USD cho X, M, NX).",
+        "calculation": "Tỷ giá thực = 24.000 × 110/120 = 24.000 × 0,91667 = 22.000 — đúng bằng mốc cơ sở. Δ = 0 ⇒ X = 60 tỷ USD; M = 70 tỷ USD; NX = 60 − 70 = −10 tỷ USD (thâm hụt); VND thực ổn định so với mốc.",
+        "interpretation": "Tại mốc này VND thực không thay đổi; xuất khẩu ròng vẫn thâm hụt 10 tỷ USD do cấu trúc ban đầu (X < M) trong mô hình giả định. Số liệu là giả định."
+      },
+      {
+        "title": "VND mất giá danh nghĩa: E tăng lên 26.000 và 27.000",
+        "context": "Giữ P = 120, P* = 110; E tăng do cung ngoại tệ/cầu nội tệ thay đổi.",
+        "calculation": "E = 26.000: thực = 26.000 × 110/120 ≈ 23.833,33 (tăng 1.833,33 so với mốc 22.000 ⇒ VND thực yếu đi). X = 60 + 0,002 × 1.833,33 ≈ 63,67; M = 70 − 0,002 × 1.833,33 ≈ 66,33; NX ≈ 63,67 − 66,33 = −2,67 tỷ USD (thâm hụt thu hẹp). E = 27.000: thực = 27.000 × 110/120 = 24.750 (Δ = 2.750). X = 60 + 5,5 = 65,5; M = 70 − 5,5 = 64,5; NX = +1,0 tỷ USD (chuyển sang thặng dư).",
+        "interpretation": "VND thực yếu đi giúp thu hẹp rồi đảo ngược cán cân thương mại: X tăng 5,5 tỷ và M giảm 5,5 tỷ so với mốc khi E lên 27.000. Số liệu là giả định."
+      },
+      {
+        "title": "Danh nghĩa không đổi nhưng lạm phát trong nước cao hơn",
+        "context": "E vẫn là 24.000; P tăng từ 120 lên 130 (giá trong nước +8,33%); P* giữ 110.",
+        "calculation": "Tỷ giá thực = 24.000 × 110/130 ≈ 20.307,69, giảm 1.692,31 so với mốc 22.000 (−7,69%) ⇒ VND thực mạnh lên dù tỷ giá danh nghĩa không đổi. X = 60 + 0,002 × (−1.692,31) ≈ 56,62; M = 70 + 0,002 × 1.692,31 ≈ 73,38; NX ≈ −16,77 tỷ USD (thâm hụt sâu hơn).",
+        "interpretation": "Lạm phát cao hơn nước ngoài làm hàng Việt Nam đắt tương đối, xuất khẩu giảm và nhập khẩu tăng — VND biểu hiện như đang lên giá thực. Đây là lý do ổn định lạm phát là điều kiện để ổn định sức cạnh tranh thương mại. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "exchange-rate",
+      "question": "Bắt đầu ở E = 24.000, P = 120, P* = 110 (tỷ giá thực 22.000, NX = −10 tỷ USD). Hãy tăng E lên 26.000 và 27.000; sau đó hạ E về 22.000 hoặc tăng P trong nước lên 130: tỷ giá thực, xuất khẩu, nhập khẩu và cán cân thương mại thay đổi thế nào? Khi nào cán cân chuyển sang thặng dư?",
+      "assumptions": "Mô hình giả định: tỷ giá thực = E × P*/P; xuất khẩu X = 60 + 0,002 × (tỷ giá thực − 22.000) (tỷ USD); nhập khẩu M = 70 − 0,002 × (tỷ giá thực − 22.000) (tỷ USD); NX = X − M. Các chỉ số P, P* là mức giá giả định, tỷ giá thực cơ sở 22.000. Số liệu là giả định, chưa xét độ trễ hay phản ứng của giá cả.",
+      "config": { "nominalRate": 24000, "domesticPrice": 120, "foreignPrice": 110 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với E = 24.000 VND/USD, P = 120, P* = 110, tỷ giá thực E × P*/P bằng bao nhiêu?",
+        "options": ["20.166,7", "22.000", "26.181,8", "24.000"],
+        "answerIndex": 1,
+        "explanation": "E × P*/P = 24.000 × 110/120 = 24.000 × 11/12 = 22.000. Đáp án 20.166,7 tương ứng E = 22.000; 26.181,8 tương ứng P = 110, P* = 120; 24.000 là tỷ giá danh nghĩa, bỏ qua chênh lệch giá."
+      },
+      {
+        "question": "Tỷ giá thực tăng (VND thực yếu đi) có xu hướng:",
+        "options": ["Làm hàng Việt Nam đắt hơn tương đối, giảm xuất khẩu và tăng nhập khẩu", "Làm hàng Việt Nam rẻ hơn tương đối với người nước ngoài, thúc đẩy xuất khẩu và hạn chế nhập khẩu", "Không ảnh hưởng gì đến xuất nhập khẩu", "Chỉ làm giảm giá hàng nhập khẩu"],
+        "answerIndex": 1,
+        "explanation": "Trong mô hình E là VND/USD và tỷ giá thực = E × P*/P tăng nghĩa là VND thực yếu đi: hàng Việt Nam rẻ hơn tương đối ở nước ngoài ⇒ X tăng; hàng nhập khẩu đắt hơn tương đối ở Việt Nam ⇒ M giảm; NX cải thiện. Phương án 1 mô tả VND thực mạnh lên."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Dùng mô hình bài học: tỷ giá thực = E × P*/P; X = 60 + 0,002 × (tỷ giá thực − 22.000); M = 70 − 0,002 × (tỷ giá thực − 22.000); P = 120; P* = 110. (a) Với E = 25.000, tính tỷ giá thực, X, M, NX và trạng thái thương mại. (b) Với E = 22.000, tính tỷ giá thực, X, M, NX. (c) Giải thích ngắn gọn vì sao E tăng 4,17% (24.000 → 25.000) nhưng thâm hụt chỉ thu hẹp một phần.",
+        "answer": "(a) Tỷ giá thực ≈ 22.916,67; Δ ≈ +916,67; X ≈ 61,83 tỷ USD; M ≈ 68,17 tỷ USD; NX ≈ −6,33 tỷ USD (thâm hụt, VND thực yếu đi). (b) Tỷ giá thực ≈ 20.166,67; Δ ≈ −1.833,33; X ≈ 56,33; M ≈ 73,67; NX ≈ −17,33 tỷ USD (thâm hụt sâu hơn, VND thực mạnh lên). (c) Mỗi đơn vị tỷ giá thực thay đổi chỉ dịch chuyển X và M thêm 0,002 tỷ USD; E tăng 1.000 nhưng P*/P ≈ 0,9167 nên tỷ giá thực chỉ tăng 916,67; cán cân thương mại cải thiện 3,67 tỷ USD (từ −10 lên −6,33) chứ chưa hết thâm hụt vì độ nhạy thương mại và chênh lệch ban đầu",
+        "steps": ["(a) Tỷ giá thực = 25.000 × 110/120 ≈ 22.916,67.", "Δ = 22.916,67 − 22.000 = +916,67.", "X = 60 + 0,002 × 916,67 ≈ 61,83; M = 70 − 0,002 × 916,67 ≈ 68,17; NX ≈ −6,33 tỷ USD (thâm hụt).", "(b) Tỷ giá thực = 22.000 × 110/120 ≈ 20.166,67; Δ = −1.833,33.", "X = 60 − 3,67 ≈ 56,33; M = 70 + 3,67 ≈ 73,67; NX ≈ −17,33 tỷ USD (thâm hụt lớn hơn).", "(c) NX thay đổi = 2 × 0,002 × Δtỷ giá thực = 3,67 tỷ khi Δ = +916,67. Vì thâm hụt ban đầu 10 tỷ, cần Δtỷ giá thực +2.500 (tức tỷ giá thực 24.500) mới đạt NX = 0, tương ứng E ≈ 26.727 với P, P* như cũ. Do đó E = 25.000 chỉ thu hẹp thâm hụt."]
+      },
+      {
+        "question": "Giả định lạm phát trong nước 6%/năm, lạm phát nước ngoài 2%/năm, và tỷ giá danh nghĩa E không đổi. (a) Dùng xấp xỉ Δ% tỷ giá thực ≈ Δ%E + Δ%P* − Δ%P, tỷ giá thực thay đổi bao nhiêu phần trăm? VND thực mạnh lên hay yếu đi? (b) Nếu muốn giữ tỷ giá thực không đổi, E cần thay đổi thế nào?",
+        "answer": "(a) Δ% tỷ giá thực ≈ 0% + 2% − 6% = −4%: VND thực mạnh lên khoảng 4%, hàng Việt Nam đắt tương đối, NX chịu áp lực xấu đi. (b) Cần Δ%E ≈ Δ%P − Δ%P* = 6% − 2% = 4%, tức VND mất giá danh nghĩa khoảng 4% (E tăng khoảng 4%) để bù chênh lệch lạm phát",
+        "steps": ["(a) Với E không đổi: Δ%E = 0; P tăng 6%, P* tăng 2% ⇒ tỷ giá thực = E×P*/P thay đổi xấp xỉ 0 + 2% − 6% = −4%. Giảm nghĩa là VND thực mạnh lên: hàng Việt Nam đắt tương đối, X giảm và M tăng, NX xấu đi nếu các yếu tố khác không đổi.", "(b) Đặt Δ% tỷ giá thực ≈ 0: Δ%E + 2% − 6% ≈ 0 ⇒ Δ%E ≈ +4%. E tăng khoảng 4% (VND mất giá danh nghĩa tương ứng) để trung hòa chênh lệch lạm phát, giữ sức cạnh tranh tương đối.", "Lưu ý: đây là xấp xỉ; độ chính xác: (1,02/1,06 − 1) ≈ −3,77% nếu E không đổi; cần E tăng (1,06/1,02 − 1) ≈ 3,92%."]
+      }
+    ],
+    "summary": [
+      "Tỷ giá danh nghĩa E (VND/USD) chỉ là giá ngoại tệ bằng nội tệ; chưa phản ánh sức cạnh tranh.",
+      "Tỷ giá thực = E × P*/P; tăng ⇒ VND thực yếu đi ⇒ X tăng, M giảm, NX tăng; giảm ⇒ ngược lại.",
+      "Lạm phát trong nước cao hơn nước ngoài làm VND thực mạnh lên nếu E không đổi.",
+      "Tác động lên NX phụ thuộc độ nhạy thương mại và mức thâm hụt/thặng dư ban đầu."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 18 (Các khái niệm cơ bản của kinh tế học vĩ mô trong nền kinh tế mở): tỷ giá danh nghĩa và tỷ giá thực",
+      "printPages": "101–115",
+      "pdfPages": "102–116",
+      "note": "Quy ước E là VND/USD và công thức tỷ giá thực E×P*/P được dùng thống nhất trong mô hình; số liệu là giả định."
+    }
+  },
+  {
+    "id": "macro-10-4",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch10",
+    "title": "Tỷ giá, thương mại và sự liên kết kinh tế thế giới",
+    "slug": "ty-gia-thuong-mai-va-su-lien-ket-kinh-te-the-gioi",
+    "description": "Hiểu ngang giá sức mua, tác động của chính sách thương mại và tỷ giá đến NX, dòng vốn quốc tế, chuỗi giá trị toàn cầu và các cú sốc lan truyền.",
+    "learningObjectives": [
+      "Giải thích ngang giá sức mua (PPP) và hạn chế của nó trong dài hạn",
+      "Phân tích vì sao thuế quan không thay đổi xuất khẩu ròng tổng thể mà chủ yếu thay đổi cơ cấu, kèm phản ứng tỷ giá",
+      "Nêu vai trò của dòng vốn, chế độ tỷ giá, chuỗi giá trị toàn cầu và các yếu tố làm suy giảm tác động của tỷ giá thực đến NX"
+    ],
+    "prerequisites": "Hoàn thành các bài 10-1 đến 10-3.",
+    "estimatedMinutes": 18,
+    "difficulty": "Khá",
+    "scenario": "Chính phủ áp thuế nhập khẩu để bảo hộ hàng nội địa với hy vọng giảm thâm hụt thương mại. Nhưng nhập khẩu giảm làm nhu cầu ngoại tệ giảm, VND lên giá thực, xuất khẩu trở nên kém cạnh tranh hơn — thâm hụt hầu như không đổi mà chỉ hàng nhập và xuất khẩu bị thay đổi cơ cấu. Ngoài ra, khi VND thực yếu đi, hàng xuất khẩu lắp từ nhiều linh kiện nhập khẩu cũng không rẻ thêm bao nhiêu. Hãy khám phá sự liên kết của nền kinh tế mở.",
+    "sections": [
+      {
+        "heading": "Ngang giá sức mua (PPP) và hạn chế",
+        "explanation": "Lý thuyết ngang giá sức mua (purchasing power parity, PPP) cho rằng trong dài hạn, tỷ giá danh nghĩa điều chỉnh để một giỏ hàng hóa tiêu chuẩn có cùng chi phí ở các nước khi quy về cùng một đồng tiền (luật một giá cho giỏ hàng). Ví dụ giỏ hàng giả định giá 2.400.000 VND tại Việt Nam và 100 USD tại Mỹ: tỷ giá ngang giá sức mua = 2.400.000/100 = 24.000 VND/USD. Nếu tỷ giá thực tế là 26.000 VND/USD, theo PPP VND đang định giá thấp khoảng (26.000 − 24.000)/24.000 = 8,33% so với USD. Cơ chế: nếu hàng ở Việt Nam rẻ hơn tương đối, nhu cầu mua hàng Việt tăng, cần đổi USD sang VND khiến VND lên giá; hoạt động kinh doanh chênh lệch giá kéo tỷ giá về ngang bằng. Tuy nhiên PPP chỉ đúng lý tưởng khi hàng hóa di chuyển tự do, không có chi phí vận tải, thuế quan, và giỏ hàng gồm toàn hàng giao dịch được. Thực tế nhiều hàng dịch vụ phi mậu dịch (cắt tóc, nhà ở, một số dịch vụ y tế, giáo dục, cơ sở hạ tầng) không xuất nhập khẩu được; chi phí vận tải, rào cản thương mại; giỏ hàng tiêu dùng mỗi nước khác nhau; và năng suất trong khu vực phi mậu dịch thấp hơn ở nước nghèo nên mặt bằng giá thấp hơn — khiến PPP lệch đáng kể, đặc biệt giữa nước giàu và nước đang phát triển (nguyên lý Balassa–Samuelson). Do đó PPP là mốc tham chiếu dài hạn hữu ích nhưng tỷ giá có thể lệch kéo dài; các nhà kinh tế dùng PPP để so sánh GDP giữa các nước (GDP theo sức mua tương đương) thay vì dùng trực tiếp tỷ giá thị trường.",
+        "keyPoints": [
+          "PPP dài hạn: tỷ giá điều chỉnh về chi phí tương đối của rổ hàng chuẩn.",
+          "Ví dụ: 2.400.000 VND / 100 USD = 24.000 VND/USD là tỷ giá ngang giá sức mua.",
+          "Hạn chế: hàng phi mậu dịch, chi phí vận tải, thuế quan, khác biệt giỏ hàng, năng suất (Balassa–Samuelson)."
+        ]
+      },
+      {
+        "heading": "Chính sách thương mại, dòng vốn, chế độ tỷ giá và chuỗi giá trị toàn cầu",
+        "explanation": "Tác động của chính sách thương mại: thuế nhập khẩu hoặc hạn ngạch trực tiếp làm giảm lượng nhập khẩu. Ở mức ban đầu, NX tăng (M giảm). Nhưng trong nền kinh tế mở với tỷ giá linh hoạt và NX = S − I: chính sách thương mại không làm thay đổi tiết kiệm quốc gia hay đầu tư trong nước một cách trực tiếp, nên NX tổng thể về dài hạn được quyết định bởi S − I. Cơ chế điều chỉnh: hạn chế nhập khẩu làm giảm cầu ngoại tệ (và/hoặc dòng vốn vào tăng do kỳ vọng lợi nhuận trong nước hấp dẫn hơn) ⇒ VND lên giá thực ⇒ X giảm và M tăng trở lại ở các ngành không được bảo hộ ⇒ NX trở về mức S − I, chỉ cơ cấu hàng nhập/xuất thay đổi. Chính sách thương mại có thể bảo vệ ngành nội địa nhưng chi phí cho người tiêu dùng (giá cao hơn), ngành xuất khẩu khác (mất sức cạnh tranh do VND lên giá) và có nguy cơ bị trả đũa; muốn thu hẹp thâm hụt thương mại bền vững cần thay đổi S − I (tăng tiết kiệm quốc gia: giảm thâm hụt ngân sách, khuyến khích tiết kiệm tư nhân; hoặc điều chỉnh đầu tư). Dòng vốn quốc tế: NCO = NX. Vốn chảy vào nhiều (đầu tư nước ngoài, mua tài sản trong nước) làm tăng cầu nội tệ, VND lên giá, NX giảm; bản chất dòng vốn vào thường tài trợ đầu tư vượt tiết kiệm nên thâm hụt thương mại đi kèm. Chế độ tỷ giá: tỷ giá thả nổi vận hành qua cung cầu thị trường ngoại hối; tỷ giá cố định (hoặc neo) NHTW phải can thiệp mua bán ngoại hối, giữ dự trữ, chịu giới hạn bộ ba bất khả thi (không thể đồng thời cố định tỷ giá, tự do dòng vốn và chính sách tiền tệ độc lập). Tác động của tỷ giá thực có thể yếu hơn lý thuyết: hàng xuất khẩu dùng nhiều nguyên liệu, linh kiện nhập khẩu (như dệt may, điện tử, lắp ráp) nên khi VND thực yếu, chi phí đầu vào nhập khẩu cũng tăng, làm giảm hiệu ứng “rẻ hơn tương đối” — độ truyền dẫn (pass-through) thấp; độ trễ: ngắn hạn hợp đồng nhập khẩu đã ký nên NX có thể xấu đi tạm thời trước khi cải thiện (hiệu ứng J-curve); thu nhập đối tác và độ co giãn thương mại cũng quyết định. Chuỗi giá trị toàn cầu: một sản phẩm “xuất khẩu của Việt Nam” có thể chứa linh kiện nhiều nước; linh kiện nhập đi qua nhiều lần biên giới nên thương mại gộp phản ánh cả giá trị tạo ra nhiều nơi, không nên đọc thương mại song phương như đánh giá lợi ích từng đối tác. Cú sốc toàn cầu: giá hàng hóa thế giới (xăng dầu, lương thực), suy thoái đối tác lớn, gián đoạn vận tải, biến động tỷ giá lan truyền qua thương mại, dòng vốn và kỳ vọng; nền kinh tế nhỏ mở như Việt Nam chịu ảnh hưởng mạnh từ bên ngoài nên cần đa dạng thị trường, nâng cao nội địa hóa, linh hoạt tỷ giá và dự trữ ngoại hối.",
+        "keyPoints": [
+          "Chính sách thương mại không thay đổi NX tổng thể (theo S − I) mà chủ yếu thay đổi cơ cấu; VND lên giá bù trừ.",
+          "NCO = NX: dòng vốn vào ròng đi kèm thâm hụt thương mại, vốn ra ròng đi kèm thặng dư.",
+          "Chế độ tỷ giá thả nổi vs cố định; bộ ba bất khả thi; NHTW can thiệp để giữ tỷ giá.",
+          "Hiệu ứng tỷ giá yếu hơn do linh kiện nhập khẩu (pass-through), độ trễ hợp đồng (J-curve), thu nhập đối tác.",
+          "Chuỗi giá trị toàn cầu và cú sốc thế giới lan truyền mạnh vào nền kinh tế mở nhỏ."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ngang giá sức mua (ví dụ giỏ hàng)",
+        "expression": "E_PPP = P_VN / P_US (cùng giỏ hàng: P_VN tính bằng VND, P_US tính bằng USD);  Mức định giá thấp (undervaluation) ≈ (E_thực − E_PPP)/E_PPP × 100%",
+        "variables": [
+          { "symbol": "E_PPP", "meaning": "Tỷ giá ngang giá sức mua (VND/USD)" },
+          { "symbol": "P_VN, P_US", "meaning": "Chi phí giỏ hàng chuẩn tại Việt Nam và Mỹ (theo giá nội tệ)" }
+        ]
+      },
+      {
+        "name": "Quan hệ dòng vốn và thương mại",
+        "expression": "NX = NCO = S − I",
+        "variables": [
+          { "symbol": "NCO", "meaning": "Đầu tư ròng ra nước ngoài (outflow − inflow ròng của vốn)" },
+          { "symbol": "S, I", "meaning": "Tiết kiệm quốc gia và đầu tư trong nước" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "PPP đơn giản và định giá tiền tệ",
+        "context": "Giả định cùng một giỏ hàng tiêu chuẩn có giá 2.400.000 VND tại Việt Nam và 100 USD tại Mỹ. Tỷ giá thị trường là 26.000 VND/USD.",
+        "calculation": "E_PPP = 2.400.000/100 = 24.000 VND/USD. Định giá thấp của VND ≈ (26.000 − 24.000)/24.000 × 100% = 8,33% (cần nhiều VND hơn mức ngang giá để đổi 1 USD ⇒ VND yếu hơn theo PPP). Nếu tỷ giá thị trường 22.000: (22.000 − 24.000)/24.000 = −8,33% (VND cao hơn ngang giá sức mua 8,33%).",
+        "interpretation": "PPP cho mốc so sánh dài hạn nhưng không dự báo chính xác tỷ giá ngắn hạn; chi phí vận tải, rào cản và hàng phi mậu dịch khiến lệch giá được duy trì. Số liệu là giả định."
+      },
+      {
+        "title": "Thuế nhập khẩu và sự bù trừ qua tỷ giá",
+        "context": "Giả định ban đầu S = 200, I = 230 ⇒ NX = S − I = −30; X = 150, M = 180. Chính phủ áp thuế làm M giảm 20 (M tạm thời 160). Giả định S, I chưa đổi.",
+        "calculation": "Nếu VND không đổi giá: NX tạm thời = 150 − 160 = −10 (thâm hụt thu hẹp 20). Nhưng NX phải bằng S − I = −30; để trở về −30 khi M = 160 thì X phải giảm còn 130 hoặc M tăng trở lại — cơ chế thị trường là VND lên giá thực làm X giảm (ví dụ về 130) và M phục hồi một phần (ví dụ lên 160), kết quả NX = 130 − 160 = −30. Thương mại gộp giảm (X + M từ 330 xuống 290), cơ cấu thay đổi, cán cân thương mại vẫn thâm hụt 30.",
+        "interpretation": "Chính sách thương mại không thay đổi S − I nên không cải thiện NX tổng thể bền vững; tác động chủ yếu là chuyển hướng thương mại và làm hộ tiêu dùng trả giá cao hơn, ngành xuất khẩu khác chịu bất lợi do VND lên giá. Số liệu là giả định."
+      },
+      {
+        "title": "Vì sao VND yếu đi ít giúp xuất khẩu khi hàng dùng nhiều linh kiện nhập khẩu",
+        "context": "Giả định một sản phẩm xuất khẩu có giá bán 100 USD (trong đó chi phí linh kiện nhập khẩu 70 USD, chi phí trong nước 20 USD, lợi nhuận 10 USD). VND mất giá thực tế 5% so với USD, chi phí linh kiện tính bằng USD không đổi.",
+        "calculation": "Quy đổi chi phí sang USD: linh kiện nhập khẩu 70 USD không đổi; chi phí trong nước 20 USD. Trước khi VND yếu: tổng chi phí = 70 + 20 = 90 USD, lợi nhuận 10 USD trên giá bán 100 USD. Sau khi VND yếu 5% (giả định chi phí trong nước tính bằng VND không đổi): chi phí trong nước quy ra USD còn 20/1,05 ≈ 19,05 USD; tổng chi phí USD còn 70 + 19,05 = 89,05 USD, tức chỉ giảm khoảng 1,05% (phần giảm 5% của 20 USD). Nếu giữ giá bán 100 USD, lợi nhuận quy ra USD tăng lên khoảng 10,95 USD; nếu muốn giảm giá bán để giành thị phần mà vẫn giữ lợi nhuận 10 USD thì chỉ có thể giảm tối đa khoảng 0,95 USD (~1%).",
+        "interpretation": "Khi tỷ lệ giá trị nhập khẩu trong sản phẩm cao (70%), VND yếu chỉ làm rẻ tương đối phần giá trị gia tăng trong nước — hiệu ứng lên giá thành xuất khẩu bằng USD nhỏ hơn nhiều so với mức mất giá danh nghĩa. Đây là hiện tượng độ truyền dẫn thấp trong chuỗi giá trị toàn cầu. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "exchange-rate",
+      "question": "Bắt đầu ở E = 24.000 (tỷ giá thực 22.000, NX = −10 tỷ USD). Hãy thử: (1) E = 26.000; (2) P trong nước tăng lên 130; (3) E = 26.000 và P = 130 cùng lúc. So sánh tỷ giá thực và NX, rồi giải thích vì sao VND mất giá danh nghĩa nhưng hàng Việt Nam có thể không rẻ hơn tương đối.",
+      "assumptions": "Mô hình giả định: tỷ giá thực = E × P*/P; X = 60 + 0,002 × (tỷ giá thực − 22.000) tỷ USD; M = 70 − 0,002 × (tỷ giá thực − 22.000) tỷ USD. Mô hình chưa xét độ trễ hợp đồng (J-curve), linh kiện nhập khẩu (pass-through thấp), phản ứng của đối tác hay dòng vốn; số liệu là giả định.",
+      "config": { "nominalRate": 24000, "domesticPrice": 120, "foreignPrice": 110 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Theo cách tiếp cận NX = S − I, vì sao tăng thuế nhập khẩu khó cải thiện cán cân thương mại tổng thể một cách bền vững?",
+        "options": ["Vì thuế nhập khẩu không bao giờ làm giảm lượng nhập khẩu", "Vì thuế nhập khẩu không trực tiếp làm thay đổi tiết kiệm quốc gia và đầu tư trong nước; khi nhập khẩu giảm, VND lên giá thực làm xuất khẩu giảm tương ứng nên NX trở về S − I, chủ yếu thay đổi cơ cấu", "Vì NX chỉ phụ thuộc vào lãi suất", "Vì thuế nhập khẩu làm tiết kiệm quốc gia tăng vô hạn"],
+        "answerIndex": 1,
+        "explanation": "Thuế quan trực tiếp hạn chế M nhưng S − I quyết định NX dài hạn; dòng ngoại tệ cung cầu thay đổi đẩy VND lên giá thực, làm X giảm và M tăng ở các ngành khác (không được bảo hộ). Kết quả là NX tổng thể gần như không đổi, cơ cấu thương mại thay đổi và thương mại gộp có thể giảm."
+      },
+      {
+        "question": "Lý thuyết ngang giá sức mua (PPP) không mô tả tốt tỷ giá trong ngắn hạn vì:",
+        "options": ["Vì tỷ giá ngắn hạn chỉ do chính phủ quyết định", "Vì có nhiều hàng hóa, dịch vụ phi mậu dịch (cắt tóc, nhà ở, dịch vụ), chi phí vận tải, rào cản thương mại, khác biệt giỏ hàng và năng suất; kinh doanh chênh lệch giá không thể san bằng mọi mặt bằng giá", "Vì luật một giá áp dụng cho mọi tài sản tài chính", "Vì PPP đúng trong ngắn hạn nhưng sai trong dài hạn"],
+        "answerIndex": 1,
+        "explanation": "PPP cần hàng hóa giao dịch tự do, rổ hàng giống nhau, không có chi phí vận tải/thuế quan; thực tế dịch vụ phi mậu dịch chiếm phần lớn chi tiêu, chi phí vận tải và rào cản cản trở chênh lệch giá bị san bằng, đặc biệt giữa nước giàu và nghèo (giá phi mậu dịch thấp hơn). PPP được xem là xu hướng dài hạn, không phải quy luật chính xác ngắn hạn."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "(a) Giả định giỏ hàng chuẩn có giá 3.000.000 VND tại Việt Nam và 125 USD tại Mỹ. Tính tỷ giá ngang giá sức mua. Nếu tỷ giá thị trường là 25.000 VND/USD, VND đang định giá thấp hay cao hơn PPP bao nhiêu phần trăm? (b) Nêu hai lý do khiến tỷ giá thực tế có thể lệch khỏi PPP.",
+        "answer": "(a) E_PPP = 3.000.000/125 = 24.000 VND/USD; tỷ giá thị trường 25.000 ⇒ VND định giá thấp hơn PPP (25.000 − 24.000)/24.000 × 100% ≈ 4,17% (VND yếu hơn ngang giá sức mua 4,17%). (b) Hàng/dịch vụ phi mậu dịch (cắt tóc, nhà ở, y tế, giáo dục), chi phí vận tải – thuế quan – hạn ngạch, khác biệt giỏ hàng tiêu dùng, chênh lệch năng suất giữa khu vực mậu dịch và phi mậu dịch",
+        "steps": ["(a) Cùng một giỏ hàng: E_PPP = P_VN/P_US = 3.000.000/125 = 24.000 VND/USD.", "Tỷ giá thị trường 25.000 > 24.000: cần nhiều VND hơn để đổi 1 USD so với ngang giá ⇒ VND thấp hơn PPP.", "Mức định giá thấp = (25.000 − 24.000)/24.000 × 100% ≈ 4,17%.", "(b) Nêu và giải thích ngắn: hàng phi mậu dịch không xuất nhập khẩu được nên mặt bằng giá ở nước nghèo thấp hơn; chi phí vận tải, thuế nhập khẩu, hạn ngạch ngăn cản kinh doanh chênh lệch giá; giỏ hàng tiêu dùng mỗi nước khác nhau; năng suất phi mậu dịch (Balassa–Samuelson)."]
+      },
+      {
+        "question": "Tình huống: một nền kinh tế đang thâm hụt thương mại lớn và chính phủ đề xuất tăng thuế nhập khẩu 20% để chuyển sang thặng dư. Dựa trên NX = S − I và mô hình tỷ giá thực, hãy: (a) giải thích vì sao đề xuất này khó đạt thặng dư bền vững; (b) nêu hai nhóm chính sách có thể thực sự cải thiện S − I.",
+        "answer": "Gợi ý: (a) Thuế quan không trực tiếp làm tăng S hay giảm I; nhập khẩu giảm tạm thời làm VND lên giá thực, xuất khẩu mất cạnh tranh và giảm, nhập khẩu phục hồi ⇒ NX trở về S − I (chủ yếu thay đổi cơ cấu, thương mại gộp giảm); muốn thặng dư bền vững phải tăng S hoặc giảm I. (b) Nhóm tăng tiết kiệm quốc gia: giảm thâm hụt ngân sách, khuyến khích tiết kiệm tư nhân (hệ thống hưu trí, tài chính hiệu quả); nhóm điều chỉnh đầu tư/tiêu dùng: hạn chế đầu tư kém hiệu quả, tăng tiêu dùng trong nước hợp lý... (chú ý mục tiêu không nhất thiết phải thặng dư mà là cán cân bền vững)",
+        "steps": ["(a) Từ NX = S − I: chỉ thay đổi thuế quan không làm thay đổi tiết kiệm quốc gia S = (Y − T − C) + (T − G) hay đầu tư I (trong dài hạn, trừ tác động đến hiệu quả).", "Cơ chế tỷ giá: hạn chế nhập khẩu làm cầu ngoại tệ giảm ⇒ VND lên giá thực ⇒ hàng xuất khẩu đắt tương đối, X giảm; nhập khẩu ở các ngành không bảo hộ tăng ⇒ NX trở về mức S − I.", "Hệ quả: người tiêu dùng trả giá cao hơn cho hàng nhập và nhiều hàng trong nước; ngành xuất khẩu chịu bất lợi do VND lên giá; có thể bị đối tác trả đũa ⇒ thương mại gộp giảm, NX không cải thiện bền vững.", "(b) Chính sách thực sự tác động S − I: (i) tăng tiết kiệm quốc gia: củng cố ngân sách (giảm thâm hụt, kiểm soát chi thường xuyên, nâng hiệu quả đầu tư công), khuyến khích tiết kiệm hưu trí và tiết kiệm dài hạn, phát triển hệ thống tài chính lành mạnh; (ii) điều chỉnh cơ cấu đầu tư: nâng hiệu quả đầu tư, hạn chế đầu tư kém hiệu quả; hoặc giảm đầu tư công quá mức nếu gây thâm hụt lớn — đánh đổi với tăng trưởng tương lai.", "Kết luận: mục tiêu hợp lý không phải thặng dư bằng mọi giá mà là cán cân thương mại lành mạnh, tương thích với S − I và hiệu quả đầu tư; thuế quan có thể được dùng có mục tiêu ngắn hạn nhưng cần tính chi phí và nguy cơ trả đũa."]
+      }
+    ],
+    "summary": [
+      "PPP dự đoán xu hướng tỷ giá dài hạn nhưng hạn chế do hàng phi mậu dịch, chi phí vận tải, thuế quan, khác biệt giỏ hàng và năng suất.",
+      "Chính sách thương mại không thay đổi NX tổng thể (NX = S − I) mà chủ yếu thay đổi cơ cấu; VND lên giá là cơ chế bù trừ.",
+      "NCO = NX = S − I: dòng vốn vào ròng và thâm hụt thương mại đi kèm; dòng vốn ra ròng và thặng dư đi kèm.",
+      "Tỷ giá thực yếu chỉ cải thiện NX hạn chế nếu hàng xuất khẩu dùng nhiều linh kiện nhập khẩu, có độ trễ J-curve, thu nhập đối tác suy giảm.",
+      "Chuỗi giá trị toàn cầu và cú sốc thế giới lan truyền mạnh vào nền kinh tế mở nhỏ; cần đa dạng hóa, dự trữ và chính sách vĩ mô linh hoạt."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 19 (Lý thuyết vĩ mô về nền kinh tế mở): tỷ giá thực, ngang giá sức mua, đầu tư ròng ra nước ngoài, tác động của chính sách thương mại; liên hệ chương 18",
+      "printPages": "116–125",
+      "pdfPages": "117–126",
+      "note": "Chuỗi giá trị toàn cầu, độ truyền dẫn, J-curve, bộ ba bất khả thi và bối cảnh Việt Nam được biên soạn bổ sung ở mức nhập môn chuẩn; số liệu là giả định."
+    }
+  }
+]

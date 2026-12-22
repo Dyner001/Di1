@@ -1,0 +1,409 @@
+[
+  {
+    "id": "micro-8-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch08",
+    "title": "Nguồn gốc quyền lực thị trường và độc quyền",
+    "slug": "nguon-goc-quyen-luc-thi-truong-doc-quyen",
+    "description": "Giải thích vì sao một số thị trường chỉ có một hãng hoặc ít hãng và nguồn gốc của quyền lực thị trường.",
+    "learningObjectives": [
+      "Nêu các rào cản gia nhập dẫn đến độc quyền",
+      "Phân biệt độc quyền tự nhiên với độc quyền do pháp lý",
+      "Giải thích vì sao quyền lực thị trường cho phép hãng ảnh hưởng giá"
+    ],
+    "prerequisites": "Hoàn thành chương Thị trường cạnh tranh hoàn hảo.",
+    "estimatedMinutes": 13,
+    "difficulty": "Cơ bản",
+    "scenario": "Ở nhiều nơi, một công ty điện lực duy nhất cung cấp điện cho cả thành phố; các hãng sản xuất thuốc độc quyền một loại thuốc mới nhờ bằng phát minh trong 20 năm. Vì sao không có hãng khác nhảy vào cạnh tranh ngay?",
+    "sections": [
+      {
+        "heading": "Quyền lực thị trường và rào cản gia nhập",
+        "explanation": "Quyền lực thị trường là khả năng hãng ảnh hưởng đến giá mà không mất hết khách hàng. Trong cạnh tranh hoàn hảo, hãng không có quyền lực thị trường vì có vô số đối thủ và sản phẩm đồng nhất. Ngược lại, độc quyền bán là thị trường chỉ có một hãng cung cấp sản phẩm không có hàng thay thế gần gũi, được bảo vệ bởi rào cản gia nhập: lợi thế chi phí lớn (độc quyền tự nhiên), kiểm soát nguồn tài nguyên thiết yếu, bằng phát minh và quyền tác giả, quy định của chính phủ như giấy phép, hoặc hành vi chiến lược của hãng hiện tại. Mức độ độc quyền cũng phụ thuộc vào mức độ dễ thay thế sản phẩm: một hãng nước ngọt vẫn có nhiều đối thủ nên không phải độc quyền thuần túy.",
+        "keyPoints": [
+          "Rào cản gia nhập là điều kiện để duy trì độc quyền.",
+          "Các rào cản chính: lợi thế chi phí, nguồn lực, pháp lý, chiến lược.",
+          "Độc quyền tự nhiên xảy ra khi một hãng cung cấp rẻ hơn nhiều hãng."
+        ]
+      },
+      {
+        "heading": "Độc quyền tự nhiên và độc quyền do pháp lý",
+        "explanation": "Độc quyền tự nhiên xuất hiện khi đường chi phí bình quân dài hạn còn giảm ở mức cầu thị trường, thường do chi phí cố định rất lớn như mạng lưới điện, đường ống nước, đường ray. Một hãng phục vụ cả thị trường rẻ hơn là để nhiều hãng cùng xây mạng lưới rồi chia sẻ. Độc quyền do pháp lý gồm bằng phát minh (khuyến khích sáng tạo), nhượng quyền có thời hạn (ví dụ cung cấp nước) hoặc quyền kinh doanh đặc biệt. Cả hai loại đều cần điều tiết để tránh giá quá cao và hạn chế sản lượng.",
+        "keyPoints": [
+          "Độc quyền tự nhiên gắn với lợi thế quy mô đến hết mức cầu.",
+          "Bằng phát minh tạo độc quyền tạm thời để khuyến khích đổi mới.",
+          "Nhà độc quyền độc quyền bán có thể đặt giá cao hơn chi phí cận biên."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Một mạng lưới hay nhiều mạng lưới nước sạch?",
+        "context": "Giả định chi phí cố định xây mạng lưới nước sạch cho một thị trấn là 100 tỷ đồng; chi phí biến đổi để bơm mỗi m³ nước là 2.000 đồng; cầu thị trấn là 300.000 m³/tháng.",
+        "calculation": "Nếu một công ty phục vụ cả thị trấn: chi phí bình quân = 100 tỷ / 300.000 + 2.000 ≈ 333.333 + 2.000 = 335.333 đồng/m³. Nếu hai công ty chia đôi thị trường, mỗi công ty cũng xây mạng lưới 100 tỷ đồng và phục vụ 150.000 m³: chi phí bình quân = 100 tỷ / 150.000 + 2.000 ≈ 668.667 đồng/m³. Một công ty có chi phí bình quân thấp gần một nửa.",
+        "interpretation": "Chi phí cố định lớn và lợi thế quy mô tạo ra độc quyền tự nhiên; nhà nước thường giao quyền khai thác cho một đơn vị và quy định giá. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi yếu tố sau có dẫn đến độc quyền bền vững hay không?",
+      "assumptions": "Đánh giá theo khái niệm rào cản gia nhập và quyền lực thị trường.",
+      "config": {
+        "title": "Nguyên nhân của độc quyền",
+        "categories": ["Nguyên nhân dẫn đến độc quyền", "Không dẫn đến độc quyền"],
+        "items": [
+          { "text": "Chi phí cố định rất lớn của mạng lưới điện khiến một hãng cung cấp rẻ hơn nhiều hãng.", "category": 0, "explanation": "Đây là độc quyền tự nhiên nhờ lợi thế quy mô lớn." },
+          { "text": "Bằng phát minh trong 20 năm độc quyền sản xuất một loại thuốc mới.", "category": 0, "explanation": "Rào cản pháp lý ngăn hãng mới sản xuất cùng loại thuốc trong thời hạn bảo hộ." },
+          { "text": "Thị trường có hàng nghìn nông dân trồng cùng giống lúa và bán cùng mức giá.", "category": 1, "explanation": "Nhiều hãng, sản phẩm đồng nhất, tự do gia nhập: đây là cạnh tranh hoàn hảo, không có quyền lực thị trường." },
+          { "text": "Một công ty sở hữu toàn bộ mỏ kim cương của thế giới nên khống chế nguồn cung.", "category": 0, "explanation": "Kiểm soát nguồn tài nguyên thiết yếu tạo rào cản gia nhập." },
+          { "text": "Một quán phở ngon có nhiều đối thủ bán phở cùng khu phố và khách hàng tự do lựa chọn.", "category": 1, "explanation": "Có hàng thay thế gần gũi và nhiều đối thủ nên quán không có quyền lực thị trường đáng kể." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Điều nào sau đây là đặc điểm của thị trường độc quyền bán?",
+        "options": ["Nhiều hãng bán sản phẩm đồng nhất", "Một hãng duy nhất bán sản phẩm không có hàng thay thế gần gũi", "Tự do gia nhập ngành", "Hãng là người nhận giá"],
+        "answerIndex": 1,
+        "explanation": "Độc quyền bán nghĩa là chỉ một người bán, không có hàng thay thế gần gũi và có rào cản gia nhập; hãng đặt được giá."
+      },
+      {
+        "question": "Vì sao ngành cung cấp nước sạch thường được xem là độc quyền tự nhiên?",
+        "options": ["Vì luật cấm mọi công ty khác", "Vì chi phí cố định lớn tạo lợi thế quy mô, một hãng cung cấp rẻ hơn nhiều hãng", "Vì nước không có người mua", "Vì sản phẩm nước khác biệt hoàn toàn giữa các hãng"],
+        "answerIndex": 1,
+        "explanation": "Khi LRATC còn giảm trong phạm vi nhu cầu, một hãng duy nhất có chi phí bình quân thấp nhất; đó là độc quyền tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một nhà độc quyền tạm thời nhờ bằng phát minh bị hết hạn sau 20 năm, nhiều hãng mới gia nhập. Điều gì xảy ra với quyền lực thị trường và giá thuốc?",
+        "answer": "Quyền lực thị trường giảm; cạnh tranh làm cung tăng và giá có xu hướng giảm gần chi phí cận biên",
+        "steps": ["Hết bằng phát minh là mất rào cản pháp lý.", "Hãng khác gia nhập, cung tăng.", "Giá và lợi nhuận độc quyền giảm dần theo áp lực cạnh tranh."]
+      },
+      {
+        "question": "Phân biệt “độc quyền” với việc “có thị phần lớn”.",
+        "answer": "Độc quyền yêu cầu là người bán duy nhất sản phẩm không có hàng thay thế gần gũi và có rào cản gia nhập; thị phần lớn chưa đủ nếu vẫn có đối thủ và khách hàng dễ chuyển sang hàng thay thế",
+        "steps": ["Thị phần lớn có thể do hiệu quả nhưng vẫn có đối thủ.", "Độc quyền xét theo khả năng thay thế và rào cản gia nhập.", "Một hãng chiếm 60% cà phê hòa tan vẫn bị cạnh tranh bởi trà, sữa, đối thủ khác."]
+      }
+    ],
+    "summary": [
+      "Quyền lực thị trường là khả năng ảnh hưởng giá; nó bị giới hạn bởi hàng thay thế và đối thủ tiềm năng.",
+      "Độc quyền bán cần rào cản gia nhập: lợi thế chi phí, tài nguyên, pháp lý, chiến lược.",
+      "Độc quyền tự nhiên gắn với chi phí cố định lớn và lợi thế quy mô."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 6, mục 6.1 Thị trường cạnh tranh không hoàn hảo; mục 6.2 Độc quyền thuần túy",
+      "printPages": "194–207",
+      "pdfPages": "196–209",
+      "note": "Số liệu ví dụ là giả định."
+    }
+  },
+  {
+    "id": "micro-8-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch08",
+    "title": "Quyết định của nhà độc quyền và tổn thất xã hội",
+    "slug": "quyet-dinh-nha-doc-quyen-ton-that-xa-hoi",
+    "description": "So sánh MR và MC để chọn sản lượng độc quyền, tính lợi nhuận và tổn thất vô ích so với cạnh tranh.",
+    "learningObjectives": [
+      "Xác định sản lượng và giá độc quyền theo MR = MC",
+      "Tính lợi nhuận độc quyền ở mức sản lượng tối ưu",
+      "Tính và giải thích tổn thất vô ích (DWL) của độc quyền so với cạnh tranh"
+    ],
+    "prerequisites": "Hoàn thành bài Nguồn gốc quyền lực thị trường và độc quyền.",
+    "estimatedMinutes": 16,
+    "difficulty": "Trung bình",
+    "scenario": "Một hãng sở hữu bằng phát minh sản xuất loại nước tăng lực mới. Hãng biết: nếu bán giá cao thì bán ít, giá thấp thì bán nhiều. Hãng nên đặt giá và bán bao nhiêu để lợi nhuận cao nhất? Vì sao mức đó không tối ưu cho toàn xã hội?",
+    "sections": [
+      {
+        "heading": "Vì sao MR nhỏ hơn P?",
+        "explanation": "Nhà độc quyền đối mặt với toàn bộ đường cầu thị trường dốc xuống. Muốn bán thêm một đơn vị, hãng phải giảm giá của tất cả các đơn vị, nên doanh thu cận biên MR nhỏ hơn giá: đường MR nằm dưới đường cầu và dốc gấp đôi nếu cầu là đường thẳng. Hãng tối đa hóa lợi nhuận chọn sản lượng Q tại MR = MC, sau đó tra lên đường cầu để đặt giá P. Vì MR < P, giá độc quyền cao hơn chi phí cận biên: P > MC.",
+        "keyPoints": [
+          "Đường cầu của độc quyền là đường cầu thị trường, dốc xuống.",
+          "Với cầu tuyến tính, MR có cùng tung độ gốc và dốc gấp đôi đường cầu.",
+          "Sản lượng chọn theo MR = MC; giá xác định trên đường cầu tại Q*."
+        ]
+      },
+      {
+        "heading": "Lợi nhuận và tổn thất vô ích",
+        "explanation": "Lợi nhuận độc quyền = (P − ATC)×Q hoặc (P − MC)×Q khi chi phí biến đổi bình quân không đổi. So với thị trường cạnh tranh hoàn hảo sẽ sản xuất tại P = MC, nhà độc quyền sản xuất ít hơn và bán giá cao hơn. Những đơn vị hàng mà người tiêu dùng sẵn lòng trả cao hơn chi phí cận biên nhưng không được sản xuất vì hãng muốn giữ giá cao tạo ra tổn thất vô ích (DWL). DWL là phần thặng dư tiêu dùng và sản xuất bị mất, không thuộc về ai. Phần thặng dư còn lại được chuyển một phần từ người tiêu dùng sang nhà độc quyền.",
+        "keyPoints": [
+          "Sản lượng độc quyền nhỏ hơn sản lượng cạnh tranh; giá cao hơn.",
+          "DWL = 0,5×(P_m − MC)×(Q_c − Q_m) với MC không đổi.",
+          "Độc quyền có thể có lợi nhuận cao nhưng làm giảm thặng dư xã hội."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Đường cầu và doanh thu cận biên (ví dụ)",
+        "expression": "P = 20 − 0,5Q;  MR = 20 − Q;  MC = 4",
+        "variables": [
+          { "symbol": "P", "meaning": "Giá (nghìn đồng/sản phẩm)" },
+          { "symbol": "Q", "meaning": "Sản lượng (triệu sản phẩm)" },
+          { "symbol": "MR, MC", "meaning": "Doanh thu cận biên, chi phí cận biên" }
+        ]
+      },
+      {
+        "name": "Sản lượng tối ưu và tổn thất vô ích",
+        "expression": "MR = MC ⇒ Q_m;  P_m = a − bQ_m;  DWL = 0,5×(P_m − MC)×(Q_c − Q_m)",
+        "variables": [
+          { "symbol": "Q_m, P_m", "meaning": "Sản lượng và giá độc quyền" },
+          { "symbol": "Q_c", "meaning": "Sản lượng cạnh tranh tại P = MC" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Nhà độc quyền nước tăng lực",
+        "context": "Giả định cầu thị trường P = 20 − 0,5Q (nghìn đồng/sản phẩm), chi phí cận biên không đổi MC = 4, chưa có chi phí cố định để đơn giản.",
+        "calculation": "MR = 20 − Q. Đặt MR = MC: 20 − Q = 4 ⇒ Q_m = 16 (triệu sản phẩm). Giá độc quyền: P_m = 20 − 0,5×16 = 12 (nghìn đồng). Lợi nhuận = (P_m − MC)×Q_m = (12 − 4)×16 = 128 (tỷ đồng). Nếu cạnh tranh hoàn hảo: P = MC ⇒ 20 − 0,5Q = 4 ⇒ Q_c = 32; P_c = 4. Tổn thất vô ích DWL = 0,5×(12 − 4)×(32 − 16) = 0,5×8×16 = 64 (tỷ đồng). Kiểm tra quy tắc: tại Q = 10, MR = 10 > MC = 4 nên hãng còn nên tăng sản lượng; tại Q = 20, MR = 0 < MC = 4 nên hãng nên giảm sản lượng về 16.",
+        "interpretation": "Nhà độc quyền bán ít ra một nửa sản lượng cạnh tranh nhưng giá gấp ba lần chi phí cận biên; xã hội mất phần thặng dư 64 tỷ đồng. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "monopoly",
+      "question": "Kéo sản lượng Q: MR đang lớn hơn hay nhỏ hơn MC? Ở mức nào lợi nhuận độc quyền tối đa?",
+      "assumptions": "Cầu P = 20 − 0,5Q, MR = 20 − Q, MC = 4 không đổi (giả định), đơn vị giá nghìn đồng, sản lượng triệu sản phẩm."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Nhà độc quyền có cầu P = 20 − 0,5Q và MC = 4. Sản lượng tối đa hóa lợi nhuận là bao nhiêu?",
+        "options": ["Q = 32", "Q = 16", "Q = 20", "Q = 8"],
+        "answerIndex": 1,
+        "explanation": "MR = 20 − Q; MR = MC ⇒ 20 − Q = 4 ⇒ Q = 16. Q = 32 là sản lượng cạnh tranh hoàn hảo (P = MC), không phải lựa chọn của độc quyền."
+      },
+      {
+        "question": "Vì sao nhà độc quyền không sản xuất tại Q_c nơi P = MC?",
+        "options": ["Vì hãng không biết đường cầu", "Vì từ Q_m trở đi MR < MC, sản xuất thêm làm giảm lợi nhuận dù xã hội vẫn được lợi", "Vì chi phí cận biên tăng vô hạn", "Vì pháp luật cấm sản xuất nhiều"],
+        "answerIndex": 1,
+        "explanation": "Tại Q_c, MR đã thấp hơn MC: hãng phải giảm giá mọi đơn vị để bán thêm nên lợi nhuận giảm. Phần chênh giữa giá người tiêu dùng sẵn lòng trả và MC chính là tổn thất vô ích."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một nhà độc quyền có cầu P = 30 − Q (nghìn đồng), MC = 6 không đổi. Tìm Q_m, P_m, lợi nhuận, Q_c và DWL.",
+        "answer": "Q_m = 12; P_m = 18; lợi nhuận = 144 nghìn đồng; Q_c = 24; DWL = 72 nghìn đồng",
+        "steps": ["MR = 30 − 2Q (dốc gấp đôi cầu).", "MR = MC: 30 − 2Q = 6 ⇒ Q_m = 12; P_m = 30 − 12 = 18.", "Lợi nhuận = (18 − 6)×12 = 144 nghìn đồng.", "Cạnh tranh: P = MC ⇒ 30 − Q = 6 ⇒ Q_c = 24.", "DWL = 0,5×(18 − 6)×(24 − 12) = 0,5×12×12 = 72 nghìn đồng."]
+      },
+      {
+        "question": "Giải thích vì sao tại Q = 10 (với P = 20 − 0,5Q, MC = 4) hãng độc quyền nên tăng sản lượng.",
+        "answer": "Vì tại Q = 10, MR = 10 nghìn đồng > MC = 4 nghìn đồng; bán thêm một đơn vị vẫn tăng lợi nhuận cho đến khi MR = MC tại Q = 16",
+        "steps": ["MR = 20 − Q = 20 − 10 = 10.", "MC = 4; MR > MC.", "Mỗi đơn vị thêm làm tăng lợi nhuận nên hãng tăng sản lượng đến Q = 16."]
+      }
+    ],
+    "summary": [
+      "Nhà độc quyền chọn sản lượng tại MR = MC rồi đặt giá theo đường cầu.",
+      "Vì MR < P nên giá độc quyền cao hơn MC và sản lượng thấp hơn cạnh tranh.",
+      "Tổn thất vô ích là phần thặng dư xã hội mất do sản xuất ít hơn mức hiệu quả."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 6, mục 6.2.2–6.2.4 (tối đa hóa lợi nhuận, tổn thất phúc lợi của độc quyền)",
+      "printPages": "205–214",
+      "pdfPages": "207–216",
+      "note": "Hàm cầu và số liệu là giả định; giáo trình phân tích bằng biểu và đồ thị."
+    }
+  },
+  {
+    "id": "micro-8-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch08",
+    "title": "Cạnh tranh có tính độc quyền và phân biệt giá",
+    "slug": "canh-tranh-doc-quyen-phan-biet-gia",
+    "description": "Phân biệt cạnh tranh độc quyền với độc quyền thuần túy và hiểu mục đích, điều kiện của phân biệt giá.",
+    "learningObjectives": [
+      "So sánh cạnh tranh độc quyền và độc quyền thuần túy",
+      "Giải thích vì sao cạnh tranh độc quyền có dư công suất trong dài hạn",
+      "Nêu điều kiện và các hình thức phân biệt giá"
+    ],
+    "prerequisites": "Hoàn thành bài Quyết định của nhà độc quyền và tổn thất xã hội.",
+    "estimatedMinutes": 14,
+    "difficulty": "Trung bình",
+    "scenario": "Các quán trà sữa quanh trường bán hương vị khác nhau, có quán có chỗ ngồi đẹp, có quán giá rẻ hơn. Mỗi quán hơi có chút quyền lực thị trường nhưng lại không thể có lợi nhuận kinh tế cao mãi vì ai cũng mở quán mới. Vì sao vừa có “chút độc quyền” vừa cạnh tranh khốc liệt?",
+    "sections": [
+      {
+        "heading": "Cạnh tranh có tính độc quyền",
+        "explanation": "Cạnh tranh độc quyền (cạnh tranh có tính độc quyền) có nhiều hãng, tự do gia nhập và rút lui, nhưng sản phẩm được phân biệt hóa (thương hiệu, chất lượng, vị trí). Vì sản phẩm khác biệt, mỗi hãng có đường cầu dốc xuống nhẹ và có chút quyền lực thị trường, nên đường cầu của hãng nằm giữa cạnh tranh hoàn hảo (nằm ngang) và độc quyền (dốc xuống mạnh). Trong dài hạn, tự do gia nhập làm lợi nhuận kinh tế bằng 0 khi P = ATC, nhưng hãng sản xuất ở mức sản lượng nhỏ hơn quy mô tối ưu nên ATC chưa đạt nhỏ nhất: gọi là dư công suất. Ngành có thể lãng phí một phần chi phí do quá nhiều thương hiệu na ná nhau, bù lại người tiêu dùng có đa dạng lựa chọn.",
+        "keyPoints": [
+          "Nhiều hãng, tự do gia nhập, sản phẩm phân biệt hóa.",
+          "Đường cầu của hãng dốc xuống nhẹ; MR < P.",
+          "Dài hạn: lợi nhuận kinh tế bằng 0 nhưng có dư công suất."
+        ]
+      },
+      {
+        "heading": "Phân biệt giá",
+        "explanation": "Phân biệt giá là bán cùng một sản phẩm cho các nhóm khách hàng khác nhau ở các mức giá khác nhau nhằm tăng lợi nhuận. Hãng chỉ phân biệt giá hiệu quả khi có quyền lực thị trường, phân loại được khách hàng theo mức sẵn lòng trả và ngăn được việc mua đi bán lại giữa các nhóm. Các hình thức: phân biệt giá cấp một (mỗi khách trả tối đa sẵn lòng), cấp hai (giảm giá theo số lượng, vé gói), cấp ba (vé máy bay hạng thương gia vs phổ thông, vé sinh viên vs người lớn; giá cao điểm vs thấp điểm). Phân biệt giá hoàn hảo có thể làm tăng sản lượng và giảm DWL, nhưng chuyển phần lớn thặng dư tiêu dùng về hãng.",
+        "keyPoints": [
+          "Điều kiện: quyền lực thị trường, phân nhóm được, chặn mua đi bán lại.",
+          "Ba cấp: theo từng khách, theo lượng mua, theo nhóm khách.",
+          "Mục đích: chiếm thặng dư tiêu dùng, tăng doanh thu."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Vé xem phim sinh viên và vé giảm giá theo số lượng",
+        "context": "Giả định một rạp phim có chi phí cận biên gần như không đổi cho mỗi khán giả (khoảng 10 nghìn đồng tiền vệ sinh, điện). Giá vé người lớn 100 nghìn đồng, vé sinh viên 60 nghìn đồng; mua gói 10 vé còn 80 nghìn/vé.",
+        "calculation": "Khán giả người lớn sẵn lòng trả 100 nghìn nhưng số lượng ít hơn, sinh viên nhạy cảm giá hơn nên chỉ mua ở 60 nghìn. Nếu bán một giá 90 nghìn cho tất cả: sinh viên không mua nên mất doanh thu; nếu bán 60 nghìn cho tất cả: lợi nhuận mỗi vé từ người lớn giảm 30 nghìn. Giả sử mỗi suất chiếu bán 20 vé người lớn giá 100 và 20 vé sinh viên giá 60: doanh thu = 2.000 + 1.200 = 3.200 nghìn đồng. Nếu bán một giá 90 thì chỉ còn 20 người lớn: doanh thu 1.800 nghìn đồng.",
+        "interpretation": "Phân biệt giá giúp rạp tăng doanh thu và phục vụ thêm nhóm khách nhạy cảm giá, miễn là chặn được người lớn dùng vé sinh viên. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi đặc điểm sau thuộc cạnh tranh độc quyền hay độc quyền thuần túy?",
+      "assumptions": "Phân loại theo cấu trúc thị trường chuẩn trong giáo trình.",
+      "config": {
+        "title": "Cạnh tranh độc quyền hay độc quyền thuần túy?",
+        "categories": ["Cạnh tranh độc quyền", "Độc quyền thuần túy"],
+        "items": [
+          { "text": "Nhiều hãng bán sản phẩm khác biệt hóa và tự do gia nhập, rút lui.", "category": 0, "explanation": "Đây là hai đặc trưng cốt lõi của cạnh tranh độc quyền." },
+          { "text": "Chỉ một hãng cung cấp sản phẩm không có hàng thay thế gần gũi.", "category": 1, "explanation": "Độc quyền thuần túy chỉ có một người bán duy nhất." },
+          { "text": "Trong dài hạn, lợi nhuận kinh tế bằng 0 nhưng hãng có dư công suất.", "category": 0, "explanation": "Tự do gia nhập đẩy lợi nhuận về 0; cầu dốc xuống làm P = ATC tại Q nhỏ hơn quy mô tối ưu." },
+          { "text": "Rào cản bằng phát minh cho phép hãng duy trì lợi nhuận kinh tế dương lâu dài.", "category": 1, "explanation": "Rào cản pháp lý là đặc trưng của độc quyền thuần túy, không có ở cạnh tranh độc quyền." },
+          { "text": "Hãng đối mặt với đường cầu dốc xuống nhẹ vì khách hàng có thể chuyển sang thương hiệu gần giống.", "category": 0, "explanation": "Sản phẩm phân biệt nhưng có hàng thay thế gần gũi nên đường cầu co giãn hơn độc quyền." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Đặc điểm nào phân biệt cạnh tranh độc quyền với độc quyền thuần túy?",
+        "options": ["Có nhiều hãng và tự do gia nhập với sản phẩm khác biệt hóa", "Sản phẩm không có hàng thay thế", "Hãng không cần quảng cáo", "Chỉ có một hãng sản xuất"],
+        "answerIndex": 0,
+        "explanation": "Cạnh tranh độc quyền có nhiều hãng tự do gia nhập, sản phẩm phân biệt; độc quyền thuần túy chỉ một hãng và có rào cản."
+      },
+      {
+        "question": "Điều kiện nào KHÔNG phải điều kiện để phân biệt giá có hiệu quả?",
+        "options": ["Hãng có quyền lực thị trường", "Phân loại được khách hàng theo mức sẵn lòng trả", "Ngăn được mua đi bán lại giữa các nhóm", "Thị trường cạnh tranh hoàn hảo với sản phẩm đồng nhất"],
+        "answerIndex": 3,
+        "explanation": "Trong cạnh tranh hoàn hảo hãng không có quyền lực thị trường và sản phẩm đồng nhất, khách hàng mua đâu rẻ nhất nên không thể phân biệt giá."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một hãng hàng không bán vé cùng chặng bay: khách công tác trả 2 triệu đồng, khách du lịch trả 1,2 triệu đồng. Chi phí phục vụ mỗi khách như nhau 0,5 triệu đồng. Giả sử mỗi chuyến có 30 khách công tác và 40 khách du lịch. So sánh doanh thu với việc bán một giá 1,5 triệu đồng cho 50 khách (cả hai nhóm mua).",
+        "answer": "Phân biệt giá: doanh thu 30×2 + 40×1,2 = 108 triệu đồng. Một giá 1,5 triệu: 50×1,5 = 75 triệu đồng. Phân biệt giá mang lại doanh thu cao hơn 33 triệu đồng.",
+        "steps": ["Doanh thu theo nhóm: 60 + 48 = 108 triệu đồng.", "Doanh thu một giá: 50×1,5 = 75 triệu đồng.", "Chênh lệch: 108 − 75 = 33 triệu đồng dù chi phí phục vụ không đổi (70 khách × 0,5 = 35 triệu so với 50 × 0,5 = 25 triệu)."]
+      },
+      {
+        "question": "Vì sao trong dài hạn hãng cạnh tranh độc quyền không đạt chi phí bình quân thấp nhất?",
+        "answer": "Vì đường cầu dốc xuống: điểm P = ATC (lợi nhuận kinh tế bằng 0) nằm bên trái điểm ATC nhỏ nhất, nên hãng sản xuất ít hơn công suất tối ưu",
+        "steps": ["Hãng chọn Q tại MR = MC, giá xác định trên đường cầu.", "Gia nhập làm cầu của mỗi hãng dịch chuyển vào trong cho đến khi P = ATC.", "Do cầu dốc xuống, điểm tiếp xúc P = ATC nằm trên nhánh đang giảm của ATC ⇒ sản lượng nhỏ hơn quy mô tối ưu (dư công suất)."]
+      }
+    ],
+    "summary": [
+      "Cạnh tranh độc quyền: nhiều hãng, sản phẩm phân biệt hóa, tự do gia nhập, có chút quyền lực thị trường.",
+      "Dài hạn lợi nhuận kinh tế bằng 0 nhưng có dư công suất và đa dạng sản phẩm.",
+      "Phân biệt giá là bán cùng sản phẩm ở các giá khác nhau cho các nhóm khách khác nhau khi đủ điều kiện."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 6, mục 6.2.5 (phân biệt giá) và mục 6.4 Cạnh tranh có tính độc quyền",
+      "printPages": "211–214, 230–235",
+      "pdfPages": "213–216, 232–237",
+      "note": "Số liệu ví dụ là giả định."
+    }
+  },
+  {
+    "id": "micro-8-4",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch08",
+    "title": "Độc quyền nhóm và lý thuyết trò chơi",
+    "slug": "doc-quyen-nhom-ly-thuyet-tro-choi",
+    "description": "Hiểu sự phụ thuộc chiến lược giữa các hãng ít và tìm cân bằng Nash trong trò chơi đơn giản.",
+    "learningObjectives": [
+      "Nêu đặc điểm của thị trường độc quyền nhóm",
+      "Xác định chiến lược tốt nhất và cân bằng Nash trong bảng lợi ích",
+      "Giải thích vì sao các hãng có thể rơi vào tình thế tiến thoái lưỡng nan"
+    ],
+    "prerequisites": "Hoàn thành chương Độc quyền và cạnh tranh không hoàn hảo (bài 8-1 đến 8-3).",
+    "estimatedMinutes": 16,
+    "difficulty": "Khá",
+    "scenario": "Hai hãng nước giải khát lớn cùng ngồi đàm phán để giữ giá cao. Mỗi hãng đều nghĩ: “Nếu mình giảm giá nhẹ mà đối thủ giữ giá, mình giành thêm khách”. Nhưng nếu cả hai cùng giảm giá, cả hai đều lỗ hơn. Vì sao lời hứa hợp tác khó giữ?",
+    "sections": [
+      {
+        "heading": "Đặc điểm thị trường độc quyền nhóm",
+        "explanation": "Độc quyền nhóm là thị trường chỉ có một số ít hãng bán sản phẩm (có thể đồng nhất như xi măng, thép, hoặc khác biệt như ô tô, điện thoại). Các hãng chiến lược phụ thuộc lẫn nhau: quyết định giá, sản lượng, quảng cáo của hãng này ảnh hưởng đến lợi nhuận của hãng kia, nên khi chọn chiến lược mỗi hãng phải dự đoán phản ứng của đối thủ. Có rào cản gia nhập. Hợp tác giữa các hãng có thể dẫn tới thỏa thuận giá hoặc chia thị trường (cartel) nhằm đạt kết quả gần độc quyền; tuy nhiên thỏa thuận như vậy thường bất hợp pháp và khó duy trì vì mỗi hãng có động cơ gian lận.",
+        "keyPoints": [
+          "Một số ít hãng, có rào cản gia nhập, quyết định phụ thuộc chiến lược.",
+          "Thỏa thuận nhóm (cartel) cho phép tăng giá nhưng khó duy trì và có thể vi phạm pháp luật.",
+          "Cần lý thuyết trò chơi để phân tích hành vi chiến lược."
+        ]
+      },
+      {
+        "heading": "Lý thuyết trò chơi và cân bằng Nash",
+        "explanation": "Trò chơi gồm người chơi, tập chiến lược và lợi ích (payoff) ứng với mỗi kết hợp chiến lược. Chiến lược tốt nhất của một hãng là chiến lược cho lợi ích cao nhất ứng với một chiến lược cụ thể của đối thủ. Cân bằng Nash là kết hợp chiến lược mà không ai muốn đổi đơn phương, vì đổi sang chiến lược khác sẽ làm lợi ích của chính hãng giảm. Trong tình thế tiến thoái lưỡng nan của người tù, mỗi hãng có chiến lược chi phối ích lợi hơn dù kết quả chung lại kém hơn nếu cả hai hợp tác.",
+        "keyPoints": [
+          "Lợi ích phụ thuộc cả chiến lược của mình và của đối thủ.",
+          "Cân bằng Nash: mỗi hãng chọn tốt nhất trước chiến lược của đối thủ.",
+          "Chiến lược chi phối: tốt hơn cho mọi tình huống của đối thủ."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Giữ giá cao hay giảm giá?",
+        "context": "Giả định hai hãng nước giải khát A và B (hoặc hai quán trà sữa đầu phố) có 2 chiến lược: Giữ giá cao hoặc Giảm giá. Bảng lợi nhuận (triệu đồng/tháng) là giả định: (Giữ, Giữ) = (12; 12); (Giữ, Giảm) = (4; 16); (Giảm, Giữ) = (16; 4); (Giảm, Giảm) = (7; 7).",
+        "calculation": "Xét hãng A: nếu B giữ giá, A được 12 khi giữ và 16 khi giảm ⇒ giảm tốt hơn. Nếu B giảm giá, A được 4 khi giữ và 7 khi giảm ⇒ giảm tốt hơn. Vậy Giảm giá là chiến lược chi phối của A. Tương tự, B cũng tốt hơn khi giảm ở cả hai tình huống. Cân bằng Nash duy nhất là (Giảm, Giảm) với lợi nhuận (7; 7). Nếu cả hai cùng giữ giá, mỗi hãng được 12 > 7, nhưng thỏa thuận này mong manh vì mỗi hãng đều muốn đơn phương giảm giá để được 16.",
+        "interpretation": "Kết quả cá nhân duy lý dẫn tới kết quả tập thể kém hơn: chiến tranh giá cả. Lặp lại nhiều lần và uy tín có thể giúp duy trì hợp tác. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "game-theory",
+      "question": "Hãy tìm chiến lược tốt nhất cho từng hãng và kiểm tra cân bằng Nash (Giảm giá, Giảm giá).",
+      "assumptions": "Hai hãng chọn chiến lược cùng lúc trong một lượt; lợi nhuận là giả định (triệu đồng/tháng).",
+      "config": {
+        "title": "Trò chơi giá của hai hãng",
+        "rows": ["Giữ giá cao", "Giảm giá"],
+        "cols": ["Giữ giá cao", "Giảm giá"],
+        "payoffs": [
+          [[12, 12], [4, 16]],
+          [[16, 4], [7, 7]]
+        ],
+        "unit": "triệu đồng lợi nhuận/tháng",
+        "nash": [1, 1]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Trong trò chơi trên, cân bằng Nash là kết hợp nào?",
+        "options": ["(Giữ giá, Giữ giá)", "(Giữ giá, Giảm giá)", "(Giảm giá, Giữ giá)", "(Giảm giá, Giảm giá)"],
+        "answerIndex": 3,
+        "explanation": "Giảm giá là chiến lược tốt nhất của mỗi hãng trước cả hai lựa chọn của đối thủ, nên (Giảm, Giảm) là cân bằng Nash duy nhất, dù (Giữ, Giữ) cho cả hai lợi nhuận cao hơn."
+      },
+      {
+        "question": "Vì sao thỏa thuận giữ giá cao giữa hai hãng độc quyền nhóm khó bền?",
+        "options": ["Vì nhà nước yêu cầu giảm giá", "Vì mỗi hãng có động cơ đơn phương giảm giá để giành thêm khách và lợi nhuận cao hơn", "Vì lợi nhuận khi giữ giá thấp hơn khi giảm giá", "Vì không ai biết bảng lợi nhuận"],
+        "answerIndex": 1,
+        "explanation": "Khi đối thủ giữ giá, giảm giá nhẹ đem lại 16 > 12; vì vậy mỗi hãng có cám dỗ phá vỡ thỏa thuận, kéo cả hai về kết quả (7; 7)."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Hai quán cà phê cạnh tranh có lợi nhuận (triệu đồng/tháng): cùng giữ giá (10; 10); A giảm, B giữ (14; 3); A giữ, B giảm (3; 14); cùng giảm (6; 6). Tìm chiến lược tốt nhất của mỗi quán và cân bằng Nash.",
+        "answer": "Giảm giá là chiến lược tốt nhất cho cả hai ở mọi tình huống; cân bằng Nash là (Giảm giá, Giảm giá) với lợi nhuận (6; 6)",
+        "steps": ["Nếu B giữ giá: A được 10 khi giữ, 14 khi giảm ⇒ A giảm.", "Nếu B giảm giá: A được 3 khi giữ, 6 khi giảm ⇒ A giảm.", "Tương tự B luôn giảm; cân bằng Nash (Giảm, Giảm), lợi nhuận 6 mỗi quán so với 10 nếu hợp tác."]
+      },
+      {
+        "question": "Phân biệt độc quyền nhóm và độc quyền thuần túy bằng hai điểm.",
+        "answer": "Độc quyền nhóm có một số ít hãng và quyết định phụ thuộc chiến lược lẫn nhau; độc quyền thuần túy chỉ một hãng, không cần tính đến phản ứng của đối thủ",
+        "steps": ["Số hãng: một số ít so với duy nhất.", "Tính chiến lược: độc quyền nhóm phải dự đoán đối thủ; độc quyền thuần túy chỉ tối ưu MR = MC trên đường cầu thị trường.", "Cả hai đều có rào cản gia nhập và có thể đặt giá cao hơn MC."]
+      }
+    ],
+    "summary": [
+      "Độc quyền nhóm có ít hãng, rào cản gia nhập và phụ thuộc chiến lược.",
+      "Cân bằng Nash là kết hợp mà mỗi hãng không muốn đổi đơn phương.",
+      "Tình thế tiến thoái lưỡng nan giải thích vì sao hợp tác giữ giá khó duy trì."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 6, mục 6.3 Độc quyền nhóm",
+      "printPages": "214–230",
+      "pdfPages": "216–232",
+      "note": "Bảng lợi ích là ví dụ giả định theo dạng trò chơi người tù; không phải số liệu thị trường."
+    }
+  }
+]

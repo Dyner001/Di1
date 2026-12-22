@@ -1,0 +1,408 @@
+[
+  {
+    "id": "macro-1-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch01",
+    "title": "Kinh tế vĩ mô nghiên cứu điều gì?",
+    "slug": "kinh-te-vi-mo-nghien-cuu-dieu-gi",
+    "description": "Phân biệt kinh tế vĩ mô với kinh tế vi mô qua các câu hỏi và chỉ tiêu tổng thể của nền kinh tế.",
+    "learningObjectives": [
+      "Nêu được đối tượng của kinh tế vĩ mô",
+      "Phân biệt câu hỏi vĩ mô với quyết định vi mô",
+      "Nhận biết các chỉ tiêu tổng thể: GDP, lạm phát, thất nghiệp, tăng trưởng"
+    ],
+    "prerequisites": "Không bắt buộc; nên xem qua khóa Kinh tế vi mô để biết cách tư duy cung cầu.",
+    "estimatedMinutes": 12,
+    "difficulty": "Cơ bản",
+    "scenario": "Bản tin thời sự đưa tin: “GDP quý này tăng 6,5% so với cùng kỳ, lạm phát 3,2%, tỷ lệ thất nghiệp 2,1%”. Cùng lúc, mẹ bạn băn khoăn nên tăng giá quán trà sữa hay không. Hai câu chuyện này khác nhau ở điểm nào?",
+    "sections": [
+      {
+        "heading": "Kinh tế vĩ mô và kinh tế vi mô",
+        "explanation": "Kinh tế học chia thành hai nhánh gắn bó với nhau. Kinh tế vi mô nghiên cứu cách hộ gia đình và doanh nghiệp ra quyết định và cách các quyết định này tương tác trên từng thị trường (giá trà sữa, tiền lương một xưởng, lượng xe máy bán ra). Kinh tế vĩ mô nghiên cứu nền kinh tế như một tổng thể: tổng sản lượng, mức giá chung, tổng việc làm, tăng trưởng dài hạn và ảnh hưởng của các chính sách công toàn nền kinh tế. Các biến vĩ mô là tổng hợp của vô số quyết định vi mô, nhưng không thể suy ra kết quả vĩ mô chỉ bằng cộng đơn giản các quyết định cá nhân, vì phản ứng tương tác và phản hồi chính sách.",
+        "keyPoints": [
+          "Vi mô: từng thị trường, từng hộ gia đình, từng doanh nghiệp.",
+          "Vĩ mô: tổng sản lượng, mức giá chung, việc làm, tăng trưởng, chính sách toàn nền kinh tế.",
+          "Biến vĩ mô là kết quả tổng hợp của các quyết định vi mô."
+        ]
+      },
+      {
+        "heading": "Ba câu hỏi lớn của kinh tế vĩ mô",
+        "explanation": "Kinh tế vĩ mô xoay quanh ba câu hỏi: (1) Vì sao sản lượng và thu nhập của các nước tăng trưởng khác nhau rõ rệt theo thời gian và giữa các quốc gia? (2) Vì sao giá cả chung tăng có lúc tăng nhanh ảnh hưởng sức mua? (3) Vì sao có người muốn làm việc mà không tìm được việc, và chính sách công có thể làm gì? Để trả lời, các nhà kinh tế xây dựng mô hình tổng hợp: đo lường sản lượng (GDP), đo giá (CPI, chỉ số giảm phát), đo thất nghiệp, rồi mô hình hóa tổng cầu – tổng cung, tiền tệ – ngân hàng, chính sách tài khóa – tiền tệ và kinh tế mở.",
+        "keyPoints": [
+          "Ba trọng tâm: tăng trưởng – lạm phát – thất nghiệp.",
+          "Chỉ tiêu đo lường được: GDP, CPI, tỷ lệ thất nghiệp.",
+          "Chính sách công: tài khóa (chi tiêu, thuế), tiền tệ (lãi suất, cung tiền)."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Từ quán trà sữa đến nền kinh tế",
+        "context": "Giả định cả nước có 1 triệu quán trà sữa nhỏ; mỗi quán bán trung bình 400 ly/ngày với giá 30 nghìn đồng/ly. Chủ một quán cân nhắc tăng giá lên 35 nghìn đồng/ly.",
+        "calculation": "Tổng doanh thu ngành trà sữa một ngày (số giả định để minh họa cách cộng gộp) = 1.000.000 × 400 × 30.000 = 12.000 tỷ đồng/ngày. Quyết định tăng giá của một quán là câu hỏi vi mô: xét cầu của quán, đối thủ gần, doanh thu của quán. Nếu nhiều quán cùng tăng giá vì giá đường, sữa tăng, chỉ số giá tiêu dùng có thể tăng — đó là hiện tượng vĩ mô về mức giá chung.",
+        "interpretation": "Cùng một ngành nhưng quyết định của một quán (vi mô) khác với tổng doanh thu, mức giá chung của cả nền kinh tế (vĩ mô). Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi câu hỏi hoặc chỉ tiêu sau thuộc nhóm vĩ mô hay vi mô?",
+      "assumptions": "Phân loại theo khung tổng thể (vĩ mô) và từng thị trường/đơn vị (vi mô).",
+      "config": {
+        "title": "Vĩ mô hay vi mô?",
+        "categories": [
+          "Câu hỏi / chỉ tiêu vĩ mô",
+          "Câu hỏi / quyết định vi mô"
+        ],
+        "items": [
+          {
+            "text": "GDP của Việt Nam năm nay tăng bao nhiêu phần trăm?",
+            "category": 0,
+            "explanation": "GDP là tổng sản lượng của cả nền kinh tế ⇒ chỉ tiêu vĩ mô."
+          },
+          {
+            "text": "Tỷ lệ lạm phát của quý này là bao nhiêu?",
+            "category": 0,
+            "explanation": "Lạm phát đo mức giá chung của toàn bộ hàng hóa tiêu dùng ⇒ chỉ tiêu vĩ mô."
+          },
+          {
+            "text": "Quán trà sữa nên đặt giá một ly là 30 hay 35 nghìn đồng?",
+            "category": 1,
+            "explanation": "Quyết định về giá của một doanh nghiệp trên thị trường cụ thể ⇒ vi mô."
+          },
+          {
+            "text": "Tỷ lệ thất nghiệp của lực lượng lao động cả nước là bao nhiêu?",
+            "category": 0,
+            "explanation": "Tổng hợp việc làm trên toàn nền kinh tế ⇒ chỉ tiêu vĩ mô."
+          },
+          {
+            "text": "Chính phủ nên tăng chi tiêu công hay giảm thuế để kích thích kinh tế?",
+            "category": 0,
+            "explanation": "Chính sách tác động toàn nền kinh tế ⇒ câu hỏi vĩ mô."
+          },
+          {
+            "text": "Doanh nghiệp có nên thuê thêm 5 lao động cho xưởng may không?",
+            "category": 1,
+            "explanation": "Quyết định đầu vào của một doanh nghiệp ⇒ vi mô."
+          }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Chỉ tiêu nào sau đây là chỉ tiêu vĩ mô?",
+        "options": [
+          "Giá một ly cà phê ở quán gần nhà",
+          "Tỷ lệ lạm phát của nền kinh tế",
+          "Số lượng nhân viên của một quán",
+          "Lợi nhuận của một hộ kinh doanh"
+        ],
+        "answerIndex": 1,
+        "explanation": "Lạm phát đo mức giá chung của toàn nền kinh tế; các lựa chọn còn lại gắn với một quán hoặc một hộ cụ thể nên là vi mô."
+      },
+      {
+        "question": "Phát biểu nào đúng về quan hệ vi mô – vĩ mô?",
+        "options": [
+          "Hai nhánh không liên quan",
+          "Biến vĩ mô là tổng hợp của các quyết định vi mô nhưng không đơn giản là phép cộng",
+          "Chỉ cần học vĩ mô, bỏ vi mô",
+          "Mọi quyết định vi mô đều ảnh hưởng như nhau đến GDP"
+        ],
+        "answerIndex": 1,
+        "explanation": "GDP là tổng của tiêu dùng, đầu tư, chi tiêu chính phủ, xuất khẩu ròng – tức tổng hợp quyết định vi mô – nhưng các tác động lan truyền và phản ứng hành vi khiến kết quả vĩ mô không phải phép cộng giản đơn."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Phân loại các câu sau là vi mô hay vĩ mô: (a) “Giá xăng RON95 tăng 500 đồng/lít, hộ gia đình giảm đi lại”; (b) “Chỉ số giá tiêu dùng tăng 3,5% so với cùng kỳ”; (c) “Một hãng hàng không tăng tần suất bay tuyến Hà Nội – TP.HCM”.",
+        "answer": "(a) vi mô (thị trường xăng và quyết định tiêu dùng hộ gia đình); (b) vĩ mô (mức giá chung); (c) vi mô (quyết định của một doanh nghiệp trên tuyến bay cụ thể)",
+        "steps": [
+          "Xác định có phải là tổng thể nền kinh tế hay không.",
+          "(a) và (c) gắn với một thị trường/doanh nghiệp cụ thể ⇒ vi mô.",
+          "(b) là chỉ số giá chung của hàng tiêu dùng ⇒ vĩ mô."
+        ]
+      },
+      {
+        "question": "Kể tên hai chính sách công thường được kinh tế vĩ mô nghiên cứu và mục tiêu chính của mỗi chính sách.",
+        "answer": "Chính sách tài khóa (chi tiêu chính phủ, thuế) nhằm ổn định tổng cầu, tăng trưởng, giảm thất nghiệp; chính sách tiền tệ (lãi suất, cung tiền) nhằm kiểm soát lạm phát và hỗ trợ tăng trưởng – việc làm",
+        "steps": [
+          "Hai công cụ lớn của nhà nước trên tầm vĩ mô là tài khóa và tiền tệ.",
+          "Tài khóa dùng ngân sách: tăng/giảm chi tiêu, thuế.",
+          "Tiền tệ do ngân hàng trung ương điều hành: lãi suất, dự trữ, cung tiền."
+        ]
+      }
+    ],
+    "summary": [
+      "Kinh tế vĩ mô nghiên cứu nền kinh tế như tổng thể: sản lượng, giá cả chung, việc làm, tăng trưởng.",
+      "Kinh tế vi mô nghiên cứu quyết định và tương tác trên từng thị trường.",
+      "Hai nhánh gắn bó: kết quả vĩ mô hình thành từ vô số quyết định vi mô."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH)",
+      "section": "Không nằm trong bản trích PDF; nội dung nhập môn chuẩn được bổ sung",
+      "note": "Bản PDF được cung cấp bắt đầu từ chương 10 (Đo lường thu nhập quốc dân), nên bài tổng quan này được biên soạn theo nội dung nhập môn kinh tế vĩ mô phổ thông, không trích trang nào từ PDF."
+    }
+  },
+  {
+    "id": "macro-1-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch01",
+    "title": "Ba mục tiêu: tăng trưởng, ổn định giá và việc làm",
+    "slug": "ba-muc-tieu-tang-truong-on-dinh-gia-viec-lam",
+    "description": "Hiểu chu kỳ kinh doanh, khoảng cách sản lượng và đánh đổi ngắn hạn giữa các mục tiêu vĩ mô.",
+    "learningObjectives": [
+      "Phân biệt GDP thực tế, GDP tiềm năng và khoảng cách sản lượng",
+      "Mô tả bốn pha của chu kỳ kinh doanh",
+      "Giải thích mối quan hệ ngắn hạn giữa tăng trưởng, lạm phát và thất nghiệp"
+    ],
+    "prerequisites": "Hoàn thành bài Kinh tế vĩ mô nghiên cứu điều gì?",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Một nền kinh tế giả định có GDP tiềm năng tăng đều 5%/năm, nhưng GDP thực tế cứ vài năm lại vượt tiềm năng (hàng bán chạy, giá tăng), rồi vài năm sau lại rơi xuống dưới tiềm năng (hàng tồn, sa thải). Vì sao nền kinh tế không tăng trưởng êm ả như đường xu hướng?",
+    "sections": [
+      {
+        "heading": "GDP tiềm năng, GDP thực tế và khoảng cách sản lượng",
+        "explanation": "GDP tiềm năng là mức sản lượng tối đa bền vững mà nền kinh tế có thể tạo ra khi nguồn lực (lao động, vốn, công nghệ) được sử dụng ở mức bình thường lâu dài, không tạo áp lực lạm phát. GDP thực tế là sản lượng thực tạo ra trong từng thời kỳ. Khoảng cách sản lượng = (GDP thực tế − GDP tiềm năng)/GDP tiềm năng × 100%. Khoảng cách dương (sản lượng trên tiềm năng) thường đi kèm thất nghiệp thấp và áp lực lạm phát; khoảng cách âm (sản lượng dưới tiềm năng) đi kèm thất nghiệp cao và nguồn lực nhàn rỗi.",
+        "keyPoints": [
+          "GDP tiềm năng phụ thuộc nguồn lực và công nghệ, không phụ thuộc cung tiền.",
+          "Khoảng cách sản lượng (%) = (GDP thực tế − GDP tiềm năng)/GDP tiềm năng × 100.",
+          "Trên tiềm năng: áp lực lạm phát; dưới tiềm năng: thất nghiệp cao."
+        ]
+      },
+      {
+        "heading": "Chu kỳ kinh doanh và đánh đổi ngắn hạn",
+        "explanation": "Chu kỳ kinh doanh là những dao động không đều của GDP thực tế quanh xu hướng tăng trưởng dài hạn, gồm bốn pha: mở rộng (sản lượng và việc làm tăng), đỉnh (sản lượng cao nhất, áp lực lạm phát), thu hẹp/suy thoái (sản lượng giảm, thất nghiệp tăng) và đáy/trũng (sản lượng thấp nhất rồi phục hồi). Ba mục tiêu vĩ mô – tăng trưởng nhanh, lạm phát thấp, thất nghiệp thấp – thường có đánh đổi ngắn hạn: kích thích tổng cầu làm tăng sản lượng và giảm thất nghiệp có thể đẩy giá tăng; thắt chặt để hạ lạm phát có thể làm sản lượng giảm và thất nghiệp tăng tạm thời. Trong dài hạn, tăng trưởng bền vững là điều kiện để nâng mức sống; không có đánh đổi vĩnh viễn giữa lạm phát và thất nghiệp.",
+        "keyPoints": [
+          "Bốn pha: mở rộng, đỉnh, thu hẹp, đáy.",
+          "Ngắn hạn có thể đánh đổi lạm phát – thất nghiệp (đường Phillips ngắn hạn).",
+          "Dài hạn: tăng trưởng do năng suất và nguồn lực quyết định."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Khoảng cách sản lượng",
+        "expression": "Khoảng cách sản lượng (%) = (Y − Y*) / Y* × 100%",
+        "variables": [
+          {
+            "symbol": "Y",
+            "meaning": "GDP thực tế"
+          },
+          {
+            "symbol": "Y*",
+            "meaning": "GDP tiềm năng"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Nền kinh tế giả định với chu kỳ 8 năm",
+        "context": "Giả định GDP tiềm năng = 100×(1,05)^t (t là năm từ mốc 0, tăng 5%/năm) và GDP thực tế = GDP tiềm năng × [1 + 0,06×sin(2πt/8)] — dao động ±6% quanh xu hướng với chu kỳ 8 năm.",
+        "calculation": "Tại t = 2: GDP tiềm năng = 100×1,05² = 110,25; sin(π/2) = 1 nên GDP thực tế = 110,25×1,06 = 116,865; khoảng cách = +6%. Tại t = 4: sin(π) = 0 nên GDP thực tế = GDP tiềm năng = 121,55; khoảng cách 0%. Tại t = 6: GDP tiềm năng = 100×1,05⁶ ≈ 134,01; sin(3π/2) = −1 nên GDP thực tế ≈ 134,01×0,94 ≈ 125,97; khoảng cách = −6%. Tại t = 8: trở lại bằng tiềm năng 100×1,05⁸ ≈ 147,75.",
+        "interpretation": "Kinh tế dao động tuần hoàn quanh xu hướng: đỉnh khoảng t = 2 (trên tiềm năng 6%), đáy khoảng t = 6 (dưới tiềm năng 6%). Đây là mô hình giả định để luyện đọc chu kỳ, không phải dự báo thực tế."
+      }
+    ],
+    "simulation": {
+      "type": "business-cycle",
+      "question": "Kéo năm thứ t: GDP thực tế đang trên hay dưới GDP tiềm năng? Nền kinh tế ở pha nào của chu kỳ?",
+      "assumptions": "GDP tiềm năng tăng 5%/năm; GDP thực tế dao động hình sin biên độ ±6%, chu kỳ 8 năm (giả định).",
+      "config": {
+        "year": 5
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Khi GDP thực tế lớn hơn GDP tiềm năng thì nhiều khả năng điều gì xảy ra?",
+        "options": [
+          "Thất nghiệp thấp hơn mức tự nhiên và có áp lực lạm phát",
+          "Lạm phát chắc chắn bằng 0",
+          "Không có nguồn lực nào được sử dụng",
+          "GDP tiềm năng tự động giảm"
+        ],
+        "answerIndex": 0,
+        "explanation": "Sản lượng trên tiềm năng nghĩa là nền kinh tế huy động quá mức bình thường nguồn lực, việc làm căng thẳng đẩy tiền lương và giá tăng."
+      },
+      {
+        "question": "Điều nào sau đây là đặc trưng của pha suy thoái trong chu kỳ kinh doanh?",
+        "options": [
+          "GDP thực tế giảm, thất nghiệp tăng",
+          "GDP thực tế tăng nhanh, lạm phát thấp",
+          "GDP tiềm năng giảm về 0",
+          "Giá cả thường giảm mạnh và việc làm tăng"
+        ],
+        "answerIndex": 0,
+        "explanation": "Pha thu hẹp/suy thoái: tổng cầu yếu đi, doanh nghiệp giảm sản xuất và cắt giảm lao động nên thất nghiệp tăng."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "GDP tiềm năng là 500 nghìn tỷ đồng, GDP thực tế là 475 nghìn tỷ đồng. Tính khoảng cách sản lượng và cho biết nền kinh tế đang chịu áp lực lạm phát hay thất nghiệp cao.",
+        "answer": "Khoảng cách = (475 − 500)/500 × 100 = −5%; kinh tế dưới tiềm năng nên thất nghiệp cao, áp lực lạm phát thấp",
+        "steps": [
+          "Chênh lệch: 475 − 500 = −25 nghìn tỷ.",
+          "Chia cho tiềm năng: −25/500 = −0,05 = −5%.",
+          "Khoảng cách âm ⇒ nguồn lực nhàn rỗi, thất nghiệp cao hơn mức tự nhiên."
+        ]
+      },
+      {
+        "question": "Một chính phủ muốn giảm thất nghiệp ngay trong ngắn hạn bằng cách tăng chi tiêu mạnh. Theo đánh đổi ngắn hạn, rủi ro đi kèm là gì? Vì sao không nên kéo dài biện pháp này mãi?",
+        "answer": "Tăng chi tiêu làm tăng tổng cầu, giảm thất nghiệp ngắn hạn nhưng có thể đẩy lạm phát tăng, đặc biệt khi sản lượng vượt tiềm năng; kéo dài liên tục chỉ tạo lạm phát vì dài hạn sản lượng do tiềm năng quyết định, không phải do tổng cầu",
+        "steps": [
+          "Tăng chi tiêu mạnh ⇒ AD tăng ⇒ Y tăng, thất nghiệp giảm ngắn hạn.",
+          "Khi Y vượt Y* ⇒ giá và tiền lương tăng (lạm phát).",
+          "Dài hạn sản lượng trở về mức tiềm năng; chỉ mức giá cao hơn còn lại nếu chính sách duy trì quá lâu."
+        ]
+      }
+    ],
+    "summary": [
+      "GDP tiềm năng là xu hướng dài hạn; GDP thực tế dao động quanh nó tạo chu kỳ kinh doanh.",
+      "Khoảng cách sản lượng dương gắn với lạm phát; âm gắn với thất nghiệp cao.",
+      "Ba mục tiêu tăng trưởng – ổn định giá – việc làm có đánh đổi ngắn hạn nhưng không đánh đổi vĩnh viễn."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH)",
+      "section": "Không nằm trong bản trích PDF; nội dung chu kỳ kinh doanh và khoảng cách sản lượng được bổ sung",
+      "note": "Bản PDF được cung cấp bắt đầu từ chương 10 (GDP), nên bài này biên soạn theo khung nhập môn chuẩn; mô hình chu kỳ 8 năm là giả định."
+    }
+  },
+  {
+    "id": "macro-1-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch01",
+    "title": "Tổng thể và chi tiết: quan hệ vi mô – vĩ mô",
+    "slug": "tong-the-va-chi-tiet-quan-he-vi-mo-vi-mo",
+    "description": "Phân biệt phát biểu thực chứng và chuẩn tắc, hiểu nghịch lý tiết kiệm và giới hạn của suy luận tổng hợp.",
+    "learningObjectives": [
+      "Phân biệt phát biểu thực chứng (khách quan kiểm chứng được) và chuẩn tắc (giá trị quan điểm)",
+      "Giải thích nghịch lý tiết kiệm như một ví dụ tổng thể khác với cộng các phần",
+      "Giải thích vì sao kết luận cho một hộ gia đình có thể không đúng cho cả nền kinh tế"
+    ],
+    "prerequisites": "Hoàn thành hai bài đầu chương 1.",
+    "estimatedMinutes": 13,
+    "difficulty": "Cơ bản",
+    "scenario": "Nếu nhà ai cũng cắt chi tiêu để tiết kiệm thì gia đình đó có vốn dự phòng, ai cũng thấy đúng. Nhưng nếu cả quốc gia cùng tăng tiết kiệm trong lúc thu nhập chưa tăng, nhiều cửa hàng ế khách, doanh nghiệp giảm việc làm, thu nhập cả nước lại giảm. Vì sao điều tốt cho từng người có thể không tốt cho tổng thể?",
+    "sections": [
+      {
+        "heading": "Tư duy tổng hợp: lỗi hợp thành và nghịch lý tiết kiệm",
+        "explanation": "Điều đúng cho từng cá nhân riêng lẻ có thể không đúng cho tổng thể — gọi là lỗi hợp thành. Khi một hộ tăng tiết kiệm, thu nhập người khác không bị ảnh hưởng trực tiếp nên hộ đó giàu lên. Nhưng nếu mọi hộ đồng thời cắt tiêu dùng để tăng tiết kiệm khi nền kinh tế đang yếu, tổng cầu giảm, hàng hóa bán chậm, doanh nghiệp giảm sản xuất và thu nhập, khiến tổng tiết kiệm thực tế khó tăng (nghịch lý tiết kiệm). Trong dài hạn, tiết kiệm tạo nguồn vốn đầu tư lại có thể thúc đẩy tăng trưởng. Khi phân tích vĩ mô cần tính đến hiệu ứng lan truyền và phản hồi mà phân tích từng phần bỏ qua.",
+        "keyPoints": [
+          "Lỗi hợp thành: suy luận từ một phần ra tổng thể có thể sai khi các phần tương tác.",
+          "Nghịch lý tiết kiệm: cả nền kinh tế tăng tiết kiệm cùng lúc làm tổng cầu giảm ngắn hạn.",
+          "Dài hạn, tiết kiệm và đầu tư vẫn là nền tảng tăng trưởng."
+        ]
+      },
+      {
+        "heading": "Thực chứng và chuẩn tắc",
+        "explanation": "Phát biểu thực chứng mô tả thế giới như nó đang là, có thể kiểm chứng bằng số liệu: “Tỷ lệ thất nghiệp quý này là 2,1%” hay “Tăng lương tối thiểu 5% sẽ làm giảm việc làm của lao động trẻ” (một dự đoán có thể kiểm định). Phát biểu chuẩn tắc đưa ra nhận định giá trị “nên/không nên”: “Chính phủ nên tăng lương tối thiểu để bảo vệ người lao động”. Phân biệt thực chứng và chuẩn tắc giúp tranh luận chính sách rõ ràng: trước khi đồng thuận “nên làm gì”, cần thống nhất “làm vậy sẽ gây ra gì”. Kinh tế học thực chứng không thể thay thế hoàn toàn đánh giá chuẩn tắc vì lựa chọn chính sách liên quan đến giá trị và ưu tiên xã hội.",
+        "keyPoints": [
+          "Thực chứng: có thể kiểm chứng bằng dữ liệu, trả lời “là gì / sẽ ra sao”.",
+          "Chuẩn tắc: đưa giá trị phán xét, trả lời “nên như thế nào”.",
+          "Phân tích chính sách cần cả dự báo thực chứng và mục tiêu giá trị."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Nghịch lý tiết kiệm đơn giản",
+        "context": "Giả định nền kinh tế có xu hướng tiêu dùng cận biên MPC = 0,8. Tất cả hộ gia đình quyết định tiết kiệm thêm 50 nghìn tỷ đồng (giảm tiêu dùng tự định 50 nghìn tỷ) cùng lúc.",
+        "calculation": "Thay đổi tổng cầu ban đầu = −50 nghìn tỷ đồng. Số nhân chi tiêu = 1/(1 − 0,8) = 5. Thay đổi sản lượng cân bằng = −50×5 = −250 nghìn tỷ đồng. Thu nhập giảm 250 nghìn tỷ; nếu dân cư tiếp tục tiết kiệm 20% thu nhập giảm, phần tiết kiệm tăng thêm dự kiến bị giảm 0,2×250 = 50 nghìn tỷ. Kết quả: tổng tiết kiệm thực tế gần như không tăng (thậm chí không đổi) trong ngắn hạn, còn sản lượng và việc làm giảm.",
+        "interpretation": "Điều đúng cho từng hộ (tiết kiệm thêm) không tạo thêm tiết kiệm cho tổng thể ngắn hạn. Số liệu là giả định; cơ chế số nhân sẽ học kỹ ở chương 6."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Phát biểu nào là thực chứng (kiểm chứng được) và phát biểu nào là chuẩn tắc (nhận định nên/không nên)?",
+      "assumptions": "Phân loại theo định nghĩa thực chứng – chuẩn tắc trong nhập môn kinh tế học.",
+      "config": {
+        "title": "Thực chứng hay chuẩn tắc?",
+        "categories": [
+          "Phát biểu thực chứng",
+          "Phát biểu chuẩn tắc"
+        ],
+        "items": [
+          {
+            "text": "Tỷ lệ lạm phát năm ngoái của Việt Nam thấp hơn mục tiêu 4%.",
+            "category": 0,
+            "explanation": "Kiểm chứng được bằng số liệu CPI ⇒ thực chứng."
+          },
+          {
+            "text": "Chính phủ nên tăng chi tiêu cho giáo dục để phát triển bền vững.",
+            "category": 1,
+            "explanation": "Chứa từ “nên”, thể hiện ưu tiên giá trị ⇒ chuẩn tắc."
+          },
+          {
+            "text": "Tăng lương tối thiểu sẽ làm giảm việc làm của lao động trẻ trong ngành dịch vụ.",
+            "category": 0,
+            "explanation": "Là một dự đoán nhân quả có thể kiểm định bằng dữ liệu ⇒ thực chứng (dù chưa biết đúng hay sai)."
+          },
+          {
+            "text": "Giá xăng hiện tại quá cao, cần cắt giảm thuế bảo vệ môi trường để giảm giá.",
+            "category": 1,
+            "explanation": "“Quá cao, cần…” là đánh giá và khuyến nghị ⇒ chuẩn tắc."
+          },
+          {
+            "text": "Người thất nghiệp có xu hướng chi tiêu ít hơn người có việc làm.",
+            "category": 0,
+            "explanation": "Mô tả quan hệ hành vi có thể kiểm chứng bằng khảo sát ⇒ thực chứng."
+          }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Phát biểu nào sau đây là phát biểu chuẩn tắc?",
+        "options": [
+          "Tỷ lệ lạm phát hiện tại là 3,2%",
+          "Tăng chi tiêu công sẽ làm tăng GDP trong ngắn hạn",
+          "Chính phủ nên ưu tiên giảm thất nghiệp hơn là giữ lạm phát thấp",
+          "Dân số Việt Nam năm 2025 khoảng 100 triệu người"
+        ],
+        "answerIndex": 2,
+        "explanation": "Phát biểu chuẩn tắc thể hiện ưu tiên giá trị “nên ưu tiên…”, không thể kiểm chứng chỉ bằng số liệu. Các câu còn lại là mô tả/dự đoán có thể kiểm chứng."
+      },
+      {
+        "question": "Nghịch lý tiết kiệm minh họa điều gì?",
+        "options": [
+          "Tiết kiệm không bao giờ có lợi",
+          "Điều đúng cho từng hộ riêng lẻ có thể không đúng cho tổng thể vì tương tác tổng cầu",
+          "Người giàu tiết kiệm nhiều hơn người nghèo",
+          "Chính phủ nên cấm tiết kiệm"
+        ],
+        "answerIndex": 1,
+        "explanation": "Nghịch lý tiết kiệm là ví dụ lỗi hợp thành: nếu mọi hộ cùng giảm tiêu dùng, thu nhập và việc làm cả nền kinh tế giảm, khiến tổng tiết kiệm khó tăng trong ngắn hạn (dù dài hạn tiết kiệm vẫn quan trọng cho đầu tư)."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Phân loại: (a) “Mức lương tối thiểu hiện tại là 4,96 triệu đồng/tháng”; (b) “Mức lương tối thiểu này quá thấp so với chi phí sống”; (c) “Nếu lương tối thiểu tăng 10%, chi phí sản xuất của doanh nghiệp may tăng khoảng 3%”.",
+        "answer": "(a) thực chứng; (b) chuẩn tắc; (c) thực chứng",
+        "steps": [
+          "(a) số liệu kiểm chứng được ⇒ thực chứng.",
+          "(b) “quá thấp so với” là đánh giá giá trị ⇒ chuẩn tắc.",
+          "(c) dự đoán định lượng có thể kiểm chứng ⇒ thực chứng."
+        ]
+      },
+      {
+        "question": "Giải thích ngắn vì sao nếu mọi người đồng loạt tăng tiết kiệm trong suy thoái, tổng cầu có thể giảm thêm.",
+        "answer": "Tăng tiết kiệm đồng nghĩa giảm tiêu dùng; tiêu dùng là phần lớn của tổng cầu nên tổng cầu giảm, doanh thu doanh nghiệp giảm, kéo theo cắt giảm sản xuất và thu nhập, làm suy thoái sâu hơn",
+        "steps": [
+          "Tiết kiệm thêm = giảm chi tiêu tiêu dùng.",
+          "Tiêu dùng giảm làm tổng cầu AD giảm.",
+          "AD giảm khiến sản lượng và thu nhập giảm theo cơ chế số nhân ⇒ lỗi hợp thành."
+        ]
+      }
+    ],
+    "summary": [
+      "Không thể luôn suy từ một hộ riêng lẻ ra cả nền kinh tế: có lỗi hợp thành và hiệu ứng tổng cầu.",
+      "Phát biểu thực chứng có thể kiểm chứng; phát biểu chuẩn tắc là nhận định giá trị.",
+      "Tranh luận chính sách cần tách rõ dự báo thực chứng và mục tiêu chuẩn tắc."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH)",
+      "section": "Không nằm trong bản trích PDF; phần thực chứng – chuẩn tắc theo khung nhập môn chuẩn; nghịch lý tiết kiệm liên hệ chương tiết kiệm – đầu tư (Chương 13 của Mankiw)",
+      "note": "Bài này không nằm trong bản trích PDF vì bản PDF được cung cấp bắt đầu từ chương 10 (GDP); nội dung được biên soạn theo khung nhập môn chuẩn, ví dụ nghịch lý tiết kiệm có số liệu giả định."
+    }
+  }
+]

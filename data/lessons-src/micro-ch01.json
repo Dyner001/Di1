@@ -1,0 +1,304 @@
+[
+  {
+    "id": "micro-1-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch01",
+    "title": "Khan hiếm, lựa chọn và chi phí cơ hội",
+    "slug": "khan-hiem-lua-chon-chi-phi-co-hoi",
+    "description": "Hiểu vì sao mọi lựa chọn đều có giá của nó và cách nhận diện chi phí cơ hội trong đời sống sinh viên.",
+    "learningObjectives": [
+      "Giải thích vì sao khan hiếm buộc con người phải lựa chọn",
+      "Xác định chi phí cơ hội của một quyết định cụ thể",
+      "Phân biệt chi phí cơ hội với chi phí chìm và chi phí tiền tệ"
+    ],
+    "prerequisites": "Không bắt buộc.",
+    "estimatedMinutes": 12,
+    "difficulty": "Cơ bản",
+    "scenario": "Tối thứ Sáu, Minh có 3 giờ rảnh và hai lựa chọn: nhận ca làm thêm ở quán nước với thù lao 180 nghìn đồng, hoặc đi xem phim với vé 60 nghìn đồng. Minh chọn đi xem phim. Vậy giá thật của buổi xem phim là bao nhiêu: 60 nghìn, hay nhiều hơn thế?",
+    "sections": [
+      {
+        "heading": "Khan hiếm và sự lựa chọn",
+        "explanation": "Nguồn lực như thời gian, tiền bạc, đất đai và lao động đều có hạn, còn nhu cầu của con người thì rất nhiều. Vì không thể làm hoặc mua mọi thứ cùng lúc, mỗi người, doanh nghiệp và xã hội buộc phải chọn phương án này thay cho phương án khác. Kinh tế học bắt đầu từ chính tình huống khan hiếm này.",
+        "keyPoints": [
+          "Khan hiếm là tình trạng nguồn lực có hạn so với nhu cầu vô hạn.",
+          "Mọi lựa chọn đều kèm việc từ bỏ một phương án khác.",
+          "Kể cả người giàu và quốc gia giàu cũng đối mặt khan hiếm thời gian, đất, lao động."
+        ]
+      },
+      {
+        "heading": "Chi phí cơ hội và chi phí chìm",
+        "explanation": "Chi phí cơ hội của một lựa chọn là giá trị của phương án tốt nhất bị từ bỏ. Nó bao gồm cả phần bị mất do tiêu tiền lẫn thu nhập hoặc lợi ích bị bỏ lỡ. Ngược lại, chi phí đã phát sinh trong quá khứ và không thể thu hồi dù chọn gì được gọi là chi phí chìm; chi phí chìm không nên ảnh hưởng đến quyết định phía trước.",
+        "keyPoints": [
+          "Chi phí cơ hội = giá trị phương án tốt nhất bị bỏ lỡ.",
+          "Chi phí chìm là tiền hoặc công sức đã mất, không thay đổi theo quyết định mới.",
+          "Quyết định hợp lý so sánh lợi ích và chi phí tương lai, không chạy theo chi phí chìm."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Buổi xem phim tối thứ Sáu",
+        "context": "Minh có thể làm thêm 3 giờ kiếm 180 nghìn đồng hoặc đi xem phim vé 60 nghìn đồng (giả định).",
+        "calculation": "Nếu đi xem phim, Minh bỏ lỡ 180 nghìn đồng tiền công và vẫn chi 60 nghìn đồng tiền vé. Tổng chi phí kinh tế của buổi xem phim = 60 + 180 = 240 nghìn đồng. Nếu đi làm thêm, chi phí cơ hội là giá trị buổi xem phim bị bỏ lỡ, chẳng hạn 100 nghìn đồng quy đổi niềm vui.",
+        "interpretation": "Chi phí cơ hội không chỉ là số tiền rời khỏi ví mà còn là cơ hội tốt nhất bị từ bỏ."
+      },
+      {
+        "title": "Vé xem ca nhạc đã mua",
+        "context": "Bạn đã mua vé 300 nghìn đồng từ tuần trước. Đến ngày diễn ra, bạn thấy buổi học quan trọng trùng giờ (giả định).",
+        "calculation": "300 nghìn đồng tiền vé là chi phí chìm vì đã mất dù đi hay không. Quyết định nên dựa trên chi phí cơ hội phía trước: đi xem nhạc thì bỏ lỡ buổi học, đi học thì bỏ lỡ niềm vui xem nhạc.",
+        "interpretation": "Không nên cố đi chỉ vì đã mua vé; chi phí chìm không tạo ra lý do kinh tế cho quyết định hôm nay."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Phân loại từng tình huống xem đâu là chi phí cơ hội của lựa chọn hiện tại.",
+      "assumptions": "Các tình huống là giả định phục vụ học tập; chỉ xét lựa chọn đang cân nhắc ở hiện tại.",
+      "config": {
+        "title": "Đâu là chi phí cơ hội?",
+        "categories": ["Chi phí cơ hội", "Không phải chi phí cơ hội"],
+        "items": [
+          { "text": "Sinh viên bỏ ca làm thêm tối kiếm 200 nghìn đồng để đi học thêm tiếng Anh.", "category": 0, "explanation": "Thu nhập 200 nghìn đồng bị bỏ lỡ là giá trị phương án tốt nhất không được chọn, nên là chi phí cơ hội." },
+          { "text": "Học phí đã đóng từ học kỳ trước và không thể hoàn lại khi quyết định sáng nay đi học hay ở nhà.", "category": 1, "explanation": "Đây là chi phí chìm đã phát sinh trong quá khứ, không thay đổi theo quyết định hôm nay." },
+          { "text": "Bạn dùng 2 giờ cuối tuần đi cà phê thay vì ôn bài kiểm tra ngày mai.", "category": 0, "explanation": "Cơ hội ôn bài bị từ bỏ là phương án tốt nhất không được chọn." },
+          { "text": "Chiếc điện thoại cũ đã hỏng và không sửa được, bạn đang cân nhắc mua máy mới.", "category": 1, "explanation": "Giá trị chiếc điện thoại đã hỏng là chi phí chìm, không phải chi phí cơ hội của việc mua máy mới." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Chi phí cơ hội của việc học đại học là gì?",
+        "options": ["Chỉ tiền học phí và tiền sách", "Giá trị tốt nhất trong các phương án bị từ bỏ khi đi học, ví dụ thu nhập từ công việc có thể làm", "Tiền học phí đã đóng ở cấp 3", "Khoản tiền tiết kiệm của gia đình"],
+        "answerIndex": 1,
+        "explanation": "Chi phí cơ hội là phương án tốt nhất bị bỏ lỡ, thường gồm thu nhập từ việc làm mà sinh viên không thể nhận. Tiền học phí là chi phí trực tiếp, không phải toàn bộ chi phí cơ hội; chi phí chìm không tính."
+      },
+      {
+        "question": "Chi phí chìm có đặc điểm nào?",
+        "options": ["Là phương án tốt nhất bị bỏ lỡ", "Có thể thu hồi nếu quyết định đúng", "Đã phát sinh và không thể thu hồi nên không nên chi phối quyết định mới", "Luôn bằng 0 trong mọi quyết định"],
+        "answerIndex": 2,
+        "explanation": "Chi phí chìm đã mất dù chọn gì, vì vậy quyết định hợp lý nên so sánh lợi ích và chi phí tương lai."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Lan có vé xem phim miễn phí. Thay vì đi xem, Lan có thể trông em với thù lao 120 nghìn đồng. Chi phí cơ hội của việc đi xem phim là gì?",
+        "answer": "120 nghìn đồng tiền trông em bị bỏ lỡ",
+        "steps": ["Vé miễn phí nên không có chi phí tiền tệ trực tiếp.", "Phương án tốt nhất bị bỏ là trông em kiếm 120 nghìn đồng.", "Vậy chi phí cơ hội là 120 nghìn đồng."]
+      },
+      {
+        "question": "Một quán trà sữa mua máy pha cũ 30 triệu đồng. Máy hỏng sau 2 năm, không thể bán lại. Chủ quán đang cân nhắc mua máy mới 50 triệu đồng hay thuê máy ngoài. Khoản 30 triệu đã mất có nên được tính là chi phí của máy mới không?",
+        "answer": "Không, vì đó là chi phí chìm",
+        "steps": ["30 triệu đồng đã chi trong quá khứ và không thể thu hồi.", "Chi phí chìm không thay đổi dù chọn mua hay thuê máy.", "Nên so sánh chi phí và lợi ích tương lai của hai phương án mới."]
+      }
+    ],
+    "summary": [
+      "Nguồn lực có hạn buộc mọi người phải lựa chọn, và lựa chọn nào cũng có chi phí cơ hội.",
+      "Chi phí cơ hội là giá trị phương án tốt nhất bị từ bỏ.",
+      "Chi phí chìm đã mất và không nên ảnh hưởng quyết định phía trước."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 1, mục giới thiệu chung về kinh tế học",
+      "printPages": "8–12",
+      "pdfPages": "10–14",
+      "note": "Phần chi phí cơ hội và chi phí chìm được trình bày theo chuẩn nhập môn, bổ sung phân tích từ mục 1.3 về công cụ phân tích kinh tế."
+    }
+  },
+  {
+    "id": "micro-1-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch01",
+    "title": "Đường giới hạn khả năng sản xuất (PPF)",
+    "slug": "duong-gioi-han-kha-nang-san-xuat",
+    "description": "Dùng đường PPF để thấy rõ đánh đổi, hiệu quả và chi phí cơ hội tăng dần khi sản xuất thêm.",
+    "learningObjectives": [
+      "Vẽ và đọc được một đường PPF đơn giản",
+      "Phân biệt điểm hiệu quả, chưa hiệu quả và không thể đạt tới",
+      "Tính chi phí cơ hội của việc chuyển nguồn lực giữa hai hàng hóa"
+    ],
+    "prerequisites": "Hoàn thành bài Khan hiếm, lựa chọn và chi phí cơ hội.",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Một hợp tác xã ở Đồng bằng sông Cửu Long có 100 đơn vị đất và lao động như nhau. Họ có thể trồng cà phê hoặc lúa gạo. Muốn có thêm cà phê, họ phải chuyển bớt nguồn lực sang trồng lúa ít đi. Vì sao không thể cùng lúc đạt mức tối đa cả hai loại?",
+    "sections": [
+      {
+        "heading": "Đường giới hạn khả năng sản xuất",
+        "explanation": "PPF là tập hợp các kết hợp sản lượng tối đa của hai hàng hóa mà nền kinh tế có thể đạt được khi sử dụng hết và sử dụng hiệu quả các nguồn lực. Mỗi điểm trên đường cho thấy một sự đánh đổi: muốn nhiều hàng này hơn thì phải giảm hàng kia.",
+        "keyPoints": [
+          "PPF minh họa khan hiếm, đánh đổi và chi phí cơ hội.",
+          "Điểm nằm trên PPF là hiệu quả; nằm trong PPF là chưa hiệu quả (còn nguồn lực lãng phí).",
+          "Điểm nằm ngoài PPF là không thể đạt tới với nguồn lực và công nghệ hiện tại."
+        ]
+      },
+      {
+        "heading": "Độ dốc và chi phí cơ hội tăng dần",
+        "explanation": "Độ lớn độ dốc của PPF cho biết phải giảm bao nhiêu hàng hóa thứ hai để có thêm một đơn vị hàng hóa thứ nhất. Trong thực tế, PPF thường cong lồi ra ngoài (dốc xuống ngày càng dốc) vì nguồn lực không giống nhau hoàn toàn: phần nguồn lực phù hợp nhất được dùng trước, càng chuyển thêm càng phải dùng nguồn lực kém phù hợp hơn.",
+        "keyPoints": [
+          "Chi phí cơ hội của 1 tạ cà phê = số tạ lúa phải giảm để có thêm 1 tạ cà phê.",
+          "PPF cong thể hiện chi phí cơ hội tăng dần.",
+          "Tăng trưởng nguồn lực hoặc công nghệ tốt hơn làm PPF dịch ra ngoài."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Chi phí cơ hội từ độ dốc PPF",
+        "expression": "Chi phí cơ hội của 1 đơn vị X = |ΔY / ΔX|",
+        "variables": [
+          { "symbol": "ΔX", "meaning": "Lượng hàng hóa X tăng thêm" },
+          { "symbol": "ΔY", "meaning": "Lượng hàng hóa Y phải giảm đi" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Chọn cà phê hay lúa gạo",
+        "context": "Hợp tác xã có 100 đơn vị nguồn lực giống nhau (giả định). Mỗi đơn vị dành cho cà phê làm ra 1 tạ cà phê; mỗi đơn vị dành cho lúa làm ra 2 tạ lúa. Mô hình tạm coi PPF là đường thẳng.",
+        "calculation": "Nếu chia 50–50: 50 đơn vị cho cà phê → 50 tạ cà phê; 50 đơn vị cho lúa → 100 tạ lúa. Nếu tăng lên 70 đơn vị cho cà phê: 70 tạ cà phê và 30×2 = 60 tạ lúa. Để có thêm 20 tạ cà phê, hợp tác xã giảm 40 tạ lúa, nên chi phí cơ hội của 1 tạ cà phê là 40/20 = 2 tạ lúa.",
+        "interpretation": "Mỗi đơn vị nguồn lực chuyển sang cà phê luôn làm mất 2 tạ lúa; nếu nguồn lực khác chất lượng, PPF sẽ cong và chi phí cơ hội tăng dần. Nếu chỉ dùng 80% hiệu suất, sản lượng rơi vào trong PPF: 70%×0,8×100 = 56 tạ cà phê và 30%×0,8×200 = 48 tạ lúa."
+      }
+    ],
+    "simulation": {
+      "type": "ppf",
+      "question": "Thay đổi tỷ lệ nguồn lực dành cho cà phê và hiệu suất sử dụng: điểm sản xuất nằm ở đâu so với PPF?",
+      "assumptions": "Có 100 đơn vị nguồn lực, mỗi đơn vị làm ra 1 tạ cà phê hoặc 2 tạ lúa (giả định, PPF tuyến tính)."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Một điểm sản xuất nằm bên trong đường PPF cho biết điều gì?",
+        "options": ["Nền kinh tế đang sản xuất hiệu quả tối đa", "Nền kinh tế chưa sử dụng hết hoặc sử dụng không hiệu quả nguồn lực", "Nền kinh tế đã tăng trưởng vượt tiềm năng", "Không thể có điểm như vậy"],
+        "answerIndex": 1,
+        "explanation": "Điểm trong PPF cho thấy có thể sản xuất nhiều hơn ít nhất một hàng hóa mà không phải giảm hàng kia, tức còn nguồn lực chưa dùng hết hoặc dùng kém hiệu quả."
+      },
+      {
+        "question": "Nếu PPF của một nền kinh tế cong lồi ra ngoài, điều đó thường hàm ý gì?",
+        "options": ["Chi phí cơ hội không đổi", "Chi phí cơ hội giảm dần", "Chi phí cơ hội tăng dần khi sản xuất thêm một loại hàng", "Nền kinh tế không cần lựa chọn"],
+        "answerIndex": 2,
+        "explanation": "PPF cong thể hiện nguồn lực không đồng nhất: càng mở rộng một ngành, phải chuyển những nguồn lực ngày càng kém phù hợp, nên chi phí cơ hội tăng dần."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với mô hình 100 đơn vị nguồn lực như ví dụ (1 đơn vị = 1 tạ cà phê hoặc 2 tạ lúa), hãy tính sản lượng khi dành 40% nguồn lực cho cà phê và 60% cho lúa. Chi phí cơ hội của 1 tạ lúa là bao nhiêu?",
+        "answer": "40 tạ cà phê, 120 tạ lúa; chi phí cơ hội của 1 tạ lúa là 0,5 tạ cà phê",
+        "steps": ["Cà phê: 40%×100 = 40 đơn vị → 40 tạ.", "Lúa: 60%×100 = 60 đơn vị × 2 tạ = 120 tạ.", "Muốn thêm 1 tạ lúa cần 0,5 đơn vị nguồn lực, làm mất 0,5 tạ cà phê."]
+      },
+      {
+        "question": "Một trận lũ làm hỏng một phần đất nông nghiệp nhưng nhờ giống mới năng suất cao hơn. PPF sẽ thay đổi thế nào?",
+        "answer": "PPF dịch chuyển nhưng hướng thay đổi phụ thuộc mức độ: mất đất làm PPF dịch vào trong, giống mới chỉ dịch ra ngoài theo trục lúa; kết quả ròng không xác định nếu chưa biết mức độ",
+        "steps": ["Mất đất là giảm nguồn lực → PPF co vào trong.", "Giống mới làm tăng năng suất lúa → khả năng sản xuất lúa tăng, PPF mở rộng theo trục lúa.", "Cần so sánh độ lớn hai tác động để kết luận điểm sản xuất mới."]
+      }
+    ],
+    "summary": [
+      "PPF cho thấy các kết hợp sản lượng tối đa khi nguồn lực được dùng hiệu quả.",
+      "Điểm trên PPF là hiệu quả, trong PPF là chưa hiệu quả, ngoài PPF là không thể đạt với nguồn lực hiện tại.",
+      "Chi phí cơ hội được đo bằng độ dốc PPF và thường tăng dần."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 1, mục 1.1.2 Đường giới hạn khả năng sản xuất",
+      "printPages": "12–16",
+      "pdfPages": "14–18",
+      "note": "Mô hình tuyến tính và số liệu là giả định phục vụ học tập; giáo trình trình bày PPF đường cong với chi phí cơ hội tăng dần."
+    }
+  },
+  {
+    "id": "micro-1-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch01",
+    "title": "Thực chứng, chuẩn tắc và vi mô – vĩ mô",
+    "slug": "thuc-chung-chuan-tac-vi-mo-vi-mo",
+    "description": "Phân biệt câu hỏi về sự thật với câu hỏi về điều nên làm, và ranh giới giữa phân tích vi mô và vĩ mô.",
+    "learningObjectives": [
+      "Phân biệt nhận định thực chứng với nhận định chuẩn tắc",
+      "Phân biệt phạm vi nghiên cứu vi mô và vĩ mô",
+      "Giải thích vì sao nhận định chuẩn tắc cần thêm tiêu chí giá trị"
+    ],
+    "prerequisites": "Hoàn thành hai bài đầu chương 1.",
+    "estimatedMinutes": 12,
+    "difficulty": "Cơ bản",
+    "scenario": "Trên bản tin có hai câu: “Giá xăng tăng 10% làm chi tiêu cho đi lại của hộ gia đình tăng” và “Chính phủ nên giảm thuế bảo vệ môi trường để người dân bớt khó khăn”. Câu nào có thể kiểm chứng bằng dữ liệu, câu nào là ý kiến về điều nên làm?",
+    "sections": [
+      {
+        "heading": "Thực chứng và chuẩn tắc",
+        "explanation": "Nhận định thực chứng mô tả thế giới như nó đang là, có thể đúng hoặc sai và kiểm chứng bằng dữ liệu. Nhận định chuẩn tắc đánh giá điều gì nên làm, dựa trên giá trị và tiêu chí của người đưa ra ý kiến nên không thể chỉ dùng số liệu để chứng minh. Kinh tế học thực chứng giúp làm rõ hệ quả của mỗi phương án để tranh luận chuẩn tắc có thông tin hơn.",
+        "keyPoints": [
+          "Thực chứng: “Là gì?”, có thể kiểm chứng bằng dữ liệu.",
+          "Chuẩn tắc: “Nên làm gì?”, phụ thuộc giá trị và ưu tiên.",
+          "Phân tích thực chứng không trung lập tuyệt đối vì việc chọn vấn đề nghiên cứu cũng có yếu tố giá trị."
+        ]
+      },
+      {
+        "heading": "Vi mô và vĩ mô",
+        "explanation": "Kinh tế vi mô nghiên cứu cách các cá nhân, hộ gia đình và doanh nghiệp ra quyết định và cách họ tương tác trên từng thị trường. Kinh tế vĩ mô nghiên cứu các biến tổng thể như sản lượng quốc gia, mức giá chung, thất nghiệp và tăng trưởng. Hai nhánh không tách rời: các quyết định vi mô tạo nên kết quả vĩ mô, và môi trường vĩ mô lại chi phối quyết định vi mô.",
+        "keyPoints": [
+          "Vi mô: cá nhân, doanh nghiệp, thị trường riêng lẻ.",
+          "Vĩ mô: chỉ tiêu tổng thể của cả nền kinh tế.",
+          "Cùng một hiện tượng có thể phân tích ở cả hai cấp độ."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Một chính sách nhìn từ hai câu hỏi",
+        "context": "Giả định thành phố cân nhắc tăng giá gửi xe máy ở trung tâm từ 5 nghìn lên 10 nghìn đồng/lượt.",
+        "calculation": "Phân tích thực chứng: ước lượng số lượt gửi xe giảm bao nhiêu phần trăm, doanh thu thay đổi ra sao, lượng xe buýt tăng thêm bao nhiêu. Phân tích chuẩn tắc: so sánh giữa việc giảm ùn tắc, giảm ô nhiễm với việc sinh viên và lao động thu nhập thấp chịu chi phí cao hơn.",
+        "interpretation": "Số liệu thực chứng có thể cho biết mức giảm ùn tắc, nhưng việc có nên đánh đổi hay không còn phụ thuộc ưu tiên xã hội."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Phân loại mỗi nhận định là thực chứng hay chuẩn tắc.",
+      "assumptions": "Các nhận định là giả định phục vụ học tập; chú ý từ ngữ như “nên”, “cần” thường chỉ ý kiến chuẩn tắc.",
+      "config": {
+        "title": "Thực chứng hay chuẩn tắc?",
+        "categories": ["Thực chứng", "Chuẩn tắc"],
+        "items": [
+          { "text": "Tăng thuế tiêu thụ đặc biệt với nước ngọt làm giá bán lẻ nước ngọt tăng.", "category": 0, "explanation": "Đây là dự đoán về quan hệ nhân quả có thể kiểm chứng bằng dữ liệu giá." },
+          { "text": "Chính phủ nên tăng thuế nước ngọt để bảo vệ sức khỏe trẻ em.", "category": 1, "explanation": "Từ “nên” thể hiện ưu tiên về sức khỏe và vai trò của chính phủ, không chỉ là mô tả sự việc." },
+          { "text": "Tỷ lệ lạm phát của Việt Nam năm 2024 nằm dưới 4%.", "category": 0, "explanation": "Đây là một số liệu có thể kiểm chứng từ nguồn thống kê." },
+          { "text": "Thành phố cần miễn học phí cho sinh viên vùng khó khăn hơn là xây thêm cầu vượt.", "category": 1, "explanation": "So sánh mức ưu tiên giữa hai mục tiêu là nhận định chuẩn tắc." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Nhận định nào sau đây là nhận định thực chứng?",
+        "options": ["Chính phủ nên kiểm soát giá thuê nhà", "Giá thuê nhà tăng làm nhiều sinh viên phải ở xa trường hơn", "Mọi người dân đều xứng đáng có nhà ở", "Tiền thuê nhà ở mức 2 triệu đồng là quá đắt"],
+        "answerIndex": 1,
+        "explanation": "Đây là quan hệ nhân quả có thể kiểm chứng bằng dữ liệu. Các lựa chọn khác chứa đánh giá “nên”, “xứng đáng”, “quá đắt” — mang tính chuẩn tắc."
+      },
+      {
+        "question": "Nghiên cứu “Tăng lương tối thiểu ảnh hưởng thế nào đến số lao động được thuê trong ngành may?” thuộc nhánh nào nhiều hơn?",
+        "options": ["Kinh tế vĩ mô vì có tăng lương", "Kinh tế vi mô vì xét một thị trường lao động và doanh nghiệp cụ thể", "Không thuộc kinh tế học", "Chỉ là nhận định chuẩn tắc"],
+        "answerIndex": 1,
+        "explanation": "Câu hỏi tập trung vào một thị trường lao động và hành vi doanh nghiệp cụ thể nên mang tính vi mô, dù kết quả có thể được dùng trong tranh luận chính sách vĩ mô."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Cho biết câu sau là thực chứng hay chuẩn tắc: “Tỷ lệ thất nghiệp ở Việt Nam nên được giữ dưới 3%.”",
+        "answer": "Chuẩn tắc",
+        "steps": ["Câu dùng từ “nên”, thể hiện mục tiêu mong muốn.", "Không thể kiểm chứng đúng sai chỉ bằng dữ liệu vì còn phụ thuộc ưu tiên chính sách.", "Vì vậy đây là nhận định chuẩn tắc."]
+      },
+      {
+        "question": "Giải thích ngắn gọn vì sao quyết định của từng hộ gia đình lại liên quan đến kinh tế vĩ mô.",
+        "answer": "Vì tổng hợp hàng triệu quyết định chi tiêu, tiết kiệm, làm việc của hộ gia đình tạo thành tổng cầu, tổng cung, việc làm và mức giá chung của nền kinh tế",
+        "steps": ["Mỗi hộ quyết định mua bao nhiêu, tiết kiệm bao nhiêu, làm việc bao nhiêu giờ.", "Cộng các quyết định đó lại cho ra tổng tiêu dùng, tổng tiết kiệm và tổng cung lao động.", "Các tổng thể này chính là các biến vĩ mô như GDP, lãi suất và thất nghiệp."]
+      }
+    ],
+    "summary": [
+      "Thực chứng mô tả và kiểm chứng được; chuẩn tắc đánh giá điều nên làm.",
+      "Vi mô xét cá nhân, doanh nghiệp và thị trường riêng lẻ; vĩ mô xét các chỉ tiêu tổng thể.",
+      "Hai cấp độ liên kết chặt chẽ: quyết định vi mô tạo nên kết quả vĩ mô."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 1, mục 1.2.2 và 1.2.3",
+      "printPages": "28–33",
+      "pdfPages": "30–35",
+      "note": "Các tình huống và thuật ngữ được diễn đạt lại bằng ví dụ gần gũi; phần phân biệt vi mô – vĩ mô theo chuẩn nhập môn."
+    }
+  }
+]

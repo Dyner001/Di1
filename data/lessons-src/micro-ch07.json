@@ -1,0 +1,329 @@
+[
+  {
+    "id": "micro-7-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch07",
+    "title": "Đặc điểm thị trường cạnh tranh hoàn hảo và đường cầu của hãng",
+    "slug": "dac-diem-canh-tranh-hoan-hao-duong-cau-hang",
+    "description": "Nhận diện cấu trúc cạnh tranh hoàn hảo và hiểu vì sao hãng là người nhận giá với đường cầu nằm ngang.",
+    "learningObjectives": [
+      "Nêu các điều kiện của thị trường cạnh tranh hoàn hảo",
+      "Giải thích vì sao hãng cạnh tranh hoàn hảo là người nhận giá",
+      "Phân biệt đường cầu của hãng và đường cầu của thị trường"
+    ],
+    "prerequisites": "Hoàn thành chương Sản xuất và chi phí.",
+    "estimatedMinutes": 13,
+    "difficulty": "Cơ bản",
+    "scenario": "Anh Nam trồng lúa ở một tỉnh có hàng nghìn nông dân khác trồng loại lúa tương tự. Thương lái trả giá theo giá thị trường; nếu Nam đòi cao hơn vài trăm đồng/kg, thương lái sẽ mua của người khác ngay. Ngược lại, Nam cũng có thể bán bao nhiêu lúa cũng được ở mức giá đó. Vì sao một người bán nhỏ lại không đặt được giá?",
+    "sections": [
+      {
+        "heading": "Bốn điều kiện của cạnh tranh hoàn hảo",
+        "explanation": "Một thị trường được xem là cạnh tranh hoàn hảo khi có nhiều người mua và nhiều người bán mà không ai đủ lớn để ảnh hưởng giá; sản phẩm đồng nhất nên người mua không phân biệt được của hãng nào; thông tin thị trường đầy đủ; và các hãng có thể tự do gia nhập hoặc rút khỏi ngành. Đây là mô hình lý thuyết lý tưởng, dùng làm chuẩn so sánh; thị trường nông sản gần với mô hình này hơn thị trường ô tô hay điện thoại.",
+        "keyPoints": [
+          "Nhiều người mua, nhiều người bán, không ai có quyền lực thị trường.",
+          "Sản phẩm đồng nhất, thông tin đầy đủ, tự do gia nhập và rút lui.",
+          "Mỗi hãng là người nhận giá (price taker)."
+        ]
+      },
+      {
+        "heading": "Đường cầu của hãng và tổng doanh thu",
+        "explanation": "Hãng cạnh tranh hoàn hảo nhỏ so với thị trường nên việc hãng bán bao nhiêu cũng không làm giá thị trường thay đổi. Vì vậy đường cầu đối với hãng là một đường nằm ngang tại mức giá thị trường P: hãng bán được mọi lượng sản phẩm ở mức giá đó trong giới hạn năng lực, nhưng không bán được nếu đòi cao hơn. Do giá không đổi, mỗi đơn vị bán thêm mang lại thêm đúng P doanh thu nên doanh thu cận biên MR = P, doanh thu bình quân AR = P, và TR = P×Q là đường thẳng đi qua gốc. Đường cầu thị trường vẫn dốc xuống bình thường; chỉ có đường cầu của từng hãng là nằm ngang.",
+        "keyPoints": [
+          "Đường cầu của hãng: nằm ngang tại P (co giãn hoàn hảo).",
+          "P = MR = AR với mọi mức sản lượng của hãng.",
+          "TR = P×Q; đường TR là đường thẳng dốc lên."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Doanh thu của hãng cạnh tranh hoàn hảo",
+        "expression": "TR = P × Q;  MR = ΔTR/ΔQ = P;  AR = TR/Q = P",
+        "variables": [
+          { "symbol": "P", "meaning": "Giá thị trường (hãng không đổi được)" },
+          { "symbol": "Q", "meaning": "Sản lượng hãng bán ra" },
+          { "symbol": "MR, AR", "meaning": "Doanh thu cận biên và doanh thu bình quân" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Nông dân bán lúa theo giá thị trường",
+        "context": "Giả định giá lúa thị trường là 10 triệu đồng/tấn, hãng không ảnh hưởng được giá.",
+        "calculation": "Nếu bán 0 tấn: TR = 0. Bán 5 tấn: TR = 10×5 = 50 triệu đồng. Bán 10 tấn: TR = 100 triệu đồng. Mỗi tấn thêm vào đều làm doanh thu tăng 10 triệu đồng, nên MR = 10 triệu đồng/tấn = P.",
+        "interpretation": "Hãng muốn bán nhiều hơn chỉ cần sản xuất thêm và bán ở giá 10 triệu đồng; không cần giảm giá. Tuy nhiên hãng vẫn phải quan tâm chi phí để quyết định sản lượng tối ưu. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi đặc điểm sau phù hợp hay không phù hợp với thị trường cạnh tranh hoàn hảo?",
+      "assumptions": "Xét theo bốn điều kiện chuẩn của mô hình cạnh tranh hoàn hảo.",
+      "config": {
+        "title": "Đặc điểm của cạnh tranh hoàn hảo",
+        "categories": ["Phù hợp với cạnh tranh hoàn hảo", "Không phù hợp"],
+        "items": [
+          { "text": "Có rất nhiều người mua và người bán, không ai đủ lớn để ảnh hưởng đến giá thị trường.", "category": 0, "explanation": "Đây là điều kiện thứ nhất: không ai có quyền lực thị trường." },
+          { "text": "Sản phẩm của các hãng giống hệt nhau nên người mua không phân biệt được nguồn gốc.", "category": 0, "explanation": "Sản phẩm đồng nhất khiến người mua sẵn lòng chuyển sang hãng khác nếu giá cao hơn." },
+          { "text": "Một hãng có thể tự đặt giá cao hơn thị trường mà vẫn bán hết hàng.", "category": 1, "explanation": "Nếu hãng đòi cao hơn, người mua sẽ mua của vô số hãng khác cùng sản phẩm; hãng là người nhận giá." },
+          { "text": "Hãng mới có thể tự do gia nhập và hãng hiện tại có thể rút khỏi ngành.", "category": 0, "explanation": "Tự do gia nhập và rút lui là điều kiện quan trọng cho cân bằng dài hạn." },
+          { "text": "Hãng phải quảng cáo mạnh để khách hàng phân biệt thương hiệu của mình với đối thủ.", "category": 1, "explanation": "Trong cạnh tranh hoàn hảo sản phẩm đồng nhất nên quảng cáo thương hiệu không có vai trò; đây là đặc trưng của cạnh tranh độc quyền." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Đường cầu đối với một hãng trong thị trường cạnh tranh hoàn hảo có dạng nào?",
+        "options": ["Dốc xuống như đường cầu thị trường", "Nằm ngang tại mức giá thị trường", "Dốc lên", "Thẳng đứng"],
+        "answerIndex": 1,
+        "explanation": "Hãng là người nhận giá nên có thể bán mọi lượng ở mức giá thị trường, nhưng không bán được nếu đòi cao hơn; đường cầu của hãng nằm ngang."
+      },
+      {
+        "question": "Vì sao ở hãng cạnh tranh hoàn hảo có MR = P?",
+        "options": ["Vì hãng phải giảm giá mọi đơn vị để bán thêm", "Vì bán thêm một đơn vị không làm thay đổi giá thị trường nên doanh thu tăng thêm đúng bằng P", "Vì chi phí cận biên bằng giá", "Vì hãng không có lợi nhuận"],
+        "answerIndex": 1,
+        "explanation": "Giá do thị trường quyết định và giữ nguyên với hãng, nên mỗi đơn vị thêm mang lại P doanh thu: MR = P. Đáp án A mô tả hãng độc quyền."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một hãng cạnh tranh hoàn hảo bán rau với giá thị trường 15 nghìn đồng/kg. Viết biểu thức TR theo Q và tính TR khi Q = 200 kg.",
+        "answer": "TR = 15.000×Q (đồng); tại Q = 200 kg, TR = 3.000.000 đồng",
+        "steps": ["Vì hãng nhận giá nên P = 15.000 đồng/kg không đổi.", "TR = P×Q = 15.000×Q.", "Với Q = 200: TR = 15.000×200 = 3.000.000 đồng."]
+      },
+      {
+        "question": "Giải thích vì sao đường cầu thị trường vẫn dốc xuống dù đường cầu của từng hãng nằm ngang.",
+        "answer": "Đường cầu thị trường là tổng hợp của mọi người mua nên vẫn tuân theo quy luật cầu; mỗi hãng chỉ chiếm phần nhỏ trong tổng đó nên với riêng hãng, giá như cho trước",
+        "steps": ["Các hộ gia đình phản ứng với giá nên đường cầu thị trường dốc xuống.", "Mỗi hãng nhỏ so với thị trường: sản lượng của hãng không làm giá thị trường thay đổi.", "Vì vậy hãng đối mặt đường cầu nằm ngang tại mức giá do thị trường xác định."]
+      }
+    ],
+    "summary": [
+      "Cạnh tranh hoàn hảo có nhiều người mua bán, sản phẩm đồng nhất, thông tin đầy đủ, tự do gia nhập.",
+      "Hãng là người nhận giá: đường cầu của hãng nằm ngang và P = MR = AR.",
+      "Đường cầu thị trường vẫn dốc xuống bình thường."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 5, mục 5.1 Đặc điểm thị trường cạnh tranh hoàn hảo",
+      "printPages": "167–174",
+      "pdfPages": "169–176",
+      "note": "Ví dụ nông sản và số liệu là giả định phục vụ học tập."
+    }
+  },
+  {
+    "id": "micro-7-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch07",
+    "title": "Tối đa hóa lợi nhuận và quyết định ngừng sản xuất ngắn hạn",
+    "slug": "toi-da-hoa-loi-nhuan-ngung-san-xuat",
+    "description": "Áp dụng quy tắc P = MC để chọn sản lượng, xác định điểm hòa vốn và ngưỡng ngừng sản xuất.",
+    "learningObjectives": [
+      "Xác định sản lượng tối đa hóa lợi nhuận theo quy tắc P = MC",
+      "Tính lợi nhuận hoặc thua lỗ và lỗ khi ngừng sản xuất",
+      "Phân biệt vùng có lãi, sản xuất chịu lỗ và ngừng sản xuất"
+    ],
+    "prerequisites": "Hoàn thành bài Đặc điểm thị trường cạnh tranh hoàn hảo và đường cầu của hãng.",
+    "estimatedMinutes": 16,
+    "difficulty": "Trung bình",
+    "scenario": "Quán trà sữa có chi phí cố định 20 triệu đồng/tháng tiền thuê mặt bằng. Giá thị trường là 10 triệu đồng cho mỗi “lô” sản phẩm mô hình. Khi giá thị trường giảm mạnh còn 6 triệu đồng, quán vẫn nên bán dù lỗ, nhưng nếu giá giảm xuống còn 1 triệu đồng thì nên đóng cửa tạm thời. Vì sao có lúc chấp nhận lỗ mà vẫn sản xuất?",
+    "sections": [
+      {
+        "heading": "Quy tắc tối đa hóa lợi nhuận",
+        "explanation": "Lợi nhuận kinh tế π = TR − TC. Với hãng cạnh tranh hoàn hảo, MR = P, nên mỗi đơn vị sản xuất thêm làm tăng lợi nhuận khi P > MC và làm giảm lợi nhuận khi P < MC. Hãng nên sản xuất đến mức Q* tại đó P = MC, miễn là giá không thấp hơn chi phí biến đổi bình quân tối thiểu. Nếu P > ATC tại Q*, hãng có lợi nhuận kinh tế dương; nếu P = ATC nhỏ nhất, hãng hòa vốn; nếu AVC_min < P < ATC_min, hãng lỗ nhưng nên tiếp tục sản xuất ngắn hạn.",
+        "keyPoints": [
+          "Chọn Q* tại P = MC (với nhánh MC đi lên).",
+          "Π = (P − ATC)×Q hoặc Π = TR − TC.",
+          "Hòa vốn khi P = ATC_min; ngừng sản xuất khi P < AVC_min."
+        ]
+      },
+      {
+        "heading": "Quyết định ngừng sản xuất ngắn hạn",
+        "explanation": "Trong ngắn hạn, dù đóng cửa hãng vẫn phải trả chi phí cố định FC, nên lỗ khi đóng cửa bằng −FC. Nếu hãng tiếp tục sản xuất, hãng bù được toàn bộ chi phí biến đổi và còn phần dư để trang trải một phần FC. Vì vậy khi P còn lớn hơn AVC_min, sản xuất giúp lỗ ít hơn là đóng cửa; khi P thấp hơn AVC_min, sản xuất chỉ làm lỗ thêm nên đóng cửa là tốt hơn. Điểm P = AVC_min được gọi là điểm đóng cửa. Lưu ý đây là quyết định ngắn hạn; dài hạn hãng rút khỏi ngành nếu giá tiếp tục dưới ATC_min.",
+        "keyPoints": [
+          "Đóng cửa ngắn hạn vẫn mất FC; sản xuất có thể giảm lỗ nếu P > AVC.",
+          "Điểm đóng cửa: P = AVC_min.",
+          "P < AVC_min: sản lượng tối ưu Q* = 0."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Lợi nhuận kinh tế",
+        "expression": "π = TR − TC = P×Q − (FC + VC)",
+        "variables": [
+          { "symbol": "π", "meaning": "Lợi nhuận kinh tế" },
+          { "symbol": "TR", "meaning": "Tổng doanh thu" },
+          { "symbol": "TC", "meaning": "Tổng chi phí (gồm FC và VC)" }
+        ]
+      },
+      {
+        "name": "Quy tắc sản lượng và ngưỡng quyết định",
+        "expression": "P = MC;  tiếp tục sản xuất nếu P ≥ AVC_min;  có lãi nếu P ≥ ATC_min",
+        "variables": [
+          { "symbol": "MC", "meaning": "Chi phí cận biên" },
+          { "symbol": "AVC_min", "meaning": "Chi phí biến đổi bình quân nhỏ nhất" },
+          { "symbol": "ATC_min", "meaning": "Tổng chi phí bình quân nhỏ nhất" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Ba mức giá của quán trà sữa",
+        "context": "Giả định FC = 20 triệu đồng, MC = 2 + Q, AVC = 2 + 0,5Q (triệu đồng/sản phẩm), ATC = 20/Q + 2 + 0,5Q. AVC_min = 2 tại Q = 0; ATC_min = 2 + √40 ≈ 8,32 triệu đồng tại Q ≈ 6,32.",
+        "calculation": "Khi P = 10 (triệu đồng): Q* = P − 2 = 8. TR = 10×8 = 80. VC = 2×8 + 0,5×64 = 16 + 32 = 48; TC = 20 + 48 = 68; π = 80 − 68 = +12 triệu đồng (có lãi vì P > 8,32). Khi P = 6: Q* = 4. TR = 24. VC = 2×4 + 0,5×16 = 8 + 8 = 16; TC = 36; π = 24 − 36 = −12 triệu đồng. Vì P = 6 > AVC = 4 nên vẫn sản xuất; lỗ 12 triệu ít hơn lỗ 20 triệu nếu đóng cửa. Khi P = 1: P < AVC_min = 2 nên Q* = 0; đóng cửa và lỗ đúng FC = 20 triệu đồng.",
+        "interpretation": "Quyết định ngắn hạn so sánh giá với AVC_min, không so với ATC. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "profit-max",
+      "question": "Kéo giá thị trường P: khi nào hãng có lãi, khi nào lỗ nhưng vẫn sản xuất, khi nào nên ngừng sản xuất?",
+      "assumptions": "Hãng cạnh tranh hoàn hảo với FC = 20, VC = 2Q + 0,5Q², MC = 2 + Q (giả định), đơn vị triệu đồng."
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Giá thị trường 6 triệu đồng, AVC_min = 2 triệu, ATC_min ≈ 8,32 triệu và FC = 20 triệu. Hãng nên làm gì trong ngắn hạn?",
+        "options": ["Ngừng sản xuất vì đang lỗ", "Tiếp tục sản xuất vì giá lớn hơn AVC_min, lỗ ít hơn khi đóng cửa", "Tăng giá lên 10 triệu đồng", "Sản xuất vô hạn để bù lỗ"],
+        "answerIndex": 1,
+        "explanation": "P = 6 > AVC_min = 2 nên mỗi đơn vị bán bù được chi phí biến đổi và còn góp một phần FC. Sản xuất tại Q* = 4 lỗ 12 triệu, ít hơn lỗ 20 triệu nếu đóng cửa."
+      },
+      {
+        "question": "Điểm đóng cửa ngắn hạn của hãng cạnh tranh hoàn hảo nằm ở đâu?",
+        "options": ["P = ATC_min", "P = AFC", "P = AVC_min", "P = 0"],
+        "answerIndex": 2,
+        "explanation": "Dưới AVC_min, doanh thu không đủ bù chi phí biến đổi nên sản xuất làm lỗ nhiều hơn đóng cửa. Tại P = AVC_min hãng bắt đầu cân nhắc đóng cửa."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Vẫn với FC = 20, VC = 2Q + 0,5Q² (triệu đồng). Tại mức giá P = 9 triệu đồng, tính Q*, lợi nhuận và cho biết hãng có lãi hay lỗ.",
+        "answer": "Q* = 7; TR = 63; TC = 58,5 ⇒ lãi 4,5 triệu đồng",
+        "steps": ["Q* = P − 2 = 7 (vì P = 9 > AVC_min = 2).", "VC = 2×7 + 0,5×49 = 14 + 24,5 = 38,5; TC = 20 + 38,5 = 58,5.", "TR = 9×7 = 63; π = 63 − 58,5 = 4,5 triệu đồng > 0. Vì 9 > ATC_min ≈ 8,32 nên có lãi."]
+      },
+      {
+        "question": "Tính lỗ khi hãng ngừng sản xuất hoàn toàn trong ngắn hạn với FC = 20 triệu đồng.",
+        "answer": "Lỗ 20 triệu đồng (bằng FC)",
+        "steps": ["Khi Q = 0: TR = 0, VC = 0.", "TC = FC + VC = 20 + 0 = 20.", "π = 0 − 20 = −20 triệu đồng."]
+      }
+    ],
+    "summary": [
+      "Hãng cạnh tranh hoàn hảo chọn Q* tại P = MC khi P ≥ AVC_min.",
+      "Lợi nhuận tính bằng TR − TC; hòa vốn ở P = ATC_min.",
+      "Ngắn hạn: nếu AVC_min ≤ P < ATC_min hãng lỗ nhưng vẫn sản xuất; nếu P < AVC_min thì ngừng sản xuất."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 5, mục 5.2 và 5.3 (tối đa hóa lợi nhuận, quyết định cung ứng)",
+      "printPages": "174–188",
+      "pdfPages": "176–190",
+      "note": "Hàm chi phí và số liệu là giả định để minh họa; giáo trình trình bày cùng logic bằng đồ thị."
+    }
+  },
+  {
+    "id": "micro-7-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch07",
+    "title": "Cân bằng dài hạn trong cạnh tranh hoàn hảo",
+    "slug": "can-bang-dai-han-canh-tranh-hoan-hao",
+    "description": "Giải thích quá trình gia nhập và rút lui dẫn tới lợi nhuận kinh tế bằng 0 và giá bằng chi phí bình quân tối thiểu.",
+    "learningObjectives": [
+      "Mô tả cơ chế gia nhập, rút lui trong dài hạn",
+      "Giải thích vì sao cân bằng dài hạn có lợi nhuận kinh tế bằng 0",
+      "Phân biệt lợi nhuận kinh tế và lợi nhuận kế toán"
+    ],
+    "prerequisites": "Hoàn thành bài Tối đa hóa lợi nhuận và quyết định ngừng sản xuất ngắn hạn.",
+    "estimatedMinutes": 14,
+    "difficulty": "Trung bình",
+    "scenario": "Thấy các quán trà sữa gần trường hồ cà phê bán đắt khách, nhiều người mở thêm quán mới. Một thời gian sau giá trà sữa giảm nhẹ, một số quán phải sang nhượng. Cuối cùng có bao nhiêu quán tồn tại và lợi nhuận kinh tế của mỗi quán là bao nhiêu?",
+    "sections": [
+      {
+        "heading": "Gia nhập, rút lui và cân bằng dài hạn",
+        "explanation": "Nếu các hãng trong ngành đang có lợi nhuận kinh tế dương, vốn và hãng mới sẽ gia nhập vì tự do gia nhập. Cung thị trường tăng, giá thị trường giảm dần đến khi các hãng không còn lợi nhuận kinh tế dương. Ngược lại, nếu các hãng bị lỗ kinh tế, một số rút khỏi ngành, cung giảm, giá tăng lên cho đến khi các hãng còn lại hòa vốn. Tại cân bằng dài hạn, mỗi hãng hoạt động ở quy mô tối ưu nơi ATC nhỏ nhất, với P = MC = ATC_min và lợi nhuận kinh tế bằng 0.",
+        "keyPoints": [
+          "Lợi nhuận kinh tế dương ⇒ gia nhập ⇒ cung tăng, giá giảm.",
+          "Lỗ kinh tế ⇒ rút lui ⇒ cung giảm, giá tăng.",
+          "Cân bằng dài hạn: P = MC = ATC_min, lợi nhuận kinh tế = 0."
+        ]
+      },
+      {
+        "heading": "Lợi nhuận kinh tế bằng 0 không có nghĩa là lỗ",
+        "explanation": "Lợi nhuận kinh tế trừ đi cả chi phí cơ hội của vốn và thời gian chủ sở hữu. Khi lợi nhuận kinh tế bằng 0, doanh nghiệp vẫn có lợi nhuận kế toán dương, tức là chủ sở hữu đang nhận được mức lợi tức bình thường như phương án tốt nhất khác. Vì vậy hãng không có động cơ rút lui nhưng cũng không có động cơ để hãng mới ồ ạt gia nhập.",
+        "keyPoints": [
+          "Lợi nhuận kinh tế = lợi nhuận kế toán − chi phí cơ hội.",
+          "Lợi nhuận kinh tế = 0 là mức bình thường trong dài hạn.",
+          "Giá dài hạn bằng chi phí bình quân tối thiểu; hãng sản xuất hiệu quả."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Điều kiện cân bằng dài hạn",
+        "expression": "P = MC = ATC_min;  π kinh tế = 0",
+        "variables": [
+          { "symbol": "P", "meaning": "Giá thị trường dài hạn" },
+          { "symbol": "MC", "meaning": "Chi phí cận biên ở quy mô tối ưu" },
+          { "symbol": "ATC_min", "meaning": "Tổng chi phí bình quân nhỏ nhất" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Quán trà sữa và sự gia nhập",
+        "context": "Giả định mỗi quán có FC = 20, MC = 2 + Q, ATC = 20/Q + 2 + 0,5Q (triệu đồng/ngày), FC gồm cả lương chủ quán theo mức bình thường. ATC_min ≈ 8,32 tại Q ≈ 6,32.",
+        "calculation": "Giả sử giá ban đầu 12 triệu đồng: mỗi quán sản xuất Q* = P − 2 = 10; TR = 120; TC = 20 + 2×10 + 0,5×100 = 20 + 20 + 50 = 90; lợi nhuận kinh tế = 30 triệu đồng/ngày > 0 ⇒ hãng mới gia nhập làm cung tăng, giá giảm. Khi giá còn 8,32 triệu đồng: mỗi quán sản xuất Q* ≈ 6,32; TR ≈ 52,6; TC ≈ 52,6; lợi nhuận kinh tế ≈ 0 ⇒ dừng gia nhập. Nếu giá giảm dưới 2 triệu đồng (dưới AVC_min), hãng rút lui dần.",
+        "interpretation": "Cơ chế gia nhập và rút lui dẫn giá về chi phí bình quân tối thiểu. Số liệu là giả định để luyện cách tính."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi tình huống mô tả khả năng hãng gia nhập hay rút khỏi ngành?",
+      "assumptions": "Hãng cạnh tranh hoàn hảo với ATC_min ≈ 8,32 triệu đồng và AVC_min = 2 triệu đồng (giả định).",
+      "config": {
+        "title": "Gia nhập hay rút lui?",
+        "categories": ["Hãng mới gia nhập", "Hãng rút khỏi ngành"],
+        "items": [
+          { "text": "Giá thị trường 12 triệu đồng cao hơn ATC_min 8,32 triệu, các hãng đang có lợi nhuận kinh tế dương.", "category": 0, "explanation": "Có lợi nhuận kinh tế dương hấp dẫn vốn mới gia nhập ngành." },
+          { "text": "Giá thị trường 1,5 triệu đồng thấp hơn AVC_min 2 triệu, hãng không trang trải nổi chi phí biến đổi.", "category": 1, "explanation": "Giá dưới AVC_min nên hãng ngừng sản xuất và rút khỏi ngành nếu tình trạng kéo dài." },
+          { "text": "Giá thị trường 11 triệu đồng; nhiều sinh viên thấy quán cà phê có lãi nên mở quán mới.", "category": 0, "explanation": "Lợi nhuận dương thu hút hãng mới gia nhập." },
+          { "text": "Giá thị trường 5 triệu đồng kéo dài nhiều tháng, hãng lỗ kinh tế và không có triển vọng hồi phục.", "category": 1, "explanation": "Lỗ kéo dài làm một số hãng rời ngành, giảm cung và đẩy giá lên dần." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Tại cân bằng dài hạn của ngành cạnh tranh hoàn hảo, điều nào sau đây đúng?",
+        "options": ["Các hãng có lợi nhuận kinh tế dương lớn", "P = MC = ATC_min và lợi nhuận kinh tế bằng 0", "Mỗi hãng đặt giá cao hơn đối thủ", "Không có hãng nào sản xuất"],
+        "answerIndex": 1,
+        "explanation": "Gia nhập/rút lui làm giá về ATC_min; hãng chọn Q tại MC = P nên P = MC = ATC_min và lợi nhuận kinh tế bằng 0."
+      },
+      {
+        "question": "Lợi nhuận kinh tế bằng 0 trong dài hạn có nghĩa là gì với chủ doanh nghiệp?",
+        "options": ["Doanh nghiệp thua lỗ và phải đóng cửa", "Chủ doanh nghiệp nhận được mức lợi tức bình thường bằng phương án tốt nhất bị từ bỏ, lợi nhuận kế toán có thể vẫn dương", "Doanh thu bằng 0", "Không có chi phí cơ hội"],
+        "answerIndex": 1,
+        "explanation": "Lợi nhuận kinh tế đã trừ chi phí cơ hội của vốn và lao động chủ sở hữu. Bằng 0 nghĩa là hãng không còn lợi thế vượt trội để hút thêm hãng mới, nhưng chủ vẫn nhận lợi tức bình thường."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một hãng có lợi nhuận kế toán 200 triệu đồng/năm. Nếu chủ hãng đi làm thuê có thể kiếm 150 triệu đồng/năm, và vốn đầu tư có thể gửi tiết kiệm sinh lãi 100 triệu đồng/năm. Tính lợi nhuận kinh tế.",
+        "answer": "Lợi nhuận kinh tế = 200 − 150 − 100 = −50 triệu đồng",
+        "steps": ["Chi phí cơ hội gồm thu nhập bỏ lỡ 150 triệu và lãi vốn bỏ lỡ 100 triệu.", "Tổng chi phí cơ hội = 250 triệu đồng.", "Lợi nhuận kinh tế = 200 − 250 = −50 triệu đồng, thấp hơn phương án tốt nhất khác."]
+      },
+      {
+        "question": "Vì sao ở cân bằng dài hạn không có hãng nào muốn gia nhập thêm nhưng cũng không hãng nào muốn rút ra?",
+        "answer": "Vì lợi nhuận kinh tế bằng 0: hãng mới không có lợi thế vượt trội để vào, còn hãng hiện tại vẫn nhận lợi tức bình thường nên không có lý do rời ngành",
+        "steps": ["Nếu lợi nhuận kinh tế dương, hãng mới sẽ vào làm giá giảm.", "Nếu lợi nhuận kinh tế âm, hãng rút làm giá tăng.", "Cân bằng đạt khi lợi nhuận kinh tế bằng 0, ổn định cả hai phía."]
+      }
+    ],
+    "summary": [
+      "Lợi nhuận kinh tế dương kéo hãng mới gia nhập; thua lỗ làm hãng rút lui.",
+      "Cân bằng dài hạn: P = MC = ATC_min, lợi nhuận kinh tế bằng 0.",
+      "Lợi nhuận kinh tế bằng 0 vẫn cho chủ hãng mức lợi tức bình thường."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 5, mục 5.4 Cân bằng dài hạn của ngành",
+      "printPages": "188–193",
+      "pdfPages": "190–195",
+      "note": "Số liệu ví dụ là giả định; phần phân biệt lợi nhuận kinh tế và kế toán nhấn mạnh theo mục 4.2.1 của giáo trình."
+    }
+  }
+]

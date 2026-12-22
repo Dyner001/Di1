@@ -1,0 +1,438 @@
+[
+  {
+    "id": "macro-5-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch05",
+    "title": "Tổng cầu (AD): vì sao đường dốc xuống và khi nào dịch chuyển",
+    "slug": "tong-cau-ad-duong-doc-xuong-va-dich-chuyen",
+    "description": "Hiểu tổng cầu, ba lý do đường AD dốc xuống và các nhân tố làm AD dịch chuyển.",
+    "learningObjectives": [
+      "Nêu thành phần của tổng cầu và vì sao đường AD dốc xuống",
+      "Phân biệt di chuyển dọc theo AD với dịch chuyển đường AD",
+      "Xác định các cú sốc làm tổng cầu tăng hoặc giảm"
+    ],
+    "prerequisites": "Hoàn thành chương 2 (GDP theo chi tiêu) và chương 3 (mức giá chung).",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Khi mức giá chung trong nước giảm trong lúc các yếu tố khác không đổi, người dân thấy tiền lương thực tế mua được nhiều hơn, lãi suất có xu hướng giảm, hàng xuất khẩu rẻ tương đối — nên tổng lượng hàng hóa dịch vụ người mua sẵn sàng mua tăng. Vì sao toàn bộ chi tiêu của nền kinh tế lại phụ thuộc vào mức giá chung?",
+    "sections": [
+      {
+        "heading": "Tổng cầu và ba hiệu ứng làm AD dốc xuống",
+        "explanation": "Tổng cầu (AD) là tổng lượng hàng hóa và dịch vụ mà hộ gia đình, doanh nghiệp, chính phủ và người nước ngoài muốn mua tại mỗi mức giá chung; các thành phần của nó là C + I + G + X − M. Đường AD dốc xuống về phía phải vì mức giá cao hơn làm giảm lượng cầu tổng thể theo ba lý do: (1) hiệu ứng của cải: giá tăng làm tiền mặt, tiền gửi mất giá trị thực, người dân cảm thấy nghèo hơn và giảm tiêu dùng; (2) hiệu ứng lãi suất: giá tăng làm tăng cầu tiền để giao dịch, đẩy lãi suất lên, làm giảm đầu tư và chi tiêu nhạy cảm với lãi suất (như nhà ở); (3) hiệu ứng tỷ giá: giá trong nước tăng làm hàng xuất khẩu đắt tương đối và hàng nhập rẻ tương đối, giảm xuất khẩu ròng. Cả ba hiệu ứng đều khiến sản lượng được yêu cầu giảm khi mức giá chung tăng.",
+        "keyPoints": [
+          "AD là tổng lượng hàng hóa, dịch vụ được yêu cầu tại mỗi mức giá chung.",
+          "AD dốc xuống do hiệu ứng của cải, lãi suất và tỷ giá.",
+          "Mức giá chung thay đổi gây di chuyển dọc theo đường AD."
+        ]
+      },
+      {
+        "heading": "Dịch chuyển đường AD",
+        "explanation": "Khi một yếu tố ngoài mức giá chung thay đổi, toàn bộ đường AD dịch chuyển. AD dịch phải (tăng) khi: kỳ vọng thu nhập tương lai lạc quan hoặc tài sản tăng làm C tăng; doanh nghiệp lạc quan, lãi suất giảm hoặc chính sách khuyến khích đầu tư làm I tăng; chính phủ tăng chi tiêu hoặc cắt thuế làm G và C tăng; ngân hàng trung ương tăng cung tiền làm lãi suất giảm; kinh tế đối tác tăng trưởng hoặc nội tệ giảm giá làm X tăng. AD dịch trái (giảm) theo chiều ngược lại: lo ngại suy thoái, bất ổn tài sản, tài khóa thắt chặt, cung tiền giảm, thương mại thế giới suy giảm. Cần phân biệt rạch ròi: thay đổi mức giá chung trong nước là biến trên trục tung nên chỉ gây di chuyển dọc theo AD; còn sự kiện làm C, I, G, X, M thay đổi tại mọi mức giá (ví dụ cầu xuất khẩu tăng do kinh tế đối tác tăng trưởng) mới làm AD dịch chuyển.",
+        "keyPoints": [
+          "AD dịch phải khi C, I, G, X tăng (hoặc M giảm) ngoài lý do mức giá.",
+          "Chính sách tài khóa mở rộng và tiền tệ mở rộng làm AD tăng.",
+          "Cú sốc lạc quan hoặc bất định làm C, I thay đổi và AD dịch chuyển."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Đường tổng cầu dùng trong mô hình",
+        "expression": "P = 180 − Y + ΔAD",
+        "variables": [
+          { "symbol": "P", "meaning": "Mức giá chung (điểm chỉ số)" },
+          { "symbol": "Y", "meaning": "Sản lượng thực (nghìn tỷ đồng)" },
+          { "symbol": "ΔAD", "meaning": "Cú sốc dịch chuyển tổng cầu (nghìn tỷ đồng); ΔAD > 0: AD dịch phải, ΔAD < 0: AD dịch trái" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "AD dịch trái khi nền kinh tế lo ngại",
+        "context": "Giả định đường AD ban đầu P = 180 − Y; tổng cung ngắn hạn SRAS P = 20 + Y; sản lượng tiềm năng Y* = 80.",
+        "calculation": "Cân bằng ban đầu: 180 − Y = 20 + Y ⇒ Y = 80; P = 100. Giả sử lo ngại suy thoái làm C và I giảm, cú sốc ΔAD = −20 nên AD mới: P = 160 − Y. Cân bằng ngắn hạn mới: 160 − Y = 20 + Y ⇒ Y = 70; P = 90. Ngược lại, nếu chính phủ kích thích làm ΔAD = +20 (AD mới P = 200 − Y): 200 − Y = 20 + Y ⇒ Y = 90; P = 110.",
+        "interpretation": "Cú sốc cầu âm làm cả sản lượng (80 → 70) và mức giá (100 → 90) giảm nếu tổng cung chưa điều chỉnh; cú sốc dương làm cả hai tăng. Số liệu mô hình là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "ad-as",
+      "question": "Kéo thanh Dịch chuyển tổng cầu AD sang trái rồi sang phải: sản lượng và mức giá cân bằng thay đổi thế nào? Khi AD tăng, giá cân bằng có tăng không?",
+      "assumptions": "Mô hình AD–AS tuyến tính: AD P = 180 − Y + ΔAD; SRAS P = 20 + Y + ΔSRAS; giữ ΔSRAS = 0; sản lượng tiềm năng Y* = 80 (giả định).",
+      "config": { "adShift": 0, "asShift": 0 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Vì sao đường tổng cầu dốc xuống?",
+        "options": ["Vì người tiêu dùng luôn mua nhiều hơn khi giá cao", "Vì mức giá cao làm giảm của cải thực, tăng lãi suất và làm hàng trong nước đắt tương đối", "Vì chính phủ tăng chi tiêu khi giá tăng", "Vì tổng cung không bao giờ thay đổi"],
+        "answerIndex": 1,
+        "explanation": "Ba hiệu ứng: của cải (tiền thực giảm ⇒ C giảm), lãi suất (cầu tiền tăng, lãi suất tăng ⇒ I giảm), tỷ giá (hàng xuất đắt, hàng nhập rẻ ⇒ NX giảm) khiến lượng cầu tổng thể giảm khi P tăng."
+      },
+      {
+        "question": "Sự kiện nào làm đường AD dịch sang trái (không phải di chuyển dọc theo đường)?",
+        "options": ["Mức giá chung trong nước giảm", "Doanh nghiệp bi quan cắt giảm đầu tư và hộ gia đình giảm tiêu dùng", "Chính phủ tăng chi tiêu xây đường", "Ngân hàng trung ương hạ lãi suất"],
+        "answerIndex": 1,
+        "explanation": "Bi quan làm I, C giảm tại mọi mức giá ⇒ AD dịch trái. Giá nội địa giảm là di chuyển dọc theo AD; tăng chi tiêu G và hạ lãi suất làm AD dịch phải."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với AD: P = 180 − Y và SRAS: P = 20 + Y. Nếu một cú sốc làm AD tăng 12 (ΔAD = +12): viết phương trình AD mới và tìm Y, P cân bằng ngắn hạn.",
+        "answer": "AD mới: P = 192 − Y; cân bằng: Y = 86; P = 106",
+        "steps": ["AD mới: P = 180 + 12 − Y = 192 − Y.", "Đặt bằng SRAS: 192 − Y = 20 + Y ⇒ 2Y = 172 ⇒ Y = 86.", "P = 192 − 86 = 106 (kiểm tra SRAS: 20 + 86 = 106)."]
+      },
+      {
+        "question": "Phân loại tác động lên AD: (a) sinh viên kỳ vọng lạc quan về việc làm tương lai; (b) giá xăng trong nước tăng; (c) nước ngoài mua nhiều hàng Việt Nam hơn.",
+        "answer": "(a) C tăng ⇒ AD dịch phải; (b) giá xăng tăng làm chi phí sản xuất tăng (tác động lên tổng cung) và mức giá chung tăng gây di chuyển dọc theo AD, không phải dịch chuyển AD; (c) X tăng ⇒ AD dịch phải",
+        "steps": ["(a) Kỳ vọng thu nhập lạc quan làm tiêu dùng tăng tại mọi mức giá ⇒ AD dịch phải.", "(b) Giá xăng là giá đầu vào: chi phí tăng làm SRAS dịch trái; nếu mức giá chung tăng thì vận động là dọc theo đường AD, không phải dịch chuyển đường AD.", "(c) Cầu xuất khẩu tăng làm NX tăng tại mọi mức giá ⇒ AD dịch phải."]
+      }
+    ],
+    "summary": [
+      "AD là tổng lượng cầu hàng hóa, dịch vụ tại mỗi mức giá chung, gồm C + I + G + X − M.",
+      "Đường AD dốc xuống nhờ hiệu ứng của cải, lãi suất và tỷ giá.",
+      "Yếu tố ngoài giá (kỳ vọng, tài sản, chính sách, thương mại) làm đường AD dịch chuyển."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 20 (Tổng cầu và tổng cung): đường tổng cầu — vì sao dốc xuống và các nguyên nhân dịch chuyển",
+      "printPages": "126–144",
+      "pdfPages": "127–145",
+      "note": "Phương trình AD–AS và số liệu là giả định."
+    }
+  },
+  {
+    "id": "macro-5-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch05",
+    "title": "Tổng cung ngắn hạn và dài hạn",
+    "slug": "tong-cung-ngan-han-va-dai-han",
+    "description": "Phân biệt đường tổng cung ngắn hạn dốc lên với đường tổng cung dài hạn thẳng đứng và các nhân tố dịch chuyển.",
+    "learningObjectives": [
+      "Giải thích vì sao đường tổng cung ngắn hạn dốc lên",
+      "Giải thích vì sao đường tổng cung dài hạn thẳng đứng tại sản lượng tiềm năng",
+      "Phân biệt nguyên nhân làm dịch chuyển SRAS và LRAS"
+    ],
+    "prerequisites": "Hoàn thành bài Tổng cầu (AD): vì sao đường dốc xuống và khi nào dịch chuyển.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Một doanh nghiệp đã ký hợp đồng tiền lương cả năm. Khi giá bán sản phẩm tăng trong ngắn hạn, lợi nhuận tăng nên hãng tăng sản lượng. Nhưng sau vài năm, công nhân đòi tăng lương theo giá, chi phí tăng nên lợi thế đó mất đi. Vì sao tổng cung có “phiên bản” ngắn hạn khác dài hạn?",
+    "sections": [
+      {
+        "heading": "Đường tổng cung ngắn hạn (SRAS) dốc lên",
+        "explanation": "Trong ngắn hạn, sản lượng tăng khi mức giá chung tăng, nên đường tổng cung ngắn hạn dốc lên. Có ba lý thuyết giải thích: (1) tiền lương cứng nhắc: hợp đồng lao động giữ tiền lương danh nghĩa, khi giá tăng tiền lương thực tế giảm, chi phí lao động thực rẻ hơn nên doanh nghiệp thuê thêm lao động, tăng sản lượng; (2) giá cả cứng nhắc: một số giá không điều chỉnh ngay (thực đơn, hợp đồng dài hạn), nên khi chi phí chung tăng, giá bán tương đối của một số hãng thấp hơn và họ tăng sản lượng; (3) nhận thức sai về giá: người sản xuất nhầm tưởng giá sản phẩm của mình tăng tương đối nên tăng sản lượng, nhưng về lâu dài mọi giá tăng cùng tỷ lệ. Ngoài mức giá chung thay đổi (di chuyển dọc theo SRAS), đường SRAS dịch chuyển khi: tiền lương, giá nguyên liệu, năng lượng thay đổi; có cú sốc cung (thiên tai, chiến tranh, hạn chế nguồn cung); kỳ vọng lạm phát thay đổi; số lượng vốn, lao động, công nghệ thay đổi; thuế và trợ cấp sản xuất thay đổi.",
+        "keyPoints": [
+          "SRAS dốc lên: giá tăng ⇒ sản lượng tăng trong ngắn hạn.",
+          "Ba lý thuyết: tiền lương cứng nhắc, giá cứng nhắc, nhận thức sai.",
+          "SRAS dịch khi tiền lương, nguyên liệu, cú sốc cung, kỳ vọng thay đổi."
+        ]
+      },
+      {
+        "heading": "Đường tổng cung dài hạn (LRAS) thẳng đứng",
+        "explanation": "Trong dài hạn, tiền lương và giá cả linh hoạt hoàn toàn, điều chỉnh theo mức giá chung. Mức giá chung tăng gấp đôi về lâu dài chỉ làm tiền lương và mọi chi phí danh nghĩa tăng gấp đôi, không làm tăng sản lượng thực. Sản lượng dài hạn được quyết định bởi các yếu tố thực: vốn, lao động, tài nguyên thiên nhiên và công nghệ (kiến thức) — chính là sản lượng tiềm năng. Vì vậy LRAS là đường thẳng đứng tại Y*. Mức giá chung dài hạn phụ thuộc tổng cầu (phía tiền tệ), còn sản lượng dài hạn phụ thuộc tổng cung (phía thực). Đường LRAS dịch phải khi nguồn lực tăng (lao động tăng, vốn tích lũy) hoặc công nghệ tiến bộ; dịch trái khi năng lực sản xuất bị phá hủy (chiến tranh, thiên tai lớn, di cư ồ ạt).",
+        "keyPoints": [
+          "LRAS thẳng đứng tại sản lượng tiềm năng Y*.",
+          "Dài hạn: biến danh nghĩa không tác động Y, chỉ tác động mức giá.",
+          "LRAS dịch phải khi vốn, lao động, tài nguyên, công nghệ tăng."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Đường tổng cung ngắn hạn dùng trong mô hình",
+        "expression": "P = 20 + Y + ΔSRAS",
+        "variables": [
+          { "symbol": "P", "meaning": "Mức giá chung" },
+          { "symbol": "Y", "meaning": "Sản lượng thực" },
+          { "symbol": "ΔSRAS", "meaning": "Cú sốc dịch chuyển tổng cung ngắn hạn; ΔSRAS > 0: đường dịch lên/trái (bất lợi), ΔSRAS < 0: đường dịch xuống/phải (có lợi)" }
+        ]
+      },
+      {
+        "name": "Đường tổng cung dài hạn",
+        "expression": "Y = Y* (đường thẳng đứng)",
+        "variables": [
+          { "symbol": "Y*", "meaning": "Sản lượng tiềm năng do vốn, lao động, công nghệ quyết định" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "AD tăng và quá trình điều chỉnh về dài hạn",
+        "context": "Giả định AD: P = 180 − Y; SRAS: P = 20 + Y + ΔSRAS; Y* = 80. Ban đầu ΔSRAS = 0.",
+        "calculation": "Ban đầu: 180 − Y = 20 + Y ⇒ Y = 80, P = 100 (trùng Y*). Giả sử nhu cầu mạnh làm AD tăng 20: AD mới P = 200 − Y. Ngắn hạn (SRAS chưa dịch): 200 − Y = 20 + Y ⇒ Y = 90, P = 110. Về lâu dài, giá và tiền lương tăng: muốn SRAS đi qua điểm trên AD mới tại Y* = 80 (P = 200 − 80 = 120), cần 120 = 20 + 80 + ΔSRAS ⇒ ΔSRAS = +20, tức SRAS mới P = 40 + Y. Cân bằng dài hạn: 200 − Y = 40 + Y ⇒ Y = 80, P = 120.",
+        "interpretation": "Ngắn hạn sản lượng vượt tiềm năng (90 so với 80); dài hạn sản lượng quay về Y* = 80 còn mức giá tăng thêm (100 → 120). Số liệu mô hình là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi ý sau thuộc về tổng cung ngắn hạn (SRAS) hay tổng cung dài hạn (LRAS)?",
+      "assumptions": "Phân loại theo lý thuyết AD–AS chuẩn trong ngắn hạn và dài hạn.",
+      "config": {
+        "title": "SRAS hay LRAS?",
+        "categories": ["Tổng cung ngắn hạn (SRAS)", "Tổng cung dài hạn (LRAS)"],
+        "items": [
+          { "text": "Đường dốc lên vì tiền lương danh nghĩa chưa điều chỉnh kịp khi giá tăng.", "category": 0, "explanation": "Tiền lương cứng nhắc là một lý thuyết giải thích SRAS dốc lên." },
+          { "text": "Đường thẳng đứng tại sản lượng tiềm năng, phụ thuộc vốn, lao động và công nghệ.", "category": 1, "explanation": "Dài hạn giá và lương linh hoạt; sản lượng do các yếu tố thực quyết định." },
+          { "text": "Giá năng lượng thế giới tăng làm chi phí sản xuất tăng và đường này dịch sang trái.", "category": 0, "explanation": "Cú sốc chi phí làm SRAS dịch trái (lên). LRAS không dịch do giá năng lượng tăng ngắn hạn, trừ khi nó làm giảm năng lực sản xuất lâu dài." },
+          { "text": "Cải tiến công nghệ và tăng lực lượng lao động làm đường này dịch sang phải.", "category": 1, "explanation": "Tăng năng lực sản xuất dài hạn dịch LRAS sang phải (đồng thời cũng dịch SRAS)." },
+          { "text": "Khi mức giá chung tăng, các hãng tăng sản lượng vì giá bán cao hơn trong khi chi phí danh nghĩa chưa kịp tăng.", "category": 0, "explanation": "Đây là di chuyển dọc theo SRAS: tiền lương/giá cứng nhắc làm sản lượng tăng trong ngắn hạn." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Vì sao đường tổng cung dài hạn thẳng đứng?",
+        "options": ["Vì trong dài hạn tiền lương và giá cả hoàn toàn linh hoạt, sản lượng thực do vốn, lao động, công nghệ quyết định", "Vì mọi doanh nghiệp không thể tăng sản lượng", "Vì tổng cầu không bao giờ thay đổi", "Vì lạm phát luôn bằng 0"],
+        "answerIndex": 0,
+        "explanation": "Dài hạn, mức giá chỉ ảnh hưởng biến danh nghĩa; sản lượng thực đạt mức tiềm năng phụ thuộc nguồn lực thực và công nghệ, nên LRAS thẳng đứng."
+      },
+      {
+        "question": "Cú sốc nào trực tiếp làm đường tổng cung ngắn hạn dịch sang trái (lên trên)?",
+        "options": ["Chính phủ giảm thuế thu nhập cá nhân", "Giá xăng dầu, điện tăng mạnh", "Ngân hàng trung ương hạ lãi suất", "Niềm tin tiêu dùng tăng"],
+        "answerIndex": 1,
+        "explanation": "Giá đầu vào năng lượng tăng làm chi phí sản xuất tăng ⇒ SRAS dịch trái (bất lợi). Các lựa chọn còn lại tác động chủ yếu lên AD."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giải thích vì sao trong ngắn hạn giá tăng có thể làm doanh nghiệp tăng sản lượng, nhưng dài hạn thì không.",
+        "answer": "Ngắn hạn một số chi phí danh nghĩa (lương, giá niêm yết) chưa kịp tăng hoặc doanh nghiệp nhận thức sai giá tương đối nên thấy có lời và tăng sản lượng; dài hạn lương và chi phí điều chỉnh theo giá, sản lượng trở về mức tiềm năng Y*",
+        "steps": ["Ngắn hạn: tiền lương cứng nhắc, giá cứng nhắc, nhận thức sai ⇒ lượng cung tăng khi P tăng (dọc theo SRAS).", "Dài hạn: lương và chi phí tăng theo giá, kỳ vọng được điều chỉnh.", "Sản lượng trở về mức quyết định bởi nguồn lực thực Y* (LRAS thẳng đứng)."]
+      },
+      {
+        "question": "Với AD: P = 180 − Y, SRAS: P = 20 + Y, Y* = 80, ban đầu cân bằng tại Y = 80, P = 100. Nếu cải tiến công nghệ làm Y* tăng lên 100 (LRAS dịch phải) nhưng AD và SRAS chưa dịch: cân bằng ngắn hạn hiện tại là bao nhiêu? Khoảng cách sản lượng so với tiềm năng mới là bao nhiêu?",
+        "answer": "Cân bằng ngắn hạn vẫn Y = 80, P = 100. Khoảng cách = (80 − 100)/100 × 100% = −20%",
+        "steps": ["LRAS dịch phải tới Y* = 100; AD và SRAS chưa thay đổi nên giao điểm hiện tại vẫn là Y = 80, P = 100.", "Khoảng cách sản lượng = (Y − Y*)/Y* × 100% = (80 − 100)/100 × 100% = −20%.", "Thực tế tăng năng lực sản xuất thường kéo theo AD và SRAS tăng dần; ý chính là LRAS dịch chuyển đã thay đổi chuẩn so sánh sản lượng tiềm năng."]
+      }
+    ],
+    "summary": [
+      "SRAS dốc lên do tiền lương/giá cứng nhắc và nhận thức sai; dịch khi chi phí đầu vào, cú sốc cung, kỳ vọng thay đổi.",
+      "LRAS thẳng đứng tại Y* do vốn, lao động, công nghệ; giá cả linh hoạt hoàn toàn trong dài hạn.",
+      "Mức giá dài hạn chủ yếu do AD quyết định; sản lượng dài hạn do AS quyết định."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 20 (Tổng cầu và tổng cung): đường tổng cung ngắn hạn và đường tổng cung dài hạn",
+      "printPages": "126–144",
+      "pdfPages": "127–145",
+      "note": "Phương trình minh họa là giả định."
+    }
+  },
+  {
+    "id": "macro-5-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch05",
+    "title": "Cân bằng AD–AS, khoảng cách sản lượng và điều chỉnh dài hạn",
+    "slug": "can-bang-ad-as-khoang-cach-san-luong-va-dieu-chinh-dai-han",
+    "description": "Xác định cân bằng ngắn hạn, tính khoảng cách sản lượng và hiểu cơ chế tự điều chỉnh về sản lượng tiềm năng trong dài hạn.",
+    "learningObjectives": [
+      "Tìm sản lượng và mức giá cân bằng từ AD và SRAS",
+      "Tính khoảng cách sản lượng theo phần trăm sản lượng tiềm năng",
+      "Mô tả điều chỉnh dài hạn của tiền lương, SRAS và kết luận về trung tính của tiền tệ"
+    ],
+    "prerequisites": "Hoàn thành hai bài Tổng cầu (AD) và Tổng cung ngắn hạn, dài hạn.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Một nền kinh tế rơi vào cú sốc cầu tiêu cực: hàng bán chậm, hãng cắt giảm sản lượng và sa thải lao động. Giá bán không giảm ngay do thực đơn cứng nhắc. Nhưng nếu suy yếu kéo dài, người lao động chấp nhận lương thấp hơn hoặc thất nghiệp tăng; dần dần chi phí giảm và hoạt động sản xuất phục hồi. Mô hình AD–AS mô tả quá trình này ra sao?",
+    "sections": [
+      {
+        "heading": "Cân bằng ngắn hạn và khoảng cách sản lượng",
+        "explanation": "Cân bằng ngắn hạn là giao điểm của đường AD và đường SRAS: tại mức giá chung và sản lượng đó, lượng cầu tổng thể bằng lượng cung tổng thể. Khoảng cách sản lượng được tính theo phần trăm so với sản lượng tiềm năng: nếu Y < Y*, nền kinh tế có khoảng cách suy thoái (recessionary gap) — nhiều người thất nghiệp, nhà máy dư công suất, áp lực giảm giá và giảm lương. Nếu Y > Y*, nền kinh tế có khoảng cách lạm phát (inflationary gap) — sản xuất vượt năng lực bền vững, giá và lương có xu hướng tăng. Cần nhớ Y* là mức sản lượng tối đa bền vững, không phải mức tối đa tuyệt đối mà nền kinh tế có thể đạt trong vài tháng.",
+        "keyPoints": [
+          "Cân bằng ngắn hạn: AD cắt SRAS.",
+          "Khoảng cách sản lượng (%) = (Y − Y*)/Y* × 100%.",
+          "Y < Y*: khoảng cách suy thoái; Y > Y*: khoảng cách lạm phát."
+        ]
+      },
+      {
+        "heading": "Điều chỉnh về dài hạn",
+        "explanation": "Khi có khoảng cách suy thoái, tiền lương và chi phí đầu vào dần giảm hoặc chậm tăng, kỳ vọng lạm phát hạ xuống → đường SRAS dịch sang phải (xuống dưới) cho tới khi sản lượng trở về Y*. Khi có khoảng cách lạm phát, tiền lương và chi phí tăng, kỳ vọng lạm phát tăng → SRAS dịch sang trái (lên trên) cho tới khi sản lượng trở lại Y*. Kết quả: trong dài hạn, sản lượng trở về mức tiềm năng Y* bất kể cú sốc cầu, còn mức giá chung thay đổi vĩnh viễn theo hướng cú sốc cầu. Đây là biểu hiện của tính trung tính của tiền tệ trong dài hạn: thay đổi tổng cầu danh nghĩa chỉ thay đổi mức giá dài hạn, không thay đổi sản lượng thực dài hạn. Quá trình tự điều chỉnh có thể rất chậm, nên chính sách ổn định (tài khóa, tiền tệ) được xem xét để rút ngắn suy thoái hoặc hạ nhiệt lạm phát.",
+        "keyPoints": [
+          "Suy thoái ⇒ lương/chi phí giảm ⇒ SRAS dịch phải ⇒ Y về Y* ở mức giá thấp hơn.",
+          "Lạm phát ⇒ lương/chi phí tăng ⇒ SRAS dịch trái ⇒ Y về Y* ở mức giá cao hơn.",
+          "Dài hạn: cú sốc cầu thay đổi mức giá, không thay đổi sản lượng thực."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Khoảng cách sản lượng",
+        "expression": "Output gap (%) = (Y − Y*) / Y* × 100%",
+        "variables": [
+          { "symbol": "Y", "meaning": "Sản lượng cân bằng ngắn hạn thực tế" },
+          { "symbol": "Y*", "meaning": "Sản lượng tiềm năng" }
+        ]
+      },
+      {
+        "name": "Cân bằng ngắn hạn",
+        "expression": "AD: P = 180 − Y + ΔAD;  SRAS: P = 20 + Y + ΔSRAS;  Y* = 80",
+        "variables": [
+          { "symbol": "ΔAD", "meaning": "Cú sốc tổng cầu" },
+          { "symbol": "ΔSRAS", "meaning": "Cú sốc tổng cung ngắn hạn" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Cú sốc cầu âm và điều chỉnh dài hạn",
+        "context": "AD: P = 180 − Y; SRAS: P = 20 + Y; Y* = 80. Giả định cú sốc ΔAD = −20.",
+        "calculation": "AD mới: P = 160 − Y. Ngắn hạn: 160 − Y = 20 + Y ⇒ Y = 70; P = 90. Khoảng cách: (70 − 80)/80 × 100% = −12,5% (khoảng cách suy thoái). Dài hạn: để sản lượng trở về Y* = 80, mức giá trên AD mới tại Y* là P = 160 − 80 = 80. SRAS phải đi qua (80; 80): 80 = 20 + 80 + ΔSRAS ⇒ ΔSRAS = −20, tức SRAS mới P = Y. Cân bằng dài hạn: 160 − Y = Y ⇒ Y = 80; P = 80.",
+        "interpretation": "Sản lượng quay về tiềm năng 80, nhưng mức giá dài hạn giảm từ 100 xuống 80. Trong thực tế quá trình này cần thời gian vì lương và giá rất “ì”. Số liệu là giả định."
+      },
+      {
+        "title": "Cú sốc cầu dương",
+        "context": "Cùng mô hình, giả định ΔAD = +20.",
+        "calculation": "AD mới: P = 200 − Y. Ngắn hạn: 200 − Y = 20 + Y ⇒ Y = 90; P = 110. Khoảng cách: (90 − 80)/80 = +12,5% (khoảng cách lạm phát). Dài hạn: tại Y* = 80, AD mới cho P = 120; SRAS cần ΔSRAS = +20 (P = 40 + Y). Cân bằng dài hạn: 200 − Y = 40 + Y ⇒ Y = 80; P = 120.",
+        "interpretation": "Sản lượng trở về 80 nhưng mức giá dài hạn tăng từ 100 lên 120 — minh họa trung tính dài hạn của cú sốc danh nghĩa. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "ad-as",
+      "question": "Đặt AD = −20 rồi AD = +20 (giữ SRAS = 0): đọc khoảng cách sản lượng và trạng thái. Sau đó thử đưa SRAS về đúng giá trị để Y trở lại Y* = 80 — mức giá dài hạn thay đổi thế nào?",
+      "assumptions": "AD P = 180 − Y + ΔAD; SRAS P = 20 + Y + ΔSRAS; Y* = 80 (giả định). Cơ chế điều chỉnh dài hạn được mô tả bằng quan hệ SRAS dịch chuyển để đi qua Y* trên đường AD.",
+      "config": { "adShift": 0, "asShift": 0 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Với AD: P = 180 − Y, SRAS: P = 20 + Y, Y* = 80. Nếu ΔAD = −20, khoảng cách sản lượng ngắn hạn là:",
+        "options": ["+12,5% (khoảng cách lạm phát)", "−12,5% (khoảng cách suy thoái)", "−25%", "0%"],
+        "answerIndex": 1,
+        "explanation": "AD mới P = 160 − Y ⇒ Y = 70, P = 90. Khoảng cách = (70 − 80)/80 × 100% = −12,5% ⇒ khoảng cách suy thoái."
+      },
+      {
+        "question": "Điều gì xảy ra trong dài hạn khi nền kinh tế đang có khoảng cách suy thoái (không có chính sách can thiệp)?",
+        "options": ["Tiền lương và chi phí giảm dần, SRAS dịch sang phải và sản lượng trở về Y*", "AD tự dịch sang trái mãi mãi", "LRAS dịch sang trái làm sản lượng tiềm năng giảm", "Mức giá tăng vô hạn"],
+        "answerIndex": 0,
+        "explanation": "Thất nghiệp cao tạo áp lực giảm lương; chi phí giảm làm SRAS dịch phải (xuống dưới), sản lượng tăng về Y* ở mức giá thấp hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với AD: P = 180 − Y, SRAS: P = 20 + Y, Y* = 80. Giả sử ΔAD = +30. Tìm Y, P cân bằng ngắn hạn, khoảng cách sản lượng và hướng điều chỉnh dài hạn.",
+        "answer": "Y = 95; P = 115; khoảng cách = +18,75% (khoảng cách lạm phát); dài hạn chi phí và lương tăng ⇒ SRAS dịch trái/ lên trên, sản lượng trở về 80 tại mức giá cao hơn (P = 130)",
+        "steps": ["AD mới: P = 210 − Y.", "210 − Y = 20 + Y ⇒ Y = 95; P = 115.", "Khoảng cách = (95 − 80)/80 × 100% = +18,75%.", "Dài hạn: tại Y* = 80, AD mới cho P = 130; SRAS dịch trái/ lên (ΔSRAS = +30: P = 50 + Y) ⇒ cân bằng dài hạn Y = 80, P = 130."]
+      },
+      {
+        "question": "Một nền kinh tế có sản lượng tiềm năng 500 nghìn tỷ, sản lượng thực tế 475 nghìn tỷ. Tính khoảng cách sản lượng và cho biết loại khoảng cách. Nếu sản lượng thực tăng lên 525 nghìn tỷ thì sao?",
+        "answer": "475: (475 − 500)/500 × 100% = −5% (khoảng cách suy thoái). 525: (525 − 500)/500 × 100% = +5% (khoảng cách lạm phát)",
+        "steps": ["Khoảng cách = (Y − Y*)/Y* × 100%.", "Y = 475: (−25/500) × 100% = −5% ⇒ suy thoái.", "Y = 525: (+25/500) × 100% = +5% ⇒ lạm phát."]
+      }
+    ],
+    "summary": [
+      "Cân bằng ngắn hạn là giao điểm AD–SRAS; khoảng cách sản lượng đo bằng % so với Y*.",
+      "Khoảng cách suy thoái làm lương, chi phí giảm ⇒ SRAS dịch phải ⇒ Y về Y* ở giá thấp hơn.",
+      "Khoảng cách lạm phát làm lương, chi phí tăng ⇒ SRAS dịch trái ⇒ Y về Y* ở giá cao hơn.",
+      "Dài hạn, cú sốc tổng cầu chỉ tác động mức giá, không tác động sản lượng thực."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 20 (Tổng cầu và tổng cung): cân bằng ngắn hạn và dài hạn, hai nguyên nhân biến động kinh tế",
+      "printPages": "126–144",
+      "pdfPages": "127–145",
+      "note": "Phương trình và số liệu là giả định."
+    }
+  },
+  {
+    "id": "macro-5-4",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch05",
+    "title": "Cú sốc tổng cầu và tổng cung",
+    "slug": "cu-soc-tong-cau-va-tong-cung",
+    "description": "Phân tích cú sốc cầu, cú sốc cung bất lợi (lạm phát kèm suy thoái), cú sốc cung có lợi và sự đánh đổi của chính sách.",
+    "learningObjectives": [
+      "Phân biệt cú sốc tổng cầu và cú sốc tổng cung qua tác động lên Y và P",
+      "Giải thích lạm phát kèm suy thoái (stagflation) do cú sốc cung bất lợi",
+      "Nhận diện sự đánh đổi mà nhà hoạch định chính sách gặp phải trước cú sốc cung"
+    ],
+    "prerequisites": "Hoàn thành bài Cân bằng AD–AS, khoảng cách sản lượng và điều chỉnh dài hạn.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Hai cú sốc lớn trong lịch sử kinh tế: đại dịch làm chi tiêu tiêu dùng và đầu tư đổ vỡ (cú sốc cầu âm), và giá dầu thế giới tăng vọt năm 1973–1974 làm chi phí sản xuất tăng trên toàn thế giới (cú sốc cung bất lợi). Cả hai đều làm sản lượng giảm, nhưng mức giá lại phản ứng trái chiều. Vì sao vậy?",
+    "sections": [
+      {
+        "heading": "Cú sốc tổng cầu",
+        "explanation": "Cú sốc tổng cầu làm đường AD dịch chuyển. Cú sốc cầu âm (AD dịch trái) — do dịch bệnh, bất ổn tài chính, chính sách thắt chặt, bi quan — làm sản lượng giảm và mức giá giảm ngắn hạn. Cú sốc cầu dương (AD dịch phải) — do lạc quan, chính sách kích thích, bong bóng tài sản — làm sản lượng tăng và mức giá tăng ngắn hạn. Đặc điểm nhận dạng: sản lượng và mức giá biến động cùng chiều. Về dài hạn, cơ chế điều chỉnh của SRAS đưa sản lượng trở về Y*, chỉ còn mức giá thay đổi (trừ khi cú sốc cũng làm thay đổi chính sản lượng tiềm năng, ví dụ đại dịch phá hủy năng lực sản xuất). Mức độ kéo dài của cú sốc cầu phụ thuộc rất nhiều vào kỳ vọng và chính sách: cú sốc cung tiền hoặc chi tiêu tạm thời có thể đảo ngược; còn tổn thất niềm tin hoặc khủng hoảng tài chính có thể để lại di chứng lâu dài đối với Y*.",
+        "keyPoints": [
+          "Cú sốc cầu: Y và P biến động cùng chiều.",
+          "Cú sốc cầu âm gây suy thoái kèm giảm phát nhẹ; cú sốc cầu dương gây bùng nổ kèm lạm phát.",
+          "Dài hạn Y trở về Y*; P thay đổi vĩnh viễn."
+        ]
+      },
+      {
+        "heading": "Cú sốc tổng cung và sự đánh đổi chính sách",
+        "explanation": "Cú sốc tổng cung ngắn hạn bất lợi (SRAS dịch lên/trái, ΔSRAS > 0) — giá nguyên liệu tăng, thiên tai, chiến tranh, hạn chế nguồn cung nhập khẩu — đồng thời đẩy mức giá lên và sản lượng xuống. Hiện tượng này gọi là lạm phát kèm suy thoái (stagflation): khó xử cho chính sách vì kích cầu (AD dịch phải) có thể đưa sản lượng trở về gần Y* nhưng đẩy giá lên cao hơn nữa; thắt chặt (AD dịch trái) hạ lạm phát nhưng làm suy thoái sâu thêm. Nếu cú sốc chỉ tạm thời và không làm giảm Y*, khi điều kiện bình thường trở lại SRAS sẽ tự dịch về (giá đầu vào hạ) và nền kinh tế phục hồi không cần đánh đổi. Cú sốc cung có lợi (SRAS dịch xuống/phải, ΔSRAS < 0) — công nghệ mới, giá năng lượng giảm — làm sản lượng tăng và giá giảm, cả hai đều tốt. Lưu ý: cú sốc cung bất lợi có thể làm tăng thất nghiệp và giảm lương thực tế; chính sách “thích ứng” chấp nhận lạm phát một lần để tránh suy thoái sâu khác với chống lạm phát quyết liệt.",
+        "keyPoints": [
+          "Cú sốc cung bất lợi: Y giảm, P tăng ⇒ lạm phát kèm suy thoái.",
+          "Cú sốc cung có lợi: Y tăng, P giảm.",
+          "Chính sách kích cầu trước cú sốc cung bất lợi đánh đổi lạm phát cao hơn để giảm suy thoái."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Mô hình AD–AS dùng trong bài",
+        "expression": "AD: P = 180 − Y + ΔAD;  SRAS: P = 20 + Y + ΔSRAS;  Y* = 80",
+        "variables": [
+          { "symbol": "ΔAD", "meaning": "Cú sốc tổng cầu; > 0 dịch phải, < 0 dịch trái" },
+          { "symbol": "ΔSRAS", "meaning": "Cú sốc tổng cung ngắn hạn; > 0 dịch lên/trái (bất lợi), < 0 dịch xuống/phải (có lợi)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Cú sốc cầu âm mạnh",
+        "context": "AD: P = 180 − Y; SRAS: P = 20 + Y; Y* = 80. Giả định ΔAD = −30.",
+        "calculation": "AD mới: P = 150 − Y. 150 − Y = 20 + Y ⇒ Y = 65; P = 85. Khoảng cách: (65 − 80)/80 × 100% = −18,75%.",
+        "interpretation": "Y giảm 15 nghìn tỷ, P giảm 15 điểm: sản lượng và giá cùng giảm — dấu hiệu cú sốc cầu âm. Số liệu là giả định."
+      },
+      {
+        "title": "Cú sốc cung bất lợi (stagflation)",
+        "context": "Giữ ΔAD = 0, giả định giá nguyên liệu nhập khẩu tăng làm ΔSRAS = +20.",
+        "calculation": "SRAS mới: P = 40 + Y. Cân bằng: 180 − Y = 40 + Y ⇒ Y = 70; P = 110. Khoảng cách: (70 − 80)/80 × 100% = −12,5%.",
+        "interpretation": "Y giảm trong khi P tăng từ 100 lên 110: lạm phát kèm suy thoái. Nếu chính phủ kích cầu ΔAD = +20 để kéo Y về 80: AD mới P = 200 − Y; cân bằng 200 − Y = 40 + Y ⇒ Y = 80, P = 120 — sản lượng phục hồi nhưng giá tăng thêm (120 so với 110). Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "ad-as",
+      "question": "Thử ΔAD = −30 và +30 (giữ SRAS = 0): Y và P thay đổi cùng chiều hay ngược chiều? Sau đó đặt ΔAD = 0, kéo SRAS lên +20 rồi xuống −20: dấu hiệu nào cho biết cú sốc cung bất lợi/lợi?",
+      "assumptions": "AD P = 180 − Y + ΔAD; SRAS P = 20 + Y + ΔSRAS; Y* = 80 (giả định). ΔSRAS > 0 là cú sốc cung bất lợi (đường dịch lên/trái).",
+      "config": { "adShift": 0, "asShift": 0 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Sản lượng giảm đồng thời mức giá chung tăng trong ngắn hạn. Cú sốc nào phù hợp nhất?",
+        "options": ["Cú sốc tổng cầu dương", "Cú sốc tổng cầu âm", "Cú sốc tổng cung ngắn hạn bất lợi", "Cải tiến công nghệ làm LRAS dịch phải"],
+        "answerIndex": 2,
+        "explanation": "Cú sốc cung bất lợi (SRAS dịch lên/trái) làm Y giảm và P tăng (stagflation). Cú sốc cầu làm Y và P cùng chiều; công nghệ tốt làm Y tăng, P giảm."
+      },
+      {
+        "question": "Trước cú sốc cung bất lợi, nếu ngân hàng trung ương kích thích tổng cầu để kéo sản lượng về Y*, hệ quả là:",
+        "options": ["Sản lượng về gần Y* nhưng mức giá cao hơn so với không kích thích", "Sản lượng và mức giá đều giảm mạnh", "Mức giá trở về mức cũ ngay lập tức", "LRAS dịch phải"],
+        "answerIndex": 0,
+        "explanation": "AD dịch phải cắt SRAS (đã dịch trái) tại sản lượng cao hơn nhưng mức giá cao hơn nữa — chính sách đánh đổi giữa suy thoái và lạm phát."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với AD: P = 180 − Y, SRAS: P = 20 + Y, Y* = 80. Giả sử giá năng lượng giảm làm ΔSRAS = −20. Tìm Y, P cân bằng ngắn hạn và khoảng cách sản lượng.",
+        "answer": "SRAS mới P = Y; cân bằng: 180 − Y = Y ⇒ Y = 90; P = 90; khoảng cách = (90 − 80)/80 = +12,5%",
+        "steps": ["SRAS mới: P = 20 + Y − 20 = Y.", "180 − Y = Y ⇒ Y = 90; P = 90.", "Khoảng cách = (90 − 80)/80 × 100% = +12,5%: Y tăng, P giảm — cú sốc cung có lợi."]
+      },
+      {
+        "question": "Phân loại và giải thích: (a) dịch bệnh làm người dân ở nhà, chi tiêu khách sạn, du lịch sụt giảm; (b) hạn hán làm giảm sản lượng nông nghiệp và tăng giá lương thực; (c) chính phủ giảm thuế cho hộ gia đình.",
+        "answer": "(a) cú sốc cầu âm: C giảm ⇒ AD dịch trái ⇒ Y giảm, P giảm ngắn hạn; (b) cú sốc cung bất lợi: SRAS dịch trái ⇒ Y giảm, P tăng; (c) cú sốc cầu dương: thu nhập khả dụng tăng ⇒ C tăng ⇒ AD dịch phải ⇒ Y tăng, P tăng ngắn hạn",
+        "steps": ["(a) Tác động vào tiêu dùng dịch vụ ⇒ AD dịch trái.", "(b) Tác động vào năng lực và chi phí sản xuất ⇒ SRAS dịch trái (lên).", "(c) Chính sách thuế làm tiêu dùng tăng tại mọi mức giá ⇒ AD dịch phải."]
+      }
+    ],
+    "summary": [
+      "Cú sốc cầu làm Y và P biến động cùng chiều; dài hạn Y trở về Y*, P thay đổi vĩnh viễn.",
+      "Cú sốc cung bất lợi làm Y giảm, P tăng (lạm phát kèm suy thoái); cú sốc cung có lợi làm Y tăng, P giảm.",
+      "Trước cú sốc cung bất lợi, kích cầu phải đánh đổi lạm phát cao hơn; cú sốc tạm thời có thể tự khắc phục."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 20 (Tổng cầu và tổng cung): hai nguyên nhân gây biến động kinh tế — dịch chuyển tổng cầu và dịch chuyển tổng cung",
+      "printPages": "126–144",
+      "pdfPages": "127–145",
+      "note": "Ví dụ lịch sử được diễn giải ở mức khái quát; phương trình và số liệu là giả định."
+    }
+  }
+]

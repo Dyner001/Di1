@@ -83,3 +83,15 @@
   .visitor-preview-page .market-image-band img { order:1; }
   .home-page .hero-photo-card img { height:82px; }
 }
+
+@media (max-width: 600px) {
+  .student-lesson-page .lesson-shell { padding: 16px 12px 48px; }
+  .student-lesson-page .lesson-simulation { padding: 16px 12px; }
+  .student-lesson-page .lesson-formula { padding: 14px 10px; font-size: 17px; }
+  .student-lesson-page .lesson-example, .student-lesson-page .lesson-check, .student-lesson-page .lesson-exercise { padding: 14px 12px; }
+  .student-lesson-page .lesson-navigation .button { width: 100%; text-align: center; }
+  .sim-game-row { grid-template-columns: repeat(2, minmax(120px, 1fr)); }
+  .sim-game-controls { grid-template-columns: 1fr; }
+  .sim-classify-actions .button { flex: 1 1 100%; text-align: left; }
+  .lesson-keypoints { padding: 12px 12px 12px 28px; }
+}

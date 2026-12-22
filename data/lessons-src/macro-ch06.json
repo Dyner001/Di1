@@ -1,0 +1,470 @@
+[
+  {
+    "id": "macro-6-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch06",
+    "title": "Chính sách tài khóa: chi tiêu, thuế và cán cân ngân sách",
+    "slug": "chinh-sach-tai-khoa-chi-tieu-thue-va-can-can-ngan-sach",
+    "description": "Hiểu ngân sách chính phủ, phân biệt chi mua hàng hóa dịch vụ với chi chuyển khoản và nhận diện chính sách tài khóa mở rộng hay thắt chặt.",
+    "learningObjectives": [
+      "Phân biệt thu ngân sách, chi mua hàng hóa dịch vụ, chi chuyển khoản và trả lãi",
+      "Tính cán cân ngân sách và nhận diện thặng dư, thâm hụt",
+      "Xác định chính sách tài khóa mở rộng hoặc thắt chặt trong tình huống cụ thể"
+    ],
+    "prerequisites": "Hoàn thành chương 2 (GDP theo chi tiêu) và chương 5 (tổng cầu).",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Khi nền kinh tế chững lại, một bộ trưởng đề xuất giảm thuế thu nhập cá nhân và tăng chi xây cao tốc. Khi lạm phát tăng cao, bộ trưởng tài chính lại đề xuất cắt chi thường xuyên và tăng thuế tiêu thụ đặc biệt. Cả hai đều là chính sách tài khóa — nhưng theo hai hướng trái ngược. Dựa vào đâu để phân biệt và đánh giá chúng?",
+    "sections": [
+      {
+        "heading": "Ngân sách chính phủ: thu, chi và cán cân",
+        "explanation": "Ngân sách chính phủ ghi thu và chi của khu vực công trong một năm. Thu ngân sách chủ yếu đến từ thuế: thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp, thuế giá trị gia tăng (VAT), thuế tiêu thụ đặc biệt, thuế xuất nhập khẩu, phí và lệ phí. Chi ngân sách gồm: (1) chi mua hàng hóa và dịch vụ (lương công chức, quốc phòng, giáo dục, y tế công, xây dựng đường sá) — thành phần G trong GDP; (2) chi chuyển khoản như trợ cấp thất nghiệp, trợ cấp xã hội, hỗ trợ hộ nghèo — không mua hàng hóa hiện tại nên không tính vào G, nhưng làm tăng thu nhập khả dụng của hộ gia đình và gián tiếp làm tăng C; (3) chi trả lãi nợ công. Cán cân ngân sách = thu − chi. Nếu thu lớn hơn chi là thặng dư; thu nhỏ hơn chi là thâm hụt; bằng nhau là cân bằng. Thường quy mô chi, thu và thâm hụt được so với GDP để thấy gánh nặng tương đối.",
+        "keyPoints": [
+          "Cán cân ngân sách = thu ngân sách − chi ngân sách.",
+          "Chi chuyển khoản không nằm trong G nhưng tác động lên tiêu dùng hộ gia đình.",
+          "Thâm hụt hay thặng dư nên đọc theo tỷ lệ % GDP."
+        ]
+      },
+      {
+        "heading": "Chính sách tài khóa mở rộng và thắt chặt",
+        "explanation": "Chính sách tài khóa là các quyết định có chủ đích của chính phủ về chi tiêu và thuế nhằm ổn định nền kinh tế. Chính sách tài khóa mở rộng: tăng chi mua hàng hóa dịch vụ, tăng chi chuyển khoản hoặc giảm thuế — làm tổng cầu AD dịch phải, dùng khi nền kinh tế suy yếu, thất nghiệp cao. Chính sách tài khóa thắt chặt: giảm chi tiêu hoặc tăng thuế — làm AD dịch trái, dùng khi nền kinh tế nóng, lạm phát cao. Cần chú ý: tăng chi mua hàng hóa dịch vụ tác động trực tiếp vào AD; giảm thuế chỉ làm tăng chi tiêu của hộ gia đình/doanh nghiệp một phần (phần còn lại có thể được tiết kiệm), nên cùng độ lớn thì giảm thuế thường tác động lên tổng cầu ít hơn trong ngắn hạn. Ngoài ra, một phần ngân sách thay đổi mang tính tự động theo chu kỳ (thuế thu vào giảm khi thu nhập giảm, trợ cấp thất nghiệp tăng) — gọi là bộ ổn định tự động, khác với quyết định chủ động.",
+        "keyPoints": [
+          "Mở rộng: tăng G hoặc giảm thuế ⇒ AD dịch phải ⇒ sản lượng tăng trong ngắn hạn.",
+          "Thắt chặt: giảm G hoặc tăng thuế ⇒ AD dịch trái ⇒ hạ nhiệt lạm phát.",
+          "Bộ ổn định tự động vận hành theo chu kỳ, không cần quyết định mới."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Cán cân ngân sách",
+        "expression": "Cán cân ngân sách = Thu ngân sách (T) − Chi ngân sách (G)",
+        "variables": [
+          { "symbol": "T", "meaning": "Tổng thu ngân sách (thuế, phí, lệ phí)" },
+          { "symbol": "G", "meaning": "Tổng chi ngân sách (chi mua hàng hóa dịch vụ, chi chuyển khoản, trả lãi)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Cán cân ngân sách của một nền kinh tế giả định",
+        "context": "Giả định GDP của nền kinh tế là 1.000 nghìn tỷ đồng. Thu ngân sách 215 nghìn tỷ; chi ngân sách 240 nghìn tỷ, trong đó chi mua hàng hóa dịch vụ là 160, chi chuyển khoản 65 và trả lãi 15.",
+        "calculation": "Cán cân ngân sách = 215 − 240 = −25 nghìn tỷ đồng. So với GDP: −25/1.000 = −2,5% GDP. Phần chi mua hàng hóa dịch vụ 160 nghìn tỷ mới là G trong GDP (16% GDP); khoản 65 trợ cấp và 15 trả lãi không cộng trực tiếp vào G của GDP nhưng vẫn là chi ngân sách.",
+        "interpretation": "Khoản trợ cấp 65 nghìn tỷ làm tăng thu nhập khả dụng của hộ gia đình và có thể kích thích tiêu dùng; nó chỉ tác động lên GDP gián tiếp. Số liệu là giả định."
+      },
+      {
+        "title": "Chọn hướng chính sách theo trạng thái kinh tế",
+        "context": "Giả định sản lượng tiềm năng 500 nghìn tỷ, sản lượng thực tế 475 nghìn tỷ (khoảng cách −5%). Chính phủ cân nhắc hai phương án: (A) tăng chi mua hàng hóa dịch vụ thêm 10 nghìn tỷ; (B) cắt thuế làm hộ gia đình bớt nộp 10 nghìn tỷ. Giả định MPC = 0,8.",
+        "calculation": "Nền kinh tế đang dưới tiềm năng nên cần chính sách mở rộng. Phương án A: ΔG = +10 làm AD dịch phải trực tiếp 10 ở vòng đầu, qua số nhân k = 1/(1 − 0,8) = 5, ΔY tiềm năng tối đa = 50. Phương án B: thuế giảm 10 làm thu nhập khả dụng tăng 10, nhưng hộ gia đình chỉ tiêu MPC × 10 = 8 ở vòng đầu, số nhân thuế −MPC/(1 − MPC) = −4 nên ΔY tiềm năng tối đa = 40. Cả hai đều là chính sách mở rộng, nhưng phương án A tác động lên tổng cầu mạnh hơn trên cùng số tiền.",
+        "interpretation": "Mức 50 hay 40 là tác động tối đa theo mô hình số nhân đơn giản, chưa xét thực tế nền kinh tế còn nhiều hay ít nguồn lực nhàn rỗi, phản ứng của lãi suất, nhập khẩu và độ trễ giải ngân. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi hành động sau là chính sách tài khóa mở rộng hay thắt chặt?",
+      "assumptions": "Phân loại theo định nghĩa chính sách tài khóa chuẩn; bối cảnh là nền kinh tế trong ngắn hạn.",
+      "config": {
+        "title": "Mở rộng hay thắt chặt?",
+        "categories": ["Chính sách tài khóa mở rộng", "Chính sách tài khóa thắt chặt"],
+        "items": [
+          { "text": "Chính phủ tăng chi xây đường cao tốc và giảm thuế thu nhập cá nhân trong năm kinh tế suy yếu.", "category": 0, "explanation": "Tăng G và giảm T đều làm tổng cầu dịch phải ⇒ chính sách mở rộng." },
+          { "text": "Chính phủ cắt chi thường xuyên và tăng thuế VAT để hạ lạm phát.", "category": 1, "explanation": "Giảm G và tăng T làm tổng cầu dịch trái ⇒ chính sách thắt chặt." },
+          { "text": "Tăng chi trợ cấp thất nghiệp cho hộ gia đình mất việc khi nền kinh tế suy thoái.", "category": 0, "explanation": "Trợ cấp bổ sung thu nhập khả dụng, giúp duy trì tiêu dùng, làm AD giảm ít hơn ⇒ mở rộng (một phần có thể là bộ ổn định tự động)." },
+          { "text": "Tăng thuế thu nhập doanh nghiệp và hoãn các dự án đầu tư công chưa cấp bách khi kinh tế quá nóng.", "category": 1, "explanation": "Tăng thuế và cắt đầu tư công làm giảm I, G ⇒ AD dịch trái ⇒ thắt chặt." },
+          { "text": "Chính phủ tăng lương công chức và tăng chi mua thiết bị y tế công trong lúc thất nghiệp cao.", "category": 0, "explanation": "Chi mua hàng hóa dịch vụ công tăng trực tiếp cộng vào G và AD ⇒ mở rộng." },
+          { "text": "Giảm trợ cấp xã hội và tăng thuế tiêu thụ đặc biệt nhằm thu hẹp thâm hụt ngân sách khi nền kinh tế đang tăng trưởng nóng.", "category": 1, "explanation": "Giảm chi chuyển khoản và tăng thuế làm giảm tiêu dùng, giảm AD ⇒ thắt chặt." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Khoản chi nào sau đây là chi chuyển khoản của chính phủ (không phải chi mua hàng hóa, dịch vụ)?",
+        "options": ["Trả lương giáo viên trường công", "Mua thiết bị y tế cho bệnh viện công", "Trợ cấp thất nghiệp cho người lao động", "Xây dựng cầu đường"],
+        "answerIndex": 2,
+        "explanation": "Trợ cấp thất nghiệp chuyển thu nhập, không mua hàng hóa/dịch vụ hiện tại nên không tính vào G của GDP; nó tác động lên AD gián tiếp qua tiêu dùng hộ gia đình. Ba phương án còn lại là mua hàng hóa dịch vụ nên tính vào G."
+      },
+      {
+        "question": "Nền kinh tế đang suy thoái, thất nghiệp cao. Chính sách tài khóa phù hợp nhất là:",
+        "options": ["Tăng chi mua hàng hóa dịch vụ và/hoặc giảm thuế", "Giảm chi tiêu và tăng thuế", "Tăng lãi suất điều hành", "Cắt giảm trợ cấp thất nghiệp để khuyến khích đi làm"],
+        "answerIndex": 0,
+        "explanation": "Suy thoái cần chính sách mở rộng: tăng G hoặc giảm T làm AD dịch phải, kéo sản lượng và việc làm tăng. Các phương án còn lại là thắt chặt tài khóa hoặc thắt chặt tiền tệ, làm tổng cầu yếu thêm."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một nền kinh tế giả định có GDP 1.000 nghìn tỷ đồng. Thu ngân sách 215 nghìn tỷ; chi ngân sách 240 nghìn tỷ, trong đó chi mua hàng hóa dịch vụ 160, chi chuyển khoản 65, trả lãi 15. Tính cán cân ngân sách và tỷ lệ % GDP. Ngân sách thặng dư hay thâm hụt?",
+        "answer": "Cán cân = 215 − 240 = −25 nghìn tỷ; −2,5% GDP; thâm hụt",
+        "steps": ["Cán cân ngân sách = thu − chi = 215 − 240 = −25 nghìn tỷ đồng.", "Tỷ lệ so với GDP = −25/1.000 × 100% = −2,5% GDP.", "Dấu âm nghĩa là chi lớn hơn thu: ngân sách thâm hụt 2,5% GDP."]
+      },
+      {
+        "question": "Phân loại chính sách và tác động lên AD: (a) Quốc hội giảm thuế VAT 2% trong 6 tháng khi tiêu dùng yếu; (b) chính phủ tăng thuế tiêu thụ đặc biệt và cắt đầu tư công khi lạm phát cao; (c) chính phủ tăng trợ cấp thất nghiệp và tăng chi đầu tư công khi suy thoái.",
+        "answer": "(a) mở rộng ⇒ AD dịch phải; (b) thắt chặt ⇒ AD dịch trái; (c) mở rộng ⇒ AD dịch phải",
+        "steps": ["(a) Giảm thuế làm thu nhập khả dụng tăng ⇒ C tăng ⇒ AD dịch phải.", "(b) Tăng thuế làm C giảm, cắt đầu tư công làm G giảm ⇒ AD dịch trái.", "(c) Tăng trợ cấp hỗ trợ C, tăng đầu tư công cộng trực tiếp vào G ⇒ AD dịch phải."]
+      }
+    ],
+    "summary": [
+      "Ngân sách = thu (chủ yếu thuế) − chi (mua hàng hóa dịch vụ, chuyển khoản, trả lãi).",
+      "Chi chuyển khoản không tính vào G nhưng làm tăng thu nhập khả dụng.",
+      "Tài khóa mở rộng (tăng G, giảm thuế) đẩy AD dịch phải; tài khóa thắt chặt (giảm G, tăng thuế) kéo AD dịch trái."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 21 (Ảnh hưởng của chính sách tiền tệ và chính sách tài khóa đến tổng cầu): chính sách tài khóa — chi tiêu chính phủ và thuế; thay đổi tổng cầu",
+      "printPages": "145–158",
+      "pdfPages": "146–159",
+      "note": "Số liệu ngân sách là giả định."
+    }
+  },
+  {
+    "id": "macro-6-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch06",
+    "title": "Số nhân chi tiêu và số nhân thuế",
+    "slug": "so-nhan-chi-tieu-va-so-nhan-thue",
+    "description": "Tính số nhân chi tiêu, số nhân thuế và giải thích vì sao một đồng chi tiêu công tác động mạnh hơn một đồng giảm thuế.",
+    "learningObjectives": [
+      "Suy ra công thức số nhân chi tiêu k = 1/(1 − MPC)",
+      "Tính tác động của thay đổi chi tiêu chính phủ và thay đổi thuế lên sản lượng",
+      "So sánh số nhân chi tiêu với số nhân thuế và nêu các giả định của mô hình"
+    ],
+    "prerequisites": "Hoàn thành bài Chính sách tài khóa: chi tiêu, thuế và cán cân ngân sách.",
+    "estimatedMinutes": 15,
+    "difficulty": "Khá",
+    "scenario": "Chính phủ tăng chi 5 nghìn tỷ đồng xây cầu. Công nhân xây cầu nhận thêm thu nhập, họ mua thêm thực phẩm; người bán thực phẩm lại có thêm thu nhập và tiếp tục chi tiêu… Cứ thế, khoản chi ban đầu được “nhân lên”. Nhưng nếu chính phủ giảm thuế 5 nghìn tỷ thay vì tự chi tiêu, mức kích thích có bằng không?",
+    "sections": [
+      {
+        "heading": "Số nhân chi tiêu",
+        "explanation": "Giả định xu hướng tiêu dùng cận biên MPC (phần thu nhập tăng thêm được chi cho tiêu dùng) nằm giữa 0 và 1, và xu hướng tiết kiệm cận biên MPS = 1 − MPC. Khi chính phủ tăng chi mua hàng hóa dịch vụ một khoản ΔG, sản lượng tăng ngay ΔG ở vòng đầu (người nhận chi tiêu có thu nhập tăng). Trong số thu nhập đó, hộ gia đình chi MPC × ΔG, làm thu nhập người khác tăng thêm MPC × ΔG — vòng 2. Vòng 3 là MPC² × ΔG, cứ tiếp tục. Tổng thay đổi sản lượng: ΔY = ΔG × (1 + MPC + MPC² + …) = ΔG/(1 − MPC). Số nhân chi tiêu k = 1/(1 − MPC) = 1/MPS. MPC càng lớn (chi tiêu dễ lan truyền), số nhân càng lớn. Ví dụ MPC = 0,8 thì k = 5; MPC = 0,75 thì k = 4.",
+        "keyPoints": [
+          "k = 1/(1 − MPC) = 1/MPS.",
+          "ΔY = k × ΔG khi các yếu tố khác không đổi.",
+          "MPC càng lớn, hiệu ứng lan truyền và số nhân càng lớn."
+        ]
+      },
+      {
+        "heading": "Số nhân thuế, ngân sách cân bằng và giả định",
+        "explanation": "Khi chính phủ giảm thuế một khoản ΔT (thuế tăng là ΔT > 0), thu nhập khả dụng của hộ gia đình tăng lên, nhưng họ chỉ chi MPC cho mỗi đồng giảm thuế, phần còn lại tiết kiệm. Vì vậy vòng chi đầu tiên chỉ là −MPC × ΔT (thuế giảm 1 đồng làm chi tiêu tăng MPC đồng). Số nhân thuế k_T = −MPC/(1 − MPC); với MPC = 0,8 thì k_T = −4. Cùng quy mô 5 nghìn tỷ: tăng G làm ΔY = 5 × 5 = 25; giảm thuế 5 làm ΔY = (−4) × (−5) = 20. Nếu chính phủ tăng G và tăng thuế cùng một lượng (ngân sách cân bằng) thì ΔY = ΔG × (k + k_T) = ΔG × 1: số nhân ngân sách cân bằng bằng 1. Các kết quả trên dựa trên mô hình đơn giản: giá cả cứng nhắc, lãi suất không đổi, nền kinh tế đóng, còn nguồn lực nhàn rỗi và không có hiệu ứng lấn át. Trong thực tế, nhập khẩu, thuế biên, kỳ vọng và phản ứng lãi suất có thể làm số nhân nhỏ hơn đáng kể.",
+        "keyPoints": [
+          "k_T = −MPC/(1 − MPC); |k_T| < k.",
+          "Giảm thuế 1 đồng chỉ làm chi tiêu tăng MPC đồng ở vòng đầu.",
+          "Tăng G và tăng thuế cùng lượng: số nhân ngân sách cân bằng bằng 1."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Số nhân chi tiêu",
+        "expression": "k = 1 / (1 − MPC) = 1 / MPS;  ΔY = k × ΔG",
+        "variables": [
+          { "symbol": "MPC", "meaning": "Xu hướng tiêu dùng cận biên (0 < MPC < 1)" },
+          { "symbol": "MPS", "meaning": "Xu hướng tiết kiệm cận biên = 1 − MPC" },
+          { "symbol": "ΔG", "meaning": "Thay đổi chi mua hàng hóa, dịch vụ của chính phủ" }
+        ]
+      },
+      {
+        "name": "Số nhân thuế",
+        "expression": "k_T = −MPC / (1 − MPC);  ΔY = k_T × ΔT",
+        "variables": [
+          { "symbol": "ΔT", "meaning": "Thay đổi thuế ròng (ΔT > 0: tăng thuế; ΔT < 0: giảm thuế)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Tăng chi tiêu chính phủ 5 nghìn tỷ",
+        "context": "Giả định MPC = 0,8; sản lượng hiện tại 95 nghìn tỷ, sản lượng tiềm năng 100 nghìn tỷ. Chính phủ tăng chi mua hàng hóa dịch vụ ΔG = +5, chưa thay đổi thuế.",
+        "calculation": "k = 1/(1 − 0,8) = 5. Các vòng: 5 + 4 + 3,2 + 2,56 + … = 5 × 1/(1 − 0,8) = 25. ΔY = 5 × 5 = 25 nghìn tỷ. Sản lượng mới = 95 + 25 = 120. Khoảng cách trước = (95 − 100)/100 = −5%; sau = (120 − 100)/100 = +20%.",
+        "interpretation": "Sản lượng mới 120 vượt xa tiềm năng 100 — dấu hiệu mô hình số nhân đơn giản chỉ hợp lý khi nền kinh tế còn nhiều nguồn lực nhàn rỗi. Thực tế khi tiến gần tiềm năng, giá tăng và lãi suất/lấn át làm hiệu lực nhỏ đi. Số liệu là giả định."
+      },
+      {
+        "title": "Giảm thuế 5 nghìn tỷ và tăng G – tăng thuế cân bằng",
+        "context": "Cùng MPC = 0,8; sản lượng hiện tại 95, tiềm năng 100.",
+        "calculation": "k_T = −0,8/0,2 = −4. Giảm thuế ΔT = −5: ΔY = (−4) × (−5) = +20; sản lượng mới = 95 + 20 = 115 (khoảng cách sau +15%). So sánh: cùng 5 nghìn tỷ, tăng G cho +25 còn giảm thuế cho +20 vì hộ gia đình tiết kiệm 1 trong 5 đồng ở vòng đầu. Nếu chính phủ tăng G +5 và đồng thời tăng thuế +5: ΔY = 25 + (−4)(5) = 25 − 20 = +5; sản lượng mới 100, đúng bằng tiềm năng.",
+        "interpretation": "Chính sách ngân sách cân bằng vẫn có tác động kích thích nhỏ (ΔY = ΔG). Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "fiscal-multiplier",
+      "question": "Đặt MPC = 0,8; ΔG = 5; ΔT = 0 để tái hiện ví dụ (ΔY = 25, sản lượng 120). Sau đó thử ΔG = 0, ΔT = −5 (giảm thuế) rồi ΔG = 5, ΔT = 5 (ngân sách cân bằng): sản lượng thay đổi bao nhiêu?",
+      "assumptions": "Mô hình số nhân Keynes đơn giản: giá cố định, lãi suất không đổi, nền kinh tế đóng, còn nguồn lực nhàn rỗi, không có lấn át. Sản lượng hiện tại 95, tiềm năng 100 (nghìn tỷ); ΔG, ΔT tính bằng nghìn tỷ (giả định).",
+      "config": { "mpc": 0.8, "governmentChange": 5, "taxChange": 0 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Nếu MPC = 0,75 thì số nhân chi tiêu k bằng bao nhiêu?",
+        "options": ["0,75", "1,33", "4", "3"],
+        "answerIndex": 2,
+        "explanation": "k = 1/(1 − 0,75) = 1/0,25 = 4. Nhầm với 1/MPC = 1,33 hoặc MPC/(1 − MPC) = 3 (đó là độ lớn số nhân thuế)."
+      },
+      {
+        "question": "Vì sao về trị tuyệt đối số nhân thuế nhỏ hơn số nhân chi tiêu?",
+        "options": ["Vì giảm thuế 1 đồng chỉ làm tiêu dùng tăng MPC đồng ở vòng đầu, còn tăng chi tiêu công 1 đồng làm tổng cầu tăng ngay 1 đồng", "Vì chính phủ luôn tiêu dùng hết tiền", "Vì thuế không bao giờ thay đổi", "Vì hộ gia đình tiết kiệm toàn bộ phần giảm thuế"],
+        "answerIndex": 0,
+        "explanation": "Cả hai đều bị “rò rỉ” qua tiết kiệm qua từng vòng, nhưng tăng G bơm trực tiếp 1 đồng vào tổng cầu, còn giảm thuế chỉ bơm MPC đồng qua tiêu dùng hộ gia đình. Vì vậy |k_T| = MPC/(1 − MPC) < 1/(1 − MPC) = k."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giả định MPC = 0,75; sản lượng thực tế 480 nghìn tỷ, sản lượng tiềm năng 500 nghìn tỷ. Cần tăng chi mua hàng hóa dịch vụ bao nhiêu để sản lượng đạt tiềm năng theo mô hình số nhân? Nếu chỉ giảm thuế thì cần giảm bao nhiêu?",
+        "answer": "k = 4; cần ΔG = 20/4 = 5 nghìn tỷ. Số nhân thuế = −3 nên cần giảm thuế 20/3 ≈ 6,67 nghìn tỷ",
+        "steps": ["Khoảng sản lượng cần tăng: 500 − 480 = 20 nghìn tỷ.", "k = 1/(1 − 0,75) = 4 ⇒ ΔG = ΔY/k = 20/4 = 5.", "k_T = −0,75/0,25 = −3 ⇒ ΔT = ΔY/k_T = 20/(−3) ≈ −6,67, tức giảm thuế khoảng 6,67 nghìn tỷ.", "Vì giảm thuế chỉ tác động qua MPC nên cùng mục tiêu phải quy mô lớn hơn tăng chi tiêu."]
+      },
+      {
+        "question": "Giả định MPC = 0,8. Chính phủ đồng thời tăng chi mua hàng hóa dịch vụ 10 nghìn tỷ và tăng thuế 10 nghìn tỷ để giữ ngân sách cân bằng. Sản lượng thay đổi bao nhiêu? Giải thích.",
+        "answer": "ΔY = +10 nghìn tỷ",
+        "steps": ["Tác động tăng G: k × ΔG = 5 × 10 = +50.", "Tác động tăng thuế: k_T × ΔT = (−0,8/0,2) × 10 = (−4) × 10 = −40.", "Tổng hợp: 50 − 40 = +10 nghìn tỷ; hệ số ròng = 1 (số nhân ngân sách cân bằng).", "Lý do: 10 đồng tăng chi bơm trực tiếp 10 vào AD; 10 đồng tăng thuế rút 8 đồng tiêu dùng ở vòng đầu ⇒ ròng +2 đồng ở vòng đầu × số nhân 5 = +10."]
+      }
+    ],
+    "summary": [
+      "Số nhân chi tiêu k = 1/(1 − MPC); ΔY = k × ΔG.",
+      "Số nhân thuế k_T = −MPC/(1 − MPC); cùng quy mô, giảm thuế tác động yếu hơn tăng chi tiêu.",
+      "Tăng G và tăng thuế cùng lượng có tác động ròng bằng ΔG (số nhân ngân sách cân bằng = 1).",
+      "Kết quả chỉ đúng trong mô hình đơn giản; thực tế số nhân thường nhỏ hơn do nhập khẩu, lấn át, kỳ vọng."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 21 (Ảnh hưởng của chính sách tiền tệ và chính sách tài khóa đến tổng cầu): tác động của chính sách tài khóa — số nhân chi tiêu, số nhân thuế",
+      "printPages": "145–158",
+      "pdfPages": "146–159",
+      "note": "Số liệu và các vòng chi tiêu là giả định."
+    }
+  },
+  {
+    "id": "macro-6-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch06",
+    "title": "Thâm hụt ngân sách, nợ công và tính bền vững",
+    "slug": "tham-hut-ngan-sach-no-cong-va-tinh-ben-vung",
+    "description": "Phân biệt thâm hụt và nợ, theo dõi đường nợ công theo GDP và đánh giá vai trò của lãi suất, tăng trưởng và cán cân ban đầu.",
+    "learningObjectives": [
+      "Phân biệt thâm hụt ngân sách (dòng) và nợ công (tồn)",
+      "Tính nợ công năm sau theo lãi suất, tăng trưởng và cân đối ngân sách",
+      "Giải thích vì sao lãi suất thấp hơn tăng trưởng giúp giảm tỷ lệ nợ/GDP và khi nào nợ mất bền vững"
+    ],
+    "prerequisites": "Hoàn thành bài Số nhân chi tiêu và số nhân thuế.",
+    "estimatedMinutes": 15,
+    "difficulty": "Khá",
+    "scenario": "Một quốc gia có nợ công 60% GDP, năm nay chi nhiều hơn thu 3% GDP. Bộ trưởng tài chính nói: “Tăng trưởng danh nghĩa 6% còn cao hơn lãi suất nợ bình quân 4%, nên nợ sẽ tự teo lại.” Nhưng sau 10 năm, tỷ lệ nợ lại tăng lên hơn 77% GDP. Vì sao tăng trưởng cao hơn lãi suất vẫn chưa đủ?",
+    "sections": [
+      {
+        "heading": "Thâm hụt và nợ công: dòng và tồn",
+        "explanation": "Thâm hụt ngân sách là một dòng chảy trong năm: chi vượt thu. Khi thâm hụt, chính phủ phải vay bằng phát hành trái phiếu, làm tăng nợ công — một biến tồn (tích lũy các khoản vay còn lại). Cần tránh hai nhầm lẫn: (1) thâm hụt nhỏ nhưng nợ lớn vẫn có thể làm tỷ lệ nợ/GDP tăng nếu lãi suất cao hơn tăng trưởng; (2) thâm hụt có thể chia thành phần chu kỳ (do kinh tế suy yếu làm thu giảm, chi trợ cấp tăng tự động) và phần cơ cấu (theo quyết định chính sách kể cả khi kinh tế toàn dụng). Để đánh giá gánh nặng nợ, kinh tế học so nợ với GDP và chia nhỏ: nợ trong nước hay nước ngoài, nội tệ hay ngoại tệ, kỳ hạn ngắn hay dài, và mục đích vay (chi thường xuyên hay đầu tư phát triển).",
+        "keyPoints": [
+          "Thâm hụt là dòng trong năm; nợ công là tồn tích lũy.",
+          "Thâm hụt chu kỳ khác thâm hụt cơ cấu.",
+          "Đánh giá nợ theo tỷ lệ % GDP và cơ cấu nợ."
+        ]
+      },
+      {
+        "heading": "Động lực của tỷ lệ nợ công và tính bền vững",
+        "explanation": "Quy tắc mô phỏng: nợ năm sau so với GDP = nợ năm nay × (1 + lãi suất)/(1 + tăng trưởng danh nghĩa GDP) + thâm hụt cơ bản (% GDP). Có ba lực tác động: (1) lãi suất nợ r làm nợ tăng nhanh hơn; (2) tăng trưởng danh nghĩa g làm GDP mẫu số tăng, pha loãng tỷ lệ nợ — nếu r < g thì nợ “tự tan” một phần; (3) thâm hụt cơ bản cộng thêm nợ mới. Khi r < g, tỷ lệ nợ ổn định nếu thâm hụt cơ bản nhỏ hơn “cổ tức tăng trưởng” D/Y × (g − r)/(1 + g); nếu thâm hụt lớn hơn, nợ vẫn tăng. Khi r > g, nợ tự phình to ngay cả khi ngân sách cân bằng, và mất bền vững nếu cứ duy trì thâm hụt. Các yếu tố khác: lạm phát tăng có thể làm g danh nghĩa tăng nhưng cũng đẩy lãi suất danh nghĩa lên; nợ ngoại tệ chịu rủi ro tỷ giá; nợ ngắn hạn chịu rủi ro đảo nợ. Nợ công không nhất thiết xấu: vay để đầu tư hạ tầng, giáo dục có thể làm g tăng bền vững, nhưng vay chi thường xuyên kéo dài dễ tích lũy rủi ro và chuyển gánh nặng cho thế hệ sau.",
+        "keyPoints": [
+          "Nợ sau = nợ trước × (1 + r)/(1 + g) + thâm hụt cơ bản.",
+          "r < g giúp ổn định/giảm nợ nếu thâm hụt đủ nhỏ; thâm hụt lớn vẫn đẩy nợ tăng.",
+          "r > g khiến nợ tăng nhanh nếu vẫn thâm hụt; cấu trúc nợ (ngoại tệ, ngắn hạn) tạo rủi ro."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Cập nhật tỷ lệ nợ công",
+        "expression": "D(t) = D(t−1) × (1 + r)/(1 + g) + (Chi − Thu)",
+        "variables": [
+          { "symbol": "D", "meaning": "Nợ công (% GDP)" },
+          { "symbol": "r", "meaning": "Lãi suất bình quân của nợ (%)" },
+          { "symbol": "g", "meaning": "Tăng trưởng danh nghĩa của GDP (%)" },
+          { "symbol": "Chi − Thu", "meaning": "Thâm hụt cơ bản (% GDP); nếu dương là vay thêm ròng" }
+        ]
+      },
+      {
+        "name": "Cán cân ngân sách",
+        "expression": "Cán cân = Thu − Chi (% GDP)",
+        "variables": [
+          { "symbol": "Thu, Chi", "meaning": "Thu ngân sách và chi ngân sách tính theo % GDP" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Nợ 60% GDP, thâm hụt 3% GDP, r = 4%, g = 6%",
+        "context": "Giả định nợ công ban đầu 60% GDP; thu 22% GDP, chi 25% GDP nên thâm hụt 3% GDP mỗi năm. Lãi suất nợ bình quân r = 4%, tăng trưởng danh nghĩa GDP g = 6%.",
+        "calculation": "Năm 0: D = 60. Năm 1: 60 × 1,04/1,06 + 3 = 58,87 + 3 = 61,87. Năm 2: 61,87 × 1,04/1,06 + 3 = 63,70. Tiếp tục: 65,50; 67,26; 68,99; … Năm 10: D ≈ 77,17% GDP. Khoảng cách lãi suất – tăng trưởng: r − g = 4% − 6% = −2 điểm phần trăm. Mức trần ổn định nếu duy trì thâm hụt 3%: D* = 3 × (1 + 0,06)/(0,06 − 0,04) = 159% GDP.",
+        "interpretation": "Dù r < g, thâm hụt 3% GDP lớn hơn phần “giảm nợ nhờ tăng trưởng” ở mức nợ 60% (khoảng 60 × 0,02/1,06 ≈ 1,13% GDP mỗi năm), nên tỷ lệ nợ vẫn tăng, chỉ chậm dần về phía trần lý thuyết 159% GDP. Muốn giảm nợ cần giảm thâm hụt hoặc tăng g. Số liệu là giả định."
+      },
+      {
+        "title": "Khi lãi suất vượt tăng trưởng",
+        "context": "Cùng nợ ban đầu 60% GDP, thâm hụt 3% GDP, nhưng g = 3% và r = 4%.",
+        "calculation": "Năm 1: 60 × 1,04/1,03 + 3 = 60,58 + 3 = 63,58. Năm 2: 63,58 × 1,04/1,03 + 3 = 67,20. Năm 3: 70,85. Năm 10: D ≈ 97,43% GDP.",
+        "interpretation": "Khi r > g, nợ tăng ngày càng nhanh kể cả khi thâm hụt chỉ là 3% GDP — tỷ lệ nợ không có trần ổn định. Đây là lý do các nước theo dõi sát kịch bản lãi suất – tăng trưởng. Số liệu là giả định."
+      },
+      {
+        "title": "Giảm thâm hụt hoặc cân bằng ngân sách",
+        "context": "Trở lại r = 4%, g = 6%, nợ ban đầu 60% GDP. So sánh hai kịch bản chính sách.",
+        "calculation": "(a) Giảm thâm hụt còn 1% GDP (thu 24%, chi 25%): năm 1 = 60 × 1,04/1,06 + 1 = 59,87; năm 2 = 59,74; … năm 10 ≈ 58,79% GDP. (b) Cân bằng ngân sách (thu = chi 25%): năm 1 = 58,87; năm 2 = 57,76; … năm 10 ≈ 49,59% GDP.",
+        "interpretation": "Chỉ cần giảm thâm hụt về 1% GDP, tỷ lệ nợ đã chững lại và giảm nhẹ. Cân bằng ngân sách giúp nợ giảm đều nhờ r < g. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "budget-deficit",
+      "question": "Với thiết lập mặc định (chi 25%, thu 22% GDP, nợ 60%, g 6%, r 4%), nợ sau 10 năm là bao nhiêu % GDP? Hãy thử tăng thu lên 25%, rồi tăng lãi suất lên 7%: đường nợ thay đổi thế nào?",
+      "assumptions": "Nợ năm sau = nợ năm nay × (1 + r)/(1 + g) + (chi − thu); các tỷ lệ tính theo % GDP; giả định r, g và thâm hụt giữ nguyên trong 10 năm. Số liệu là giả định.",
+      "config": { "spending": 25, "revenue": 22, "initialDebt": 60, "growthRate": 6, "interestRate": 4 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Nợ công ban đầu 60% GDP, lãi suất nợ 4%, tăng trưởng danh nghĩa 6%, thâm hụt cơ bản 0. Tỷ lệ nợ năm sau xấp xỉ:",
+        "options": ["60 × 1,04/1,06 ≈ 58,9% GDP", "60 × 1,06/1,04 ≈ 61,2% GDP", "60 + 3 = 63% GDP", "60% GDP vì ngân sách cân bằng"],
+        "answerIndex": 0,
+        "explanation": "D(1) = 60 × (1 + 0,04)/(1 + 0,06) + 0 = 58,87% GDP. Vì r < g, nợ/GDP giảm dù ngân sách chỉ cân bằng (chưa trả bớt nợ). Nhầm lẫn hay gặp là nhân sai (1+g)/(1+r) hoặc cho rằng cân bằng ngân sách thì nợ không đổi."
+      },
+      {
+        "question": "Điều gì làm tỷ lệ nợ công/GDP tăng nhanh hơn?",
+        "options": ["Tăng trưởng danh nghĩa vượt lãi suất nợ", "Lãi suất nợ vượt tăng trưởng danh nghĩa kết hợp thâm hụt cơ bản dương kéo dài", "Thặng dư ngân sách đều đặn", "Lãi suất giảm trong khi tăng trưởng giữ nguyên"],
+        "answerIndex": 1,
+        "explanation": "Khi r > g, mẫu số GDP tăng chậm hơn tử số nợ; cộng thêm thâm hụt hàng năm làm nợ “quả cầu tuyết”. Tăng trưởng cao, thặng dư hoặc lãi suất giảm đều giúp giảm tỷ lệ nợ."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giả định nợ công 50% GDP, lãi suất nợ bình quân 5%, tăng trưởng danh nghĩa GDP 4%, thâm hụt cơ bản 2% GDP. Tính tỷ lệ nợ năm 1 và năm 2. Nhận xét về xu hướng.",
+        "answer": "D1 = 50 × 1,05/1,04 + 2 = 50,48 + 2 = 52,48% GDP; D2 = 52,48 × 1,05/1,04 + 2 = 52,98 + 2 = 54,98% GDP; nợ/GDP tăng nhanh vì r > g và vẫn thâm hụt 2%",
+        "steps": ["D1 = 50 × (1 + 0,05)/(1 + 0,04) + 2 = 52,48 (% GDP).", "D2 = 52,48 × 1,05/1,04 + 2 = 54,98 (% GDP).", "Cả hai lực đều đẩy nợ lên: r − g = +1 điểm % và thâm hụt cơ bản dương ⇒ nợ tăng ngày càng nhanh; cần điều chỉnh thu – chi."]
+      },
+      {
+        "question": "Với mỗi thay đổi sau (các yếu tố khác không đổi), tỷ lệ nợ/GDP năm sau tăng hay giảm? (a) lãi suất nợ bình quân giảm; (b) tăng trưởng danh nghĩa tăng; (c) thâm hụt cơ bản tăng; (d) tăng thuế để chuyển thâm hụt thành thặng dư.",
+        "answer": "(a) giảm; (b) giảm; (c) tăng; (d) giảm",
+        "steps": ["(a) r giảm ⇒ (1 + r)/(1 + g) nhỏ đi ⇒ nợ/GDP giảm.", "(b) g tăng ⇒ mẫu số lớn lên ⇒ nợ/GDP giảm.", "(c) thâm hụt cộng thêm nhiều hơn ⇒ nợ/GDP tăng.", "(d) thặng dư làm số hạng (chi − thu) âm ⇒ bù được cả lãi ⇒ nợ/GDP giảm."]
+      }
+    ],
+    "summary": [
+      "Thâm hụt là dòng trong năm; nợ công là tồn tích lũy.",
+      "Nợ(t) = D(t−1) × (1 + r)/(1 + g) + thâm hụt cơ bản (% GDP).",
+      "r < g giúp giảm tỷ lệ nợ nếu thâm hụt đủ nhỏ; thâm hụt lớn hoặc r > g đẩy nợ tăng.",
+      "Chất lượng chi tiêu và cấu trúc nợ quyết định nợ có bền vững hay không."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 21 (Ảnh hưởng của chính sách tiền tệ và chính sách tài khóa đến tổng cầu): thâm hụt ngân sách, nợ công và tranh luận về chính sách tài khóa",
+      "printPages": "145–158",
+      "pdfPages": "146–159",
+      "note": "Phần mô phỏng đường nợ theo công thức nợ/GDP là mô hình bổ sung chuẩn phục vụ học tập; số liệu là giả định."
+    }
+  },
+  {
+    "id": "macro-6-4",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch06",
+    "title": "Giới hạn và độ trễ của chính sách tài khóa",
+    "slug": "gioi-han-va-do-tre-cua-chinh-sach-tai-khoa",
+    "description": "Nhận diện độ trễ, hiệu ứng lấn át, phản ứng kỳ vọng và các giới hạn khác khiến chính sách tài khóa thực tế kém chính xác hơn mô hình.",
+    "learningObjectives": [
+      "Nêu ba loại độ trễ của chính sách tài khóa",
+      "Giải thích hiệu ứng lấn át và các yếu tố quyết định mức độ",
+      "Phân biệt bộ ổn định tự động với hạn chế và đánh giá một tình huống chính sách cụ thể"
+    ],
+    "prerequisites": "Hoàn thành bài Thâm hụt ngân sách, nợ công và tính bền vững.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Năm 2020 kinh tế toàn cầu suy giảm sâu. Một gói kích thích được thảo luận đầu năm nhưng phải đến cuối năm mới được thông qua; nhiều dự án đầu tư công phải sang năm sau mới giải ngân xong. Khi tiền thực sự đến nền kinh tế, kinh tế đã bắt đầu hồi phục. Chính sách đúng về liều lượng nhưng sai về thời điểm — vì sao?",
+    "sections": [
+      {
+        "heading": "Ba loại độ trễ",
+        "explanation": "Chính sách tài khóa cần thời gian từ lúc vấn đề xuất hiện đến lúc phát huy tác dụng: (1) độ trễ nhận thức — phải thu thập số liệu (GDP, thất nghiệp) và nhận ra nền kinh tế đang suy giảm hay quá nóng, trong khi số liệu thường công bố chậm và có thể bị điều chỉnh; (2) độ trễ hành chính/quyết định — dự thảo, thảo luận, phê duyệt ngân sách, ban hành văn bản pháp lý; (3) độ trễ tác động — từ khi chính sách có hiệu lực đến khi chi tiêu thực sự được giải ngân (đấu thầu, giải phóng mặt bằng, tuyển lao động) và lan truyền qua nền kinh tế. Với chính sách tài khóa, độ trễ hành chính thường dài hơn chính sách tiền tệ vì phải qua cơ quan lập pháp và quy trình đầu tư công. Độ trễ có thể biến chính sách “phản chu kỳ” (kích thích khi suy thoái, thắt chặt khi nóng) thành “thuận chu kỳ” (kích thích đúng lúc kinh tế đã bùng nổ), làm tăng lạm phát.",
+        "keyPoints": [
+          "Độ trễ nhận thức, hành chính và tác động.",
+          "Tài khóa thường có độ trễ hành chính dài hơn tiền tệ.",
+          "Độ trễ có thể khiến chính sách tác động sai thời điểm."
+        ]
+      },
+      {
+        "heading": "Lấn át, kỳ vọng và giới hạn phía cung",
+        "explanation": "Hiệu ứng lấn át (crowding out): khi chính phủ tài trợ thâm hụt bằng vay, cầu vốn vay tăng đẩy lãi suất lên; lãi suất cao và nội tệ tăng giá (nếu vốn luân chuyển tự do) làm giảm đầu tư tư nhân, chi tiêu nhà ở và xuất khẩu ròng, triệt tiêu một phần tác động của kích thích. Mức độ lấn át phụ thuộc vào tình trạng nguồn lực: khi kinh tế suy yếu, tiết kiệm tư nhân dồi dào và lãi suất thấp, lấn át có thể nhỏ; khi gần toàn dụng, chi tiêu công chủ yếu đẩy giá và lãi suất lên. Kỳ vọng: hộ gia đình hướng tới cuộc sống trọn đời, nếu tin cắt thuế hôm nay là vay mượn và thuế tương lai sẽ tăng (tương đương Ricardian), họ có thể tiết kiệm thay vì chi tiêu. Ngược lại, kích thích có thể cải thiện niềm tin. Giới hạn phía cung: thuế gây méo mó động lực làm việc, đầu tư; ngân sách dễ chi vào khoản khó cắt khi kinh tế nóng lên (tính bất đối xứng chính trị); năng lực giải ngân và chất lượng dự án công hạn chế; cú sốc tài khóa có thể mất bền vững nếu nợ đã cao. Bộ ổn định tự động (thuế thu nhập lũy tiến, trợ cấp thất nghiệp) hoạt động ngay theo chu kỳ mà không cần độ trễ quyết định — nên được xem là công cụ ổn định quan trọng, không phải hạn chế.",
+        "keyPoints": [
+          "Lấn át: vay công đẩy lãi suất, nội tệ tăng ⇒ giảm I, NX; mạnh hơn khi gần toàn dụng.",
+          "Kỳ vọng: hộ gia đình có thể tiết kiệm phần giảm thuế tạm thời.",
+          "Thuế gây méo mó, giải ngân chậm, chi tiêu khó cắt là các giới hạn thực tế."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tác động ròng của tài khóa",
+        "expression": "ΔY thực tế = ΔG × k − mức lấn át − phần rò rỉ do tiết kiệm/kỳ vọng",
+        "variables": [
+          { "symbol": "k", "meaning": "Số nhân chi tiêu lý thuyết 1/(1 − MPC)" },
+          { "symbol": "Lấn át", "meaning": "Phần giảm đầu tư tư nhân, xuất khẩu ròng do lãi suất/tỷ giá tăng (không có công thức cố định, phụ thuộc bối cảnh)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Độ trễ biến kích thích thành thuận chu kỳ",
+        "context": "Giả định nền kinh tế rơi vào suy thoái từ đầu năm t0 với khoảng cách sản lượng −4%. Số liệu được xác nhận sau 2 quý; gói kích thích được phê duyệt sau 3 quý nữa; một nửa vốn đầu tư công được giải ngân sau 2 năm nữa (4 quý sau khi phê duyệt).",
+        "calculation": "Thời gian từ khi suy thoái bắt đầu đến khi tiền chi ra: 2 + 3 + 4 = 9 quý (hơn 2 năm). Theo mô hình số nhân lý thuyết với MPC = 0,8, chi 10 nghìn tỷ có thể làm ΔY = 50 nghìn tỷ. Nhưng nếu sau 2 năm nền kinh tế đã tự hồi phục nhờ xuất khẩu và đầu tư tư nhân, phần chi ra lúc đó lại cộng thêm vào tổng cầu đang nóng, đẩy sản lượng vượt tiềm năng và gây lạm phát.",
+        "interpretation": "Đây là lý do các gói hỗ trợ thường ưu tiên khoản chi giải ngân nhanh (trợ cấp, giảm thuế cho hộ gia đình) hoặc dự án đã chuẩn bị sẵn. Số liệu thời gian là giả định."
+      },
+      {
+        "title": "Lấn át tùy theo nguồn lực nhàn rỗi",
+        "context": "Giả định chính phủ tăng chi 10 nghìn tỷ; số nhân lý thuyết k = 5 cho ΔY tối đa 50 nghìn tỷ.",
+        "calculation": "Trường hợp A — nền kinh tế sâu suy thoái, doanh nghiệp thừa công suất, lãi suất thấp: lấn át nhỏ, giả sử chỉ 10% phần tác động bị giảm đầu tư tư nhân bù trừ; ΔY thực tế gần 45 nghìn tỷ. Trường hợp B — nền kinh tế gần sản lượng tiềm năng, ngân hàng trung ương không bơm thêm thanh khoản: vay công đẩy lãi suất lên, nhiều dự án tư nhân bị hoãn; giả sử 60% bị lấn át; ΔY thực tế chỉ còn khoảng 20 nghìn tỷ, phần còn lại chủ yếu vào giá.",
+        "interpretation": "Cùng một gói chi tiêu có hiệu quả rất khác nhau tùy trạng thái nền kinh tế và phối hợp chính sách. Các tỷ lệ 10%, 60% chỉ là ví dụ giả định, không phải ước lượng thực nghiệm."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi ý sau là hạn chế/độ trễ của chính sách tài khóa, hay không phải?",
+      "assumptions": "Phân loại theo nội dung chuẩn về giới hạn của chính sách tài khóa.",
+      "config": {
+        "title": "Hạn chế hay không phải hạn chế?",
+        "categories": ["Hạn chế / độ trễ của chính sách tài khóa", "Không phải hạn chế"],
+        "items": [
+          { "text": "Cơ quan thống kê cần vài tháng để xác nhận nền kinh tế đã bước vào suy thoái.", "category": 0, "explanation": "Độ trễ nhận thức: số liệu GDP, việc làm được công bố chậm và có thể điều chỉnh." },
+          { "text": "Dự án đầu tư công phải qua đấu thầu, giải phóng mặt bằng nên vốn giải ngân chậm.", "category": 0, "explanation": "Độ trễ hành chính và tác động: tiền chưa đến nền kinh tế ngay khi chính sách được thông qua." },
+          { "text": "Kích thích tài khóa làm lãi suất tăng, khiến doanh nghiệp hoãn một số dự án đầu tư.", "category": 0, "explanation": "Hiệu ứng lấn át: chi tiêu công vay vốn cạnh tranh với đầu tư tư nhân, triệt tiêu một phần tác động." },
+          { "text": "Hộ gia đình dự đoán tương lai thuế sẽ tăng nên tiết kiệm phần thuế được giảm thay vì mua sắm.", "category": 0, "explanation": "Phản ứng kỳ vọng (một dạng tương đương Ricardian): giảm thuế tạm thời không kích thích tiêu dùng như dự kiến." },
+          { "text": "Thuế thu nhập lũy tiến và trợ cấp thất nghiệp tự động giảm bớt thu nhập khi kinh tế nóng và hỗ trợ thu nhập khi kinh tế nguội.", "category": 1, "explanation": "Đây là bộ ổn định tự động — cơ chế giúp ổn định kinh tế, không phải hạn chế. Nó có thể làm số nhân đo được nhỏ đi nhưng có ích cho ổn định." },
+          { "text": "Chính phủ khó cắt các khoản chi đã cam kết khi nền kinh tế chuyển từ suy thoái sang lạm phát.", "category": 0, "explanation": "Tính cứng nhắc/bất đối xứng của ngân sách: thắt chặt tài khóa gặp trở ngại chính trị và cam kết chi thường xuyên." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Ví dụ nào sau đây minh họa hiệu ứng lấn át?",
+        "options": ["Chính phủ vay để tăng chi làm lãi suất tăng, doanh nghiệp giảm đầu tư", "Ngân hàng trung ương mua trái phiếu trên thị trường mở", "Hộ gia đình tăng tiết kiệm khi thu nhập tăng", "Nhà nước cắt giảm thuế VAT làm giá hàng giảm"],
+        "answerIndex": 0,
+        "explanation": "Lấn át là chi tiêu công tài trợ bằng vay đẩy lãi suất lên và làm giảm đầu tư tư nhân (có thể cả xuất khẩu ròng do nội tệ tăng). Các phương án khác là công cụ tiền tệ hoặc hành vi khác."
+      },
+      {
+        "question": "Vì sao bộ ổn định tự động được đánh giá là hữu ích?",
+        "options": ["Vì nó hoạt động ngay theo chu kỳ mà không cần quyết định chính sách mới và không gặp độ trễ hành chính", "Vì nó loại bỏ hoàn toàn chu kỳ kinh doanh", "Vì nó làm tăng số nhân chi tiêu vô hạn", "Vì nó không ảnh hưởng đến ngân sách khi kinh tế suy giảm"],
+        "answerIndex": 0,
+        "explanation": "Thuế thu nhập và trợ cấp thất nghiệp tự động giảm nhẹ biên độ chu kỳ, không cần Quốc hội ra quyết định nên tránh được độ trễ. Nó không xóa bỏ chu kỳ cũng không miễn nhiễm ngân sách, và không làm số nhân vô hạn."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Đọc tình huống và nêu ít nhất hai giới hạn cụ thể: “Nền kinh tế suy giảm 6 tháng trước. Quốc hội thông qua gói tăng chi đầu tư công 100 nghìn tỷ, trong đó 60% là dự án mới chưa khảo sát. Ngân hàng trung ương giữ lãi suất cao để chống lạm phát. Sau 18 tháng, 40% vốn mới giải ngân.”",
+        "answer": "Độ trễ nhận thức/hành chính; độ trễ giải ngân (độ trễ tác động); hiệu ứng lấn át do ngân hàng trung ương giữ lãi suất cao; chất lượng chuẩn bị dự án kém; nguy cơ kích thích vào lúc kinh tế đã hồi phục",
+        "steps": ["“Suy giảm 6 tháng trước” trong khi gói chỉ thông qua bây giờ ⇒ độ trễ nhận thức và hành chính.", "“60% là dự án mới chưa khảo sát”, “sau 18 tháng mới giải ngân 40%” ⇒ độ trễ tác động, năng lực giải ngân yếu.", "Ngân hàng trung ương giữ lãi suất cao để chống lạm phát ⇒ chi tiêu công vay đẩy lãi suất, lấn át đầu tư tư nhân.", "Tổng hợp: tác động thực tế nhỏ hơn và có thể đến muộn, gây lạm phát nếu kinh tế đã phục hồi."]
+      },
+      {
+        "question": "Nếu muốn kích thích kinh tế nhanh trong suy thoái sâu với độ trễ thấp nhất, bạn ưu tiên (a) khởi công cầu lớn mới hay (b) tăng trợ cấp thất nghiệp và giảm thuế cho hộ gia đình? Giải thích bằng khái niệm độ trễ và số nhân.",
+        "answer": "Ưu tiên (b) vì giải ngân nhanh, độ trễ hành chính và tác động thấp; tuy số nhân thuế/trợ cấp nhỏ hơn số nhân đầu tư công, tốc độ là yếu tố quyết định khi khoảng cách suy thoái lớn",
+        "steps": ["Trợ cấp và giảm thuế hộ gia đình không cần đấu thầu, giải phóng mặt bằng ⇒ độ trễ tác động ngắn.", "Chuyển tiền đến người có MPC cao ⇒ tác động nhanh vào tiêu dùng dù số nhân thuế nhỏ hơn số nhân chi tiêu công.", "Cầu lớn mới có độ trễ dài và rủi ro giải ngân chậm, có thể tác động đúng lúc kinh tế đã nóng.", "Trong thực tế nên kết hợp: chi nhanh giải ngân nhanh cho trợ cấp và dự án đã chuẩn bị; đầu tư công mới dùng cho mục tiêu dài hạn."]
+      }
+    ],
+    "summary": [
+      "Ba độ trễ: nhận thức, hành chính/quyết định, tác động — có thể biến chính sách thành thuận chu kỳ.",
+      "Lấn át qua lãi suất, tỷ giá; mức độ phụ thuộc nguồn lực nhàn rỗi và phối hợp tiền tệ.",
+      "Kỳ vọng hộ gia đình, méo mó thuế, giải ngân chậm và tính cứng nhắc ngân sách làm giảm hiệu lực.",
+      "Bộ ổn định tự động hoạt động ngay, không cần quyết định mới."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 21 (Ảnh hưởng của chính sách tiền tệ và chính sách tài khóa đến tổng cầu): tranh luận về chính sách tài khóa — lấn át, độ trễ và các bộ ổn định tự động",
+      "printPages": "145–158",
+      "pdfPages": "146–159",
+      "note": "Các con số minh họa là giả định."
+    }
+  }
+]

@@ -1,0 +1,420 @@
+[
+  {
+    "id": "macro-2-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch02",
+    "title": "GDP: khái niệm, giá trị gia tăng và hàng hóa cuối cùng",
+    "slug": "gdp-khai-niem-gia-tri-gia-tang-hang-hoa-cuoi-cung",
+    "description": "Hiểu GDP là gì, vì sao chỉ tính hàng hóa cuối cùng và cách tránh tính trùng bằng giá trị gia tăng.",
+    "learningObjectives": [
+      "Phát biểu khái niệm GDP và nêu ba đặc điểm cơ bản",
+      "Phân biệt hàng hóa cuối cùng và hàng hóa trung gian",
+      "Tính GDP qua chuỗi giá trị gia tăng không bị tính trùng"
+    ],
+    "prerequisites": "Hoàn thành chương 1 phần kinh tế vĩ mô.",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Một quán cà phê bán một ly cà phê giá 70 nghìn đồng. Trước đó, nông dân bán hạt cà phê cho nhà rang 20 nghìn đồng, nhà rang bán bột cà phê cho quán 45 nghìn đồng. Nếu cộng cả 20 + 45 + 70 = 135 nghìn đồng vào GDP thì ly cà phê 70 nghìn đồng bị tính mấy lần?",
+    "sections": [
+      {
+        "heading": "GDP là gì?",
+        "explanation": "GDP (tổng sản phẩm quốc nội) là giá trị thị trường của tất cả hàng hóa và dịch vụ cuối cùng được sản xuất ra trong phạm vi một quốc gia trong một thời kỳ nhất định (thường là một năm hoặc một quý). Ba đặc điểm cần nhớ: (1) chỉ tính hàng hóa và dịch vụ hợp pháp có thể bán trên thị trường (không tính hoạt động phi thị trường, kinh tế ngầm); (2) chỉ tính hàng hóa cuối cùng, không tính hàng hóa trung gian để tránh tính trùng; (3) GDP là dòng chảy sản xuất trong kỳ, không phải khối tài sản. Xe cũ sản xuất năm 2020 bán lại năm 2026 không làm tăng GDP 2026 (chỉ phần dịch vụ môi giới mới tạo giá trị năm 2026 được tính). Hàng tồn kho sản xuất năm 2026 chưa bán vẫn được tính vào GDP 2026 dưới dạng đầu tư tồn kho.",
+        "keyPoints": [
+          "GDP = giá trị thị trường hàng cuối cùng tạo ra trong nước trong một kỳ.",
+          "Không tính hàng trung gian; không tính chuyển khoản, hàng cũ bán lại (trừ dịch vụ mới).",
+          "GDP phản ánh dòng sản xuất trong kỳ, không phải khối tài sản."
+        ]
+      },
+      {
+        "heading": "Giá trị gia tăng và tránh tính trùng",
+        "explanation": "Giá trị gia tăng của một doanh nghiệp = doanh thu bán hàng − chi phí hàng hóa trung gian mua vào. Tổng giá trị gia tăng của mọi doanh nghiệp trong nền kinh tế đúng bằng GDP, vì phần trung gian được loại ra ở người mua lại được tính ở người bán trước. Với ly cà phê: nông dân tạo giá trị gia tăng 20 nghìn (giả định không dùng đầu vào trung gian), nhà rang thêm 45 − 20 = 25 nghìn, quán thêm 70 − 45 = 25 nghìn; tổng = 20 + 25 + 25 = 70 nghìn đồng = giá trị hàng cuối cùng. Cách tính theo chi tiêu chỉ tính hàng cuối cùng; cách tính theo giá trị gia tăng cộng giá trị tạo thêm ở mỗi công đoạn; cả hai cho cùng kết quả.",
+        "keyPoints": [
+          "Giá trị gia tăng = doanh thu − chi phí trung gian mua vào.",
+          "Tổng giá trị gia tăng = GDP = tổng chi tiêu hàng cuối cùng.",
+          "Không cộng doanh thu các công đoạn vì sẽ bị tính trùng."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Giá trị gia tăng",
+        "expression": "VA_i = Doanh thu_i − Chi phí hàng hóa trung gian_i;  GDP = Σ VA_i",
+        "variables": [
+          { "symbol": "VA_i", "meaning": "Giá trị gia tăng của doanh nghiệp/công đoạn i" },
+          { "symbol": "GDP", "meaning": "Tổng sản phẩm quốc nội (theo giá thị trường)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Chuỗi sản xuất ly cà phê 70 nghìn đồng",
+        "context": "Giả định: nông dân trồng và bán hạt cà phê thô cho nhà rang với giá 20 nghìn đồng (không có đầu vào trung gian); nhà rang bán bột cà phê cho quán giá 45 nghìn đồng; quán pha chế, phục vụ bán ly cà phê cho khách hàng cuối cùng giá 70 nghìn đồng. Chỉ xét một ly.",
+        "calculation": "Giá trị gia tăng: nông dân: 20 nghìn đồng; nhà rang: 45 − 20 = 25 nghìn đồng; quán: 70 − 45 = 25 nghìn đồng. Tổng giá trị gia tăng = 20 + 25 + 25 = 70 nghìn đồng. Nếu cộng mù quáng doanh thu: 20 + 45 + 70 = 135 nghìn đồng, đã tính hạt cà phê 3 lần, bột cà phê 2 lần — sai vì tính trùng.",
+        "interpretation": "GDP chỉ được cộng 70 nghìn đồng cho ly cà phê cuối cùng: một lần ở khâu bán lẻ (phương pháp chi tiêu) hoặc 70 nghìn cộng từ giá trị gia tăng các khâu. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Khoản mục nào được tính vào GDP năm nay của Việt Nam và khoản mục nào không?",
+      "assumptions": "Xét GDP theo khái niệm chuẩn: sản xuất trong nước, hàng cuối cùng, trong kỳ; các tình huống là giả định.",
+      "config": {
+        "title": "Có tính vào GDP năm nay không?",
+        "categories": ["Được tính vào GDP năm nay", "Không được tính vào GDP năm nay"],
+        "items": [
+          { "text": "Ly cà phê bán cho khách hàng cuối cùng tại quán trong năm nay.", "category": 0, "explanation": "Hàng cuối cùng sản xuất trong nước trong năm ⇒ được tính vào GDP (giá trị thị trường 70 nghìn đồng)." },
+          { "text": "Hạt cà phê thô bán từ nông dân cho nhà rang trong năm nay.", "category": 1, "explanation": "Là hàng trung gian, giá trị của nó đã nằm trong bột cà phê và ly cà phê cuối cùng ⇒ không tính riêng để tránh tính trùng." },
+          { "text": "Một chiếc xe máy sản xuất năm nay nhưng chưa bán, đưa vào tồn kho.", "category": 0, "explanation": "GDP tính theo sản xuất: hàng tồn kho được tính là đầu tư tồn kho trong năm sản xuất." },
+          { "text": "Chiếc xe máy cũ được một hộ gia đình bán cho hộ khác trong năm nay.", "category": 1, "explanation": "Xe đã được tính vào GDP năm sản xuất trước; bán lại chỉ là chuyển nhượng tài sản, không tạo sản xuất mới (trừ dịch vụ môi giới nếu có)." },
+          { "text": "Dịch vụ cắt tóc của một tiệm trong năm nay.", "category": 0, "explanation": "Dịch vụ cuối cùng được sản xuất và bán trong năm ⇒ tính vào GDP." },
+          { "text": "Khoản trợ cấp thất nghiệp chính phủ chuyển cho một hộ gia đình.", "category": 1, "explanation": "Chuyển khoản không tương ứng với hàng hóa/dịch vụ mới được sản xuất ⇒ không tính vào GDP." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Vì sao GDP không tính riêng giá trị hàng hóa trung gian?",
+        "options": ["Vì hàng trung gian không có giá", "Vì giá trị của chúng đã có trong giá trị hàng hóa cuối cùng; tính riêng sẽ bị trùng", "Vì chúng chỉ được sản xuất ở nước ngoài", "Vì chúng không tạo ra giá trị gia tăng"],
+        "answerIndex": 1,
+        "explanation": "Giá trị hàng trung gian là một phần của giá trị hàng cuối cùng; nếu cộng cả hai sẽ tính trùng (như ví dụ 20 + 45 + 70)."
+      },
+      {
+        "question": "Một công ty may mua vải 200 triệu đồng, may áo và bán được 350 triệu đồng trong năm. Giá trị gia tăng của công ty là bao nhiêu?",
+        "options": ["350 triệu đồng", "200 triệu đồng", "150 triệu đồng", "550 triệu đồng"],
+        "answerIndex": 2,
+        "explanation": "Giá trị gia tăng = doanh thu − chi phí hàng trung gian = 350 − 200 = 150 triệu đồng. Cộng 350 vào GDP sẽ tính vải hai lần."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một chiếc bánh mì trải qua: nông dân bán lúa mì 5 nghìn; nhà máy xay bột bán bột 12 nghìn; lò nướng bán bánh mì 25 nghìn. Tính giá trị gia tăng từng khâu và GDP đóng góp cho ổ bánh mì.",
+        "answer": "Giá trị gia tăng: nông dân 5; xay bột 12 − 5 = 7; lò nướng 25 − 12 = 13; tổng GDP = 5 + 7 + 13 = 25 nghìn đồng (bằng giá bán bánh cuối cùng)",
+        "steps": ["Nông dân: 5 (không đầu vào trung gian).", "Nhà máy xay: 12 − 5 = 7.", "Lò nướng: 25 − 12 = 13.", "Tổng: 5 + 7 + 13 = 25 nghìn đồng."]
+      },
+      {
+        "question": "Giải thích vì sao một bức tranh vẽ của họa sĩ bán cho hộ gia đình được tính vào GDP, còn việc bạn tự nấu ăn tại nhà thì không.",
+        "answer": "Tranh bán qua thị trường tạo giá trị thị trường ghi nhận được; bữa ăn tự nấu là hoạt động phi thị trường không có giao dịch nên GDP không tính (dù có tạo giá trị sử dụng)",
+        "steps": ["GDP chỉ đo giá trị thị trường của hàng hóa/dịch vụ được bán.", "Tranh bán cho hộ gia đình là giao dịch thị trường ⇒ tính vào GDP (đầu tư tư nhân/tiêu dùng tùy loại tài sản).", "Bữa cơm tự nấu không qua thị trường ⇒ không tính, đây là một hạn chế của GDP."]
+      }
+    ],
+    "summary": [
+      "GDP là giá trị thị trường của hàng hóa, dịch vụ cuối cùng sản xuất trong nước trong một kỳ.",
+      "Không tính hàng trung gian, chuyển khoản hay xe cũ bán lại; hàng tồn kho vẫn tính khi sản xuất.",
+      "Tổng giá trị gia tăng qua các khâu bằng giá trị hàng cuối cùng."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 10 (Đo lường thu nhập quốc dân): khái niệm GDP, hàng hóa trung gian và giá trị gia tăng",
+      "printPages": "1–13",
+      "pdfPages": "2–14",
+      "note": "Số liệu chuỗi cà phê, bánh mì là giả định. Số trang lấy theo mục lục bản trích; bản PDF thiếu một số trang đầu bìa/lời nói đầu."
+    }
+  },
+  {
+    "id": "macro-2-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch02",
+    "title": "Phương pháp chi tiêu: GDP = C + I + G + X − M",
+    "slug": "phuong-phap-chi-tieu-gdp-c-i-g-x-m",
+    "description": "Phân biệt bốn thành phần chi tiêu của GDP và giải thích vai trò của xuất khẩu ròng.",
+    "learningObjectives": [
+      "Nhận biết bốn thành phần C, I, G, X − M trong GDP",
+      "Phân loại một giao dịch thuộc thành phần nào",
+      "Tính GDP và tỷ trọng từng thành phần"
+    ],
+    "prerequisites": "Hoàn thành bài GDP: khái niệm, giá trị gia tăng và hàng hóa cuối cùng.",
+    "estimatedMinutes": 15,
+    "difficulty": "Cơ bản",
+    "scenario": "Bạn mua một ly trà sữa của quán trong nước (tiêu dùng), một chiếc xe máy, trường đại học xây thêm khu nhà học, doanh nghiệp bán cà phê rang xay ra nước ngoài và người dân mua điện thoại nhập khẩu. Tất cả khoản này cộng lại thế nào thành GDP?",
+    "sections": [
+      {
+        "heading": "Bốn thành phần chi tiêu",
+        "explanation": "Theo phương pháp chi tiêu (luồng tiền) tính GDP bằng tổng chi tiêu của nền kinh tế cho hàng cuối cùng: GDP = C + I + G + X − M. C (tiêu dùng hộ gia đình): chi của hộ cho hàng tiêu dùng lâu bền, không lâu bền và dịch vụ, không gồm mua nhà ở mới. I (đầu tư): chi cho vốn hiện vật mới của doanh nghiệp (nhà xưởng, máy móc, thiết bị) + mua nhà ở mới của hộ + đầu tư tồn kho. G (chi tiêu chính phủ): chi mua hàng hóa và dịch vụ của chính quyền các cấp, không gồm các khoản chuyển khoản như trợ cấp. X (xuất khẩu): hàng hóa, dịch vụ sản xuất trong nước bán ra nước ngoài. M (nhập khẩu): hàng hóa dịch vụ nước ngoài được mua vào nội địa; bị trừ vì đã nằm trong C, I, G nhưng không do nền kinh tế trong nước sản xuất. X − M = xuất khẩu ròng (NX).",
+        "keyPoints": [
+          "GDP = C + I + G + X − M.",
+          "I chỉ gồm đầu tư vốn mới, nhà ở mới, tồn kho; không tính mua cổ phiếu tài chính.",
+          "G không gồm trợ cấp chuyển khoản; M bị trừ vì không sản xuất trong nước."
+        ]
+      },
+      {
+        "heading": "Xuất khẩu ròng và tỷ trọng các thành phần",
+        "explanation": "Xuất khẩu ròng NX = X − M: dương là thặng dư thương mại, âm là thâm hụt thương mại. Khi một hộ Việt Nam mua điện thoại nhập khẩu: giá trị nằm trong C (khi thống kê chi tiêu dân cư) nhưng bị trừ ở M nên không làm tăng GDP Việt Nam; nó làm tăng GDP của nước sản xuất. Tương tự, máy móc nhập khẩu được doanh nghiệp đầu tư nằm trong I rồi bị trừ ở M. Tỷ trọng các thành phần so với GDP giúp nhận diện động lực tăng trưởng; ở các nền kinh tế mở, xuất khẩu có thể rất lớn so với GDP (kể cả X và M đều là tỷ lệ lớn).",
+        "keyPoints": [
+          "NX = X − M; NX dương: thặng dư, NX âm: thâm hụt thương mại.",
+          "Hàng nhập khẩu không làm tăng GDP trong nước vì bị trừ ở M.",
+          "Tỷ trọng C, I, G, NX phản ánh cơ cấu tổng cầu."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Đồng nhất thức chi tiêu",
+        "expression": "GDP = C + I + G + X − M;  NX = X − M",
+        "variables": [
+          { "symbol": "C", "meaning": "Tiêu dùng hộ gia đình" },
+          { "symbol": "I", "meaning": "Đầu tư trong nước (gồm nhà ở mới, tồn kho)" },
+          { "symbol": "G", "meaning": "Chi tiêu mua hàng, dịch vụ của chính phủ" },
+          { "symbol": "X, M", "meaning": "Xuất khẩu, nhập khẩu hàng hóa và dịch vụ" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "GDP của một nền kinh tế giả định",
+        "context": "Giả định theo giá hiện hành (nghìn tỷ đồng): C = 65; I = 22; G = 18; X = 25; M = 27.",
+        "calculation": "NX = X − M = 25 − 27 = −2 (thâm hụt thương mại 2 nghìn tỷ). GDP = C + I + G + X − M = 65 + 22 + 18 + 25 − 27 = 103 (nghìn tỷ đồng). Tỷ trọng: C = 65/103 ≈ 63,1%; I = 22/103 ≈ 21,4%; G = 18/103 ≈ 17,5%; NX = −2/103 ≈ −1,9%. Nếu C tăng thêm 5 (thành 70), các thành phần khác giữ nguyên: GDP = 108. Nếu M tăng thêm 5 (thành 32) do hộ dân mua nhiều hàng nhập khẩu hơn: GDP = 103 − 5 = 98, NX = 25 − 32 = −7.",
+        "interpretation": "Tiêu dùng chiếm phần lớn GDP; xuất khẩu ròng âm nhẹ là bình thường với nhiều nền kinh tế. Nhập khẩu tăng không làm GDP tăng mà còn giảm GDP trong nước nếu thay thế hàng nội địa. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "gdp-components",
+      "question": "Điều chỉnh C, I, G, X, M: GDP và xuất khẩu ròng thay đổi thế nào? Thành phần nào đóng góp lớn nhất?",
+      "assumptions": "Nền kinh tế giả định, giá trị tính theo nghìn tỷ đồng hiện hành (không xét thuế gián thu thống kê riêng).",
+      "config": { "consumption": 65, "investment": 22, "governmentSpending": 18, "exports": 25, "imports": 27 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Hộ gia đình mua một chiếc điện thoại nhập khẩu. Trong GDP theo chi tiêu, khoản này được xử lý thế nào?",
+        "options": ["Tăng C và tăng M nên tác động ròng lên GDP bằng 0 (không tính vào GDP trong nước)", "Chỉ tăng C làm GDP tăng", "Chỉ tăng I làm GDP tăng", "Tăng G làm GDP tăng"],
+        "answerIndex": 0,
+        "explanation": "Điện thoại nhập khẩu nằm trong C nhưng bị trừ ở M (hàng không sản xuất trong nước), nên tác động ròng lên GDP trong nước bằng 0."
+      },
+      {
+        "question": "Khoản nào sau đây KHÔNG được tính vào G?",
+        "options": ["Chi trả lương giáo viên trường công", "Mua thuốc men cho bệnh viện công", "Trợ cấp thất nghiệp cho hộ gia đình", "Xây dựng đường giao thông công cộng"],
+        "answerIndex": 2,
+        "explanation": "G chỉ tính chi mua hàng hóa, dịch vụ. Trợ cấp thất nghiệp là chuyển khoản, không tương ứng sản xuất hàng hóa/dịch vụ mới nên không tính vào GDP."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Cho C = 70, I = 25, G = 20, X = 30, M = 28 (nghìn tỷ đồng). Tính GDP và NX, cho biết nền kinh tế thặng dư hay thâm hụt thương mại.",
+        "answer": "NX = 30 − 28 = +2 (thặng dư 2 nghìn tỷ); GDP = 70 + 25 + 20 + 30 − 28 = 117 nghìn tỷ đồng",
+        "steps": ["NX = X − M = 30 − 28 = 2.", "GDP = C + I + G + NX = 70 + 25 + 20 + 2 = 117.", "NX > 0 ⇒ thặng dư thương mại."]
+      },
+      {
+        "question": "Phân loại: (a) doanh nghiệp mua máy móc mới; (b) hộ gia đình mua nhà ở mới; (c) hộ gia đình mua cổ phiếu; (d) tồn kho tăng.",
+        "answer": "(a) I; (b) I; (c) không tính vào GDP (giao dịch tài chính, chỉ chuyển quyền sở hữu); (d) I (đầu tư tồn kho)",
+        "steps": ["Mua máy móc mới: đầu tư cố định của doanh nghiệp ⇒ I.", "Nhà ở mới: đầu tư dân cư ⇒ I.", "Cổ phiếu không tạo sản xuất mới ⇒ không tính vào GDP; hoa hồng môi giới mới tính vào tiêu dùng dịch vụ.", "Tồn kho tăng được tính bằng chênh lệch tồn kho cuối kỳ − đầu kỳ ⇒ I."]
+      }
+    ],
+    "summary": [
+      "GDP = C + I + G + X − M; xuất khẩu ròng NX = X − M.",
+      "I gồm đầu tư cố định doanh nghiệp, nhà ở mới, tồn kho; G không gồm chuyển khoản.",
+      "Hàng nhập khẩu nằm trong C/I/G nhưng bị trừ ở M nên không tính vào GDP trong nước."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 10 (Đo lường thu nhập quốc dân): các thành phần của GDP — tiêu dùng, đầu tư, chi tiêu chính phủ, xuất khẩu ròng",
+      "printPages": "1–13",
+      "pdfPages": "2–14",
+      "note": "Số liệu các thành phần C, I, G, X, M là giả định phục vụ tính toán."
+    }
+  },
+  {
+    "id": "macro-2-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch02",
+    "title": "GDP danh nghĩa, GDP thực và chỉ số giảm phát",
+    "slug": "gdp-danh-nghia-gdp-thuc-chi-so-giam-phat",
+    "description": "Phân biệt GDP danh nghĩa với GDP thực và tính chỉ số giảm phát GDP.",
+    "learningObjectives": [
+      "Phân biệt GDP danh nghĩa và GDP thực",
+      "Tính chỉ số giảm phát GDP và giải thích ý nghĩa",
+      "Tính tốc độ tăng GDP danh nghĩa và GDP thực, tách phần giá và phần lượng"
+    ],
+    "prerequisites": "Hoàn thành bài Phương pháp chi tiêu: GDP = C + I + G + X − M.",
+    "estimatedMinutes": 16,
+    "difficulty": "Trung bình",
+    "scenario": "GDP danh nghĩa của một nước tăng 33,2% một năm có vẻ rất cao. Nhưng nếu giá cả tăng mạnh, người dân có giàu lên thêm 33% không? Cần một thước đo sản lượng thực tế bỏ ảnh hưởng của giá.",
+    "sections": [
+      {
+        "heading": "GDP danh nghĩa và GDP thực",
+        "explanation": "GDP danh nghĩa (GDP theo giá hiện hành) tính giá trị sản lượng bằng giá của chính năm đó, nên tăng khi cả giá và sản lượng tăng. GDP thực (GDP theo giá cố định/gốc) tính giá trị sản lượng hiện tại bằng giá của một năm gốc, nên chỉ phản ánh thay đổi sản lượng thực tế. Vì mục tiêu so sánh phúc lợi vật chất và tăng trưởng, các nhà kinh tế dùng GDP thực. Khi giá tăng, GDP danh nghĩa tăng nhanh hơn GDP thực; khi giá giảm, có thể xảy ra ngược lại.",
+        "keyPoints": [
+          "GDP danh nghĩa = Σ P_năm hiện tại × Q_năm hiện tại.",
+          "GDP thực = Σ P_năm gốc × Q_năm hiện tại.",
+          "Tăng trưởng kinh tế và mức sống dùng GDP thực, không dùng GDP danh nghĩa."
+        ]
+      },
+      {
+        "heading": "Chỉ số giảm phát GDP",
+        "explanation": "Chỉ số giảm phát GDP = GDP danh nghĩa / GDP thực × 100. Vì cùng dùng giỏ sản lượng hiện tại nên chỉ số này phản ánh sự thay đổi giá của toàn bộ hàng hóa nằm trong GDP so với năm gốc (năm gốc bằng 100). Tỷ lệ lạm phát theo chỉ số giảm phát là phần trăm thay đổi của chỉ số giữa hai kỳ. Khác với CPI (dùng giỏ hàng tiêu dùng cố định, có cả hàng nhập khẩu), chỉ số giảm phát dùng giỏ sản lượng hiện hành, chỉ gồm hàng sản xuất trong nước, nên chỉ số giảm phát ngầm điều chỉnh cả cơ cấu hàng. Tăng trưởng GDP thực = tăng trưởng GDP danh nghĩa trừ gần đúng tăng giá (chênh lệch nhiều hơn khi tỷ lệ lớn).",
+        "keyPoints": [
+          "Chỉ số giảm phát GDP = GDP danh nghĩa / GDP thực × 100.",
+          "Năm gốc có chỉ số giảm phát bằng 100.",
+          "Tăng trưởng danh nghĩa gồm phần giá + phần lượng; GDP thực chỉ có phần lượng."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Chỉ số giảm phát GDP",
+        "expression": "D = (GDP danh nghĩa / GDP thực) × 100",
+        "variables": [
+          { "symbol": "D", "meaning": "Chỉ số giảm phát GDP (năm gốc = 100)" }
+        ]
+      },
+      {
+        "name": "Tăng trưởng danh nghĩa và thực",
+        "expression": "g_nominal = (GDP_n, t / GDP_n, t−1 − 1)×100%;  g_real = (GDP_r, t / GDP_r, t−1 − 1)×100%",
+        "variables": [
+          { "symbol": "GDP_n", "meaning": "GDP danh nghĩa" },
+          { "symbol": "GDP_r", "meaning": "GDP thực" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Một nền kinh tế hai hàng hóa A và B",
+        "context": "Giả định năm gốc: P_A0 = 30, P_B0 = 25, Q_A0 = 100, Q_B0 = 80. Năm hiện tại: P_A = 36, P_B = 30, Q_A = 110, Q_B = 90.",
+        "calculation": "GDP danh nghĩa năm gốc = 30×100 + 25×80 = 3.000 + 2.000 = 5.000. GDP danh nghĩa năm nay = 36×110 + 30×90 = 3.960 + 2.700 = 6.660. GDP thực năm nay (lấy giá năm gốc) = 30×110 + 25×90 = 3.300 + 2.250 = 5.550. Chỉ số giảm phát = 6.660/5.550×100 = 120. Tăng GDP danh nghĩa = 6.660/5.000 − 1 = 33,2%. Tăng GDP thực = 5.550/5.000 − 1 = 11,0%. Phần tăng do giá ≈ 20% (chỉ số giảm phát 120), cộng lượng 11% ⇒ danh nghĩa 1,2×1,11 − 1 = 33,2%.",
+        "interpretation": "Sản lượng thực chỉ tăng 11% trong khi GDP danh nghĩa tăng 33,2%; phần lớn chênh lệch là do giá tăng 20% so với năm gốc. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "gdp-deflator",
+      "question": "Thay đổi giá và sản lượng: GDP danh nghĩa, GDP thực và chỉ số giảm phát thay đổi ra sao?",
+      "assumptions": "Nền kinh tế chỉ gồm hai hàng hóa; năm gốc P_A0 = 30, P_B0 = 25, Q_A0 = 100, Q_B0 = 80 (giả định), giá tính theo nghìn đồng, sản lượng theo triệu sản phẩm.",
+      "config": { "priceA": 36, "priceB": 30, "quantityA": 110, "quantityB": 90 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Nếu giá cả tăng còn sản lượng không đổi thì chỉ số giảm phát GDP và GDP thực thay đổi thế nào?",
+        "options": ["Chỉ số giảm phát tăng, GDP thực không đổi", "GDP thực tăng, chỉ số giảm phát không đổi", "Cả hai cùng tăng 10%", "Cả hai không đổi"],
+        "answerIndex": 0,
+        "explanation": "GDP thực dùng giá cố định nên không đổi khi sản lượng không đổi. GDP danh nghĩa tăng do giá tăng nên chỉ số giảm phát (danh nghĩa/thực) tăng."
+      },
+      {
+        "question": "Trong ví dụ trên (GDP danh nghĩa năm nay 6.660, GDP thực 5.550, năm gốc 5.000), tốc độ tăng GDP thực là bao nhiêu?",
+        "options": ["33,2%", "20%", "11%", "120%"],
+        "answerIndex": 2,
+        "explanation": "GDP thực = 5.550 so với 5.000 năm gốc ⇒ tăng 550/5.000 = 11%. 33,2% là tăng danh nghĩa; 20% là mức giá (chỉ số giảm phát 120)."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Năm gốc: P_A = 20, P_B = 10, Q_A = 50, Q_B = 100. Năm nay: P_A = 24, P_B = 12, Q_A = 60, Q_B = 120. Tính GDP danh nghĩa năm nay, GDP thực năm nay, chỉ số giảm phát và tăng trưởng thực.",
+        "answer": "GDP danh nghĩa = 1.440 + 1.440 = 2.880; GDP năm gốc = 1.000 + 1.000 = 2.000; GDP thực = 20×60 + 10×120 = 2.400; chỉ số giảm phát = 2.880/2.400×100 = 120; tăng trưởng thực = 2.400/2.000 − 1 = 20%",
+        "steps": ["GDP danh nghĩa năm gốc = 20×50 + 10×100 = 2.000.", "GDP danh nghĩa năm nay = 24×60 + 12×120 = 2.880.", "GDP thực năm nay = 20×60 + 10×120 = 2.400.", "Chỉ số giảm phát = 2.880/2.400×100 = 120 (giá tăng 20% so với gốc).", "Tăng GDP thực = 2.400/2.000 − 1 = 20%; GDP danh nghĩa tăng 44% = 1,2×1,2 − 1."]
+      },
+      {
+        "question": "Vì sao GDP danh nghĩa tăng 10% và giá tăng 10% thì GDP thực gần như không đổi? Giải thích bằng công thức liên hệ.",
+        "answer": "Vì (1 + tăng danh nghĩa) = (1 + tăng giá)×(1 + tăng thực): 1,10 = 1,10×(1 + g_real) ⇒ g_real ≈ 0%; GDP thực phần lớn không đổi (chính xác: 1,10/1,10 − 1 = 0 nếu lạm phát đo đúng bằng cùng chỉ số giá)",
+        "steps": ["GDP danh nghĩa = GDP thực × (chỉ số giảm phát/100).", "Tăng danh nghĩa ≈ tăng thực + tăng giá + tích hai tỷ lệ.", "Khi cả hai cùng 10%: 1,1×1,1 = 1,21 (21% danh nghĩa nếu thực tăng 10%); nếu danh nghĩa chỉ tăng 10% và giá tăng 10% thì thực không đổi."]
+      }
+    ],
+    "summary": [
+      "GDP danh nghĩa dùng giá hiện hành; GDP thực dùng giá năm gốc, phản ánh đúng sản lượng.",
+      "Chỉ số giảm phát GDP = GDP danh nghĩa / GDP thực × 100.",
+      "Tăng trưởng thực tập trung vào phần lượng; không dùng GDP danh nghĩa để đo mức sống."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 10 (Đo lường thu nhập quốc dân): GDP thực và GDP danh nghĩa; chỉ số giảm phát GDP",
+      "printPages": "1–13",
+      "pdfPages": "2–14",
+      "note": "Bảng số liệu hai hàng hóa là giả định."
+    }
+  },
+  {
+    "id": "macro-2-4",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch02",
+    "title": "GDP và phúc lợi: những gì GDP bỏ sót",
+    "slug": "gdp-va-phuc-loi-nhung-gi-gdp-bo-sot",
+    "description": "Đánh giá ưu điểm và hạn chế của GDP khi đo mức sống, phúc lợi xã hội.",
+    "learningObjectives": [
+      "Nêu những mặt tích cực của GDP như thước đo mức sống",
+      "Chỉ ra những yếu tố phúc lợi mà GDP không tính hoặc chưa trừ",
+      "Giải thích vì sao GDP vẫn được dùng phổ biến dù có hạn chế"
+    ],
+    "prerequisites": "Hoàn thành các bài GDP trước trong chương.",
+    "estimatedMinutes": 13,
+    "difficulty": "Cơ bản",
+    "scenario": "Một nền kinh tế có GDP tăng đều nhờ sản xuất nhiều hơn, nhưng người dân kêu ca vì tắc đường, ô nhiễm, và phải làm thêm nhiều giờ. Ngược lại, một gia đình cha mẹ nghỉ làm ở nhà chăm con nhiều hơn khiến GDP không tăng nhưng phúc lợi gia đình có thể cao hơn. GDP có phản ánh đủ hạnh phúc không?",
+    "sections": [
+      {
+        "heading": "GDP là thước đo tốt cho mức sống vật chất",
+        "explanation": "GDP thực bình quân đầu người có tương quan cao với thu nhập, tiêu dùng, chất lượng nhà ở, dinh dưỡng, giáo dục, y tế và tuổi thọ ở nhiều nước. Một nền kinh tế có GDP thực đầu người cao thường có khả năng cung cấp nhiều hàng hóa dịch vụ hơn, trừ ô nhiễm và tăng trưởng nhanh. Vì vậy GDP vẫn là chỉ tiêu phổ biến, dễ so sánh giữa các nước và theo thời gian. Tuy nhiên GDP chỉ là phương tiện, không phải mục tiêu cuối cùng; cần dùng cùng các chỉ tiêu xã hội khác.",
+        "keyPoints": [
+          "GDP thực bình quân đầu người tương quan mạnh với nhiều khía cạnh mức sống.",
+          "Dễ đo lường, so sánh quốc tế theo chuẩn thống nhất.",
+          "GDP là phương tiện cho phúc lợi, không phải thước đo đầy đủ của phúc lợi."
+        ]
+      },
+      {
+        "heading": "Những hạn chế của GDP",
+        "explanation": "GDP bỏ sót: (1) giá trị thời gian nghỉ ngơi và lao động nội trợ, chăm sóc con, người già tại nhà (không qua thị trường); (2) hoạt động kinh tế ngầm không báo cáo; (3) chất lượng môi trường: ô nhiễm, tắc nghẽn, suy giảm tài nguyên thường không bị trừ (đôi khi tăng chi phí chữa trị còn làm GDP tăng); (4) phân phối thu nhập và bất bình đẳng; (5) chất lượng hàng hóa, an toàn thực phẩm, sức khỏe tinh thần, tội phạm, chất lượng thể chế và niềm tin xã hội. Một số nước bổ sung chỉ tiêu như GDP xanh điều chỉnh môi trường, chỉ số phát triển con người HDI (thu nhập, giáo dục, tuổi thọ), chỉ số hạnh phúc. So sánh GDP giữa nước giàu và nước đang phát triển còn cần điều chỉnh tỷ giá và quy mô dân số.",
+        "keyPoints": [
+          "Không tính nghỉ ngơi, lao động gia đình, kinh tế ngầm.",
+          "Không trừ ô nhiễm, tắc nghẽn, cạn kiệt tài nguyên; bỏ qua phân phối và chất lượng thể chế.",
+          "Chỉ tiêu bổ sung: HDI, GDP xanh, bất bình đẳng."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Tăng trưởng vs giờ làm việc và môi trường (giả định)",
+        "context": "Giả định một nền kinh tế có hai phương án trong 1 năm: (A) tăng GDP thực từ 100 lên 106 (tăng 6%) nhưng mỗi lao động làm thêm 5 giờ/tuần (từ 40 lên 45 giờ) và ô nhiễm không khí tăng làm chi phí khám chữa bệnh tăng 2% GDP; (B) tăng GDP thực lên 104 (4%) nhưng giữ nguyên giờ làm và giảm ô nhiễm nhờ đầu tư công nghệ sạch.",
+        "calculation": "Phương án A: GDP tăng 6%, nhưng nếu tính “GDP thực trên một giờ làm việc”: ban đầu 100/40 = 2,5 đơn vị/giờ; sau 106/45 ≈ 2,36 đơn vị/giờ, tức giảm khoảng 5,8% năng suất mỗi giờ. Nếu trừ chi phí tổn hại môi trường 2% GDP: GDP điều chỉnh ≈ 106×(1 − 0,02) ≈ 103,9, chỉ còn cao hơn 3,9% so với ban đầu. Phương án B: GDP tăng 4%, năng suất mỗi giờ 104/40 = 2,6 (+4%), không bị trừ môi trường.",
+        "interpretation": "Cùng nhìn GDP tăng trưởng, phương án A kém hơn khi xét giờ làm và môi trường: GDP không phản ánh chi phí thời gian và tổn hại môi trường. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Yếu tố nào được GDP tính (hoặc ước tính được qua thị trường) và yếu tố nào GDP chưa phản ánh?",
+      "assumptions": "Phân loại theo khái niệm và hạn chế chuẩn của GDP; tình huống là giả định.",
+      "config": {
+        "title": "GDP tính được gì, bỏ sót gì?",
+        "categories": ["GDP có tính (hoặc ước tính qua thị trường)", "GDP không tính / chưa phản ánh"],
+        "items": [
+          { "text": "Giá trị một chiếc nồi cơm điện bán cho hộ gia đình.", "category": 0, "explanation": "Hàng tiêu dùng lâu bền bán trên thị trường ⇒ nằm trong C của GDP." },
+          { "text": "Thời gian bố mẹ nghỉ làm ở nhà chăm con nhỏ.", "category": 1, "explanation": "Hoạt động tạo giá trị nhưng phi thị trường nên GDP không tính." },
+          { "text": "Dịch vụ khám chữa bệnh có thanh toán tại bệnh viện.", "category": 0, "explanation": "Dịch vụ thị trường được mua bán ⇒ tính vào GDP." },
+          { "text": "Thiệt hại do ô nhiễm không khí, tiếng ồn và tắc đường gây ra.", "category": 1, "explanation": "GDP không trừ tổn hại môi trường, tắc nghẽn; thậm chí chi phí chữa trị còn làm GDP tăng." },
+          { "text": "Mức độ bất bình đẳng thu nhập giữa các nhóm dân cư.", "category": 1, "explanation": "GDP là số tổng, không cho biết phân phối thu nhập giữa các hộ." },
+          { "text": "Doanh thu của hoạt động mua bán không khai báo thuế (kinh tế ngầm).", "category": 1, "explanation": "Hoạt động ngầm không được thống kê nên GDP không tính đủ (chưa ước tính)." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Yếu tố nào sau đây làm GDP chưa phản ánh đúng phúc lợi?",
+        "options": ["GDP không trừ thiệt hại ô nhiễm môi trường", "GDP tính cả hàng hóa bán hợp pháp", "GDP thực dùng giá năm gốc", "GDP bình quân đầu người chia tổng GDP cho dân số"],
+        "answerIndex": 0,
+        "explanation": "GDP không trừ chi phí môi trường, không tính thời gian nghỉ ngơi hay lao động gia đình, nên không phải thước đo phúc lợi hoàn chỉnh."
+      },
+      {
+        "question": "Vì sao GDP vẫn được sử dụng rộng rãi dù có hạn chế?",
+        "options": ["Vì GDP đo được hạnh phúc chính xác", "Vì GDP tương quan tốt với mức sống vật chất, đo lường thống nhất, dễ so sánh theo thời gian và giữa các nước", "Vì GDP không có sai số", "Vì GDP tính cả lao động gia đình"],
+        "answerIndex": 1,
+        "explanation": "GDP là chỉ tiêu liên tục, thống nhất, dễ thu thập, thống nhất: mức GDP thực đầu người cao gắn với nhiều chỉ báo sống tốt hơn, nên được dùng như thước đo chính dù cần bổ sung chỉ tiêu khác."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Hãy nêu hai ví dụ về hoạt động làm tăng phúc lợi nhưng không làm tăng GDP, và một ví dụ hoạt động làm tăng GDP nhưng không chắc làm tăng phúc lợi.",
+        "answer": "Không tăng GDP: tự nấu ăn, chăm sóc ông bà tại nhà (phi thị trường), hoặc thời gian nghỉ ngơi nhiều hơn. Tăng GDP nhưng không chắc tăng phúc lợi: sản xuất thêm hàng gây ô nhiễm, chi phí chữa bệnh do ô nhiễm, hoạt động phòng chống tội phạm nhiều hơn",
+        "steps": ["Hoạt động phi thị trường tạo giá trị sử dụng nhưng không qua giao dịch ⇒ GDP bỏ sót.", "Hoạt động gây tổn hại môi trường: GDP tăng nhưng chi phí thật trừ vào phúc lợi.", "Ví dụ khác: xây thêm trung tâm thương mại làm mất không gian xanh; sản xuất bao bì dùng một lần."]
+      },
+      {
+        "question": "Một nước có GDP thực 300 tỷ USD, dân số 100 triệu người. Tính GDP thực bình quân đầu người. Nếu GDP thực tăng 6% còn dân số tăng 2%, thu nhập bình quân đầu người tăng bao nhiêu phần trăm?",
+        "answer": "GDP thực/người = 3.000 USD. Sau 1 năm: GDP 318 tỷ, dân số 102 triệu ⇒ 318/102 ≈ 3.117,6 USD/người, tăng khoảng 3,9% (gần đúng 6% − 2% = 4%; chính xác 1,06/1,02 − 1 ≈ 3,92%)",
+        "steps": ["Ban đầu: 300 tỷ / 100 triệu = 3.000 USD/người.", "Sau 1 năm: 300×1,06 = 318 tỷ USD; dân số 100×1,02 = 102 triệu.", "Tỷ lệ tăng = 1,06/1,02 − 1 ≈ 0,0392 = 3,92%."]
+      }
+    ],
+    "summary": [
+      "GDP thực bình quân đầu người tương quan tốt với mức sống vật chất nhưng không đo trọn phúc lợi.",
+      "GDP bỏ sót lao động gia đình, nghỉ ngơi, kinh tế ngầm; không trừ ô nhiễm, không đo phân phối và chất lượng xã hội.",
+      "Cần kết hợp GDP với các chỉ tiêu xã hội, môi trường khi đánh giá chính sách."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 10 (Đo lường thu nhập quốc dân): GDP có phải là thước đo tốt cho phúc lợi kinh tế?",
+      "printPages": "1–13",
+      "pdfPages": "2–14",
+      "note": "Số liệu ví dụ là giả định; phần chỉ tiêu bổ sung HDI/GDP xanh được tác giả liên hệ thực tế thêm."
+    }
+  }
+]

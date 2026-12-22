@@ -1,0 +1,348 @@
+[
+  {
+    "id": "macro-8-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch08",
+    "title": "Mục tiêu và công cụ của ngân hàng trung ương",
+    "slug": "muc-tieu-va-cong-cu-cua-ngan-hang-trung-uong",
+    "description": "Hiểu mục tiêu của chính sách tiền tệ và ba công cụ cổ điển: nghiệp vụ thị trường mở, tỷ lệ dự trữ bắt buộc và lãi suất chiết khấu/điều hành.",
+    "learningObjectives": [
+      "Nêu mục tiêu của chính sách tiền tệ và vì sao cần NHTW độc lập tương đối",
+      "Phân biệt công cụ chính sách tiền tệ với công cụ tài khóa, thương mại",
+      "Xác định NHTW dùng công cụ nào theo hướng mở rộng hay thắt chặt và ước lượng tác động lên dự trữ, tiền gửi tiềm năng"
+    ],
+    "prerequisites": "Hoàn thành các bài của chương 7 (tiền, ngân hàng, số nhân tiền).",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Lạm phát tăng lên 6% trong khi mục tiêu là khoảng 4%. Ngân hàng trung ương cân nhắc ba việc: bán trái phiếu chính phủ trên thị trường mở, tăng tỷ lệ dự trữ bắt buộc, hoặc nâng lãi suất điều hành. Cả ba đều là công cụ tiền tệ, nhưng cơ chế tác động khác nhau. Chúng hoạt động ra sao?",
+    "sections": [
+      {
+        "heading": "Mục tiêu của chính sách tiền tệ",
+        "explanation": "Chính sách tiền tệ là các quyết định của ngân hàng trung ương về cung tiền và lãi suất nhằm ảnh hưởng đến nền kinh tế. Các mục tiêu thường được nêu: (1) ổn định giá cả — kiểm soát lạm phát ở mức thấp và dự đoán được (nhiều nước theo khung mục tiêu lạm phát, ví dụ mục tiêu quanh 4% ở Việt Nam trong những năm gần đây); (2) hỗ trợ việc làm cao và tăng trưởng bền vững, tận dụng nguồn lực nhưng không đánh đổi bằng lạm phát cao; (3) ổn định tài chính và thị trường ngoại hối. Trong ngắn hạn, chính sách tiền tệ có thể tác động lên sản lượng và việc làm qua tổng cầu; trong dài hạn, nó chủ yếu tác động lên mức giá — tăng trưởng dài hạn phụ thuộc năng suất, vốn, công nghệ, thể chế. Để tránh áp lực in tiền bù đắp thâm hụt ngân sách (thuế lạm phát), nhiều quốc gia trao cho NHTW sự độc lập tương đối trong điều hành mục tiêu lạm phát, đồng thời yêu cầu minh bạch và giải trình.",
+        "keyPoints": [
+          "Mục tiêu trọng tâm: ổn định giá cả; hỗ trợ việc làm, tăng trưởng trong ngắn hạn; ổn định tài chính.",
+          "Dài hạn tiền tệ trung tính: chính sách tiền tệ không làm tăng sản lượng tiềm năng.",
+          "NHTW độc lập tương đối giúp tránh in tiền tài trợ thâm hụt."
+        ]
+      },
+      {
+        "heading": "Ba công cụ cổ điển và hướng vận hành",
+        "explanation": "Nghiệp vụ thị trường mở (open market operations): NHTW mua/bán trái phiếu chính phủ trên thị trường. Khi NHTW mua trái phiếu, nó trả tiền cho người bán (ngân hàng thương mại), làm tăng dự trữ của hệ thống ngân hàng và tiền cơ sở → lãi suất liên ngân hàng giảm, khả năng cho vay tăng → chính sách mở rộng. Khi NHTW bán trái phiếu, dự trữ và tiền cơ sở giảm → thắt chặt. Tỷ lệ dự trữ bắt buộc: giảm rr làm số nhân tiền và nguồn vốn khả dụng của ngân hàng tăng → mở rộng; tăng rr → thắt chặt. Do tác động rất mạnh lên toàn hệ thống, rr ít khi được thay đổi thường xuyên. Lãi suất chiết khấu (lãi suất NHTW cho ngân hàng thương mại vay dự trữ): hạ lãi suất khuyến khích vay dự trữ và giảm lãi suất thị trường → mở rộng; nâng lên → thắt chặt. Trong thực tế hiện đại, nhiều NHTW dùng lãi suất điều hành (lãi suất chính sách) làm công cụ chính, kết hợp nghiệp vụ thị trường mở để giữ lãi suất liên ngân hàng gần mục tiêu; khi lãi suất gần 0, có thể dùng mua tài sản dài hạn (nới lỏng định lượng) để hạ lãi suất dài hạn. Công cụ tài khóa (thuế, chi tiêu công), công cụ thương mại (thuế nhập khẩu, hạn ngạch) không phải công cụ của NHTW.",
+        "keyPoints": [
+          "Mở rộng: mua trái phiếu trên thị trường mở, giảm rr, hạ lãi suất chiết khấu/điều hành.",
+          "Thắt chặt: bán trái phiếu, tăng rr, nâng lãi suất chiết khấu/điều hành.",
+          "Hiện đại: lãi suất điều hành + OMO là công cụ chính; thuế và chi tiêu công là chính sách tài khóa."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tác động của nghiệp vụ thị trường mở lên dự trữ và tiền gửi tiềm năng",
+        "expression": "ΔDự trữ hệ thống = ΔB (giá trị trái phiếu NHTW mua);  ΔTiền gửi tối đa = ΔB × (1/rr)",
+        "variables": [
+          { "symbol": "ΔB", "meaning": "Thay đổi tiền cơ sở do NHTW mua (+)/bán (−) trái phiếu" },
+          { "symbol": "rr", "meaning": "Tỷ lệ dự trữ bắt buộc" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "NHTW mua 100 tỷ trái phiếu trên thị trường mở",
+        "context": "Giả định rr = 10%; ban đầu không có rò rỉ tiền mặt và dự trữ dư. NHTW mua 100 tỷ trái phiếu chính phủ từ các ngân hàng thương mại.",
+        "calculation": "Ngân hàng thương mại bán trái phiếu nhận 100 tỷ dự trữ tại NHTW ⇒ dự trữ hệ thống tăng 100 tỷ, tiền cơ sở B tăng 100 tỷ. Với rr = 10% và mô hình đơn giản m = 1/rr = 10: tiền gửi tối đa có thể tăng thêm = 100 × 10 = 1.000 tỷ (tiền gửi mới tạo ra 900 tỷ). Nếu thay vì mua, NHTW bán 100 tỷ trái phiếu: dự trữ hệ thống giảm 100 tỷ, tiền gửi tiềm năng giảm tối đa 1.000 tỷ (khi các ngân hàng còn đủ dự trữ dư để thu hẹp).",
+        "interpretation": "Trong thực tế tác động nhỏ hơn 1.000 tỷ nếu công chúng giữ tiền mặt hoặc ngân hàng giữ dự trữ dư (xem bài 7-4). Số liệu là giả định."
+      },
+      {
+        "title": "Mua 100 tỷ khi có rò rỉ tiền mặt và dự trữ dư",
+        "context": "Giả định rr = 10%; c = 20% (tiền mặt/tiền gửi), e = 5% (dự trữ dư/tiền gửi); NHTW mua 100 tỷ trái phiếu; các tỷ lệ c, e không đổi.",
+        "calculation": "m = (1 + 0,20)/(0,10 + 0,05 + 0,20) = 1,20/0,35 ≈ 3,43. ΔM ≈ 3,43 × 100 ≈ 343 tỷ, thay vì 1.000 tỷ nếu không có rò rỉ. Nếu c giảm còn 10% và e = 0: m = 1,10/0,20 = 5,5 ⇒ ΔM ≈ 550 tỷ.",
+        "interpretation": "Cùng một công cụ và cùng liều lượng, hiệu quả lên cung tiền phụ thuộc hành vi ngân hàng và công chúng. Vì vậy NHTW thường điều hành theo lãi suất và theo dõi sát diễn biến tín dụng. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi công cụ/hành động sau có phải là công cụ chính sách tiền tệ của ngân hàng trung ương không?",
+      "assumptions": "Phân loại theo chủ thể ban hành (NHTW) và cơ chế tác động qua tiền cơ sở, dự trữ hay lãi suất điều hành.",
+      "config": {
+        "title": "Có phải công cụ chính sách tiền tệ?",
+        "categories": ["Công cụ chính sách tiền tệ", "Không phải công cụ chính sách tiền tệ"],
+        "items": [
+          { "text": "Ngân hàng trung ương mua trái phiếu chính phủ trên thị trường mở.", "category": 0, "explanation": "Nghiệp vụ thị trường mở: mua trái phiếu bơm dự trữ, tăng tiền cơ sở." },
+          { "text": "Ngân hàng trung ương tăng tỷ lệ dự trữ bắt buộc.", "category": 0, "explanation": "Tăng rr làm giảm số nhân tiền và khả năng cho vay của ngân hàng thương mại ⇒ thắt chặt." },
+          { "text": "Ngân hàng trung ương hạ lãi suất điều hành.", "category": 0, "explanation": "Lãi suất chính sách là công cụ tiền tệ trực tiếp, tác động qua lãi suất liên ngân hàng và cho vay." },
+          { "text": "Chính phủ giảm thuế giá trị gia tăng để kích thích tiêu dùng.", "category": 1, "explanation": "Thuế là công cụ chính sách tài khóa của chính phủ, không do NHTW quyết định." },
+          { "text": "Bộ Tài chính phát hành trái phiếu để tài trợ dự án cao tốc.", "category": 1, "explanation": "Phát hành nợ của Kho bạc là quản lý ngân sách/tài khóa; chỉ khi NHTW mua bán trên thị trường mở mới là công cụ tiền tệ." },
+          { "text": "Ngân hàng trung ương nâng lãi suất chiết khấu cho vay dự trữ của ngân hàng thương mại.", "category": 0, "explanation": "Lãi suất chiết khấu là một công cụ tiền tệ cổ điển; nâng lên làm kém hấp dẫn việc vay dự trữ ⇒ thắt chặt." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Để thực hiện chính sách tiền tệ mở rộng, ngân hàng trung ương có thể:",
+        "options": ["Bán trái phiếu chính phủ trên thị trường mở", "Mua trái phiếu chính phủ, hạ lãi suất điều hành và/hoặc giảm tỷ lệ dự trữ bắt buộc", "Tăng tỷ lệ dự trữ bắt buộc và nâng lãi suất chiết khấu", "Tăng thuế tiêu thụ đặc biệt"],
+        "answerIndex": 1,
+        "explanation": "Mở rộng nghĩa là bơm thêm dự trữ/thanh khoản: mua trái phiếu (tăng tiền cơ sở), hạ lãi suất điều hành/chiết khấu, giảm rr (tăng số nhân). Bán trái phiếu, tăng rr, nâng lãi suất chiết khấu là thắt chặt; tăng thuế là chính sách tài khóa."
+      },
+      {
+        "question": "Vì sao ngày nay nhiều ngân hàng trung ương dùng lãi suất điều hành làm công cụ chính thay vì thay đổi tỷ lệ dự trữ bắt buộc thường xuyên?",
+        "options": ["Vì rr không còn ảnh hưởng gì đến ngân hàng", "Vì thay đổi rr tác động rất mạnh và khó lường lên toàn hệ thống, còn lãi suất điều hành linh hoạt, thay đổi được theo từng phiên họp và truyền dẫn qua thị trường tiền tệ", "Vì NHTW không được phép dùng nghiệp vụ thị trường mở", "Vì lãi suất điều hành không cần được công bố"],
+        "answerIndex": 1,
+        "explanation": "rr tác động qua số nhân tiền nên thay đổi nhỏ cũng có hiệu ứng lớn và phân phối không đều giữa các ngân hàng; vì vậy rr thường là chuẩn an toàn/thanh khoản ổn định, còn lãi suất chính sách là công cụ vận hành hằng ngày linh hoạt hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giả định rr = 10%, không có rò rỉ. (a) NHTW mua 50 tỷ trái phiếu trên thị trường mở: dự trữ hệ thống thay đổi bao nhiêu? Tiền gửi tối đa có thể tăng thêm bao nhiêu? (b) Nếu thay vì mua, NHTW bán 50 tỷ trái phiếu thì dự trữ hệ thống và tiền gửi tiềm năng thay đổi tối đa bao nhiêu?",
+        "answer": "(a) dự trữ +50 tỷ; tiền gửi tối đa +500 tỷ. (b) dự trữ −50 tỷ; tiền gửi tiềm năng giảm tối đa 500 tỷ (nếu hệ thống còn dự trữ dư để thu hẹp)",
+        "steps": ["(a) NHTW mua trái phiếu trả tiền vào dự trữ ngân hàng ⇒ ΔB = +50 tỷ.", "ΔTiền gửi tối đa = ΔB × (1/rr) = 50 × 10 = 500 tỷ.", "(b) NHTW bán trái phiếu thu về 50 tỷ dự trữ ⇒ ΔB = −50 tỷ.", "Tiền gửi tiềm năng giảm tối đa 50 × 10 = 500 tỷ; mức giảm thực tế phụ thuộc dự trữ dư và nhu cầu vay."]
+      },
+      {
+        "question": "Xác định công cụ và hướng chính sách: (a) NHTW tăng tỷ lệ dự trữ bắt buộc từ 10% lên 12%; (b) NHTW mua 20 nghìn tỷ trái phiếu khi kinh tế suy yếu; (c) NHTW nâng lãi suất điều hành khi lạm phát cao; (d) Chính phủ tăng chi xây cầu.",
+        "answer": "(a) tỷ lệ dự trữ bắt buộc — thắt chặt; (b) nghiệp vụ thị trường mở — mở rộng; (c) lãi suất điều hành — thắt chặt; (d) chính sách tài khóa mở rộng, không phải công cụ tiền tệ",
+        "steps": ["(a) rr tăng ⇒ số nhân tiền giảm, khả năng cho vay giảm ⇒ thắt chặt.", "(b) Mua trái phiếu ⇒ dự trữ và tiền cơ sở tăng ⇒ mở rộng.", "(c) Lãi suất điều hành tăng ⇒ lãi suất thị trường tăng, hạn chế vay ⇒ thắt chặt.", "(d) Chi tiêu công là công cụ tài khóa của chính phủ/Quốc hội ⇒ AD tăng nhưng không phải công cụ của NHTW."]
+      }
+    ],
+    "summary": [
+      "Chính sách tiền tệ nhằm ổn định giá cả, hỗ trợ việc làm và tăng trưởng bền vững, ổn định tài chính.",
+      "Ba công cụ cổ điển: nghiệp vụ thị trường mở, tỷ lệ dự trữ bắt buộc, lãi suất chiết khấu; hiện đại nhấn mạnh lãi suất điều hành và OMO.",
+      "Mua trái phiếu, giảm rr, hạ lãi suất → mở rộng; các chiều ngược lại → thắt chặt.",
+      "Hiệu quả lên cung tiền phụ thuộc cả tiền cơ sở và hành vi giữ tiền mặt/dự trữ dư/đi vay."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Không nằm trong bản trích PDF; mục tiêu và các công cụ của chính sách tiền tệ được biên soạn theo nội dung nhập môn chuẩn (chương 16 của bản đầy đủ)",
+      "note": "Bản trích PDF không có chương 16; có thể đối chiếu chương 21 (Ảnh hưởng của chính sách tiền tệ và chính sách tài khóa đến tổng cầu, trang in 145–158, PDF 146–159) về tác động của tiền tệ lên tổng cầu. Số liệu là giả định."
+    }
+  },
+  {
+    "id": "macro-8-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch08",
+    "title": "Kênh truyền dẫn: lãi suất → đầu tư, tiêu dùng → tổng cầu",
+    "slug": "kenh-truyen-dan-lai-suat-dau-tu-tieu-dung-tong-cau",
+    "description": "Theo dõi chuỗi truyền dẫn từ lãi suất điều hành đến lãi suất cho vay, đầu tư, tiêu dùng, tổng cầu và cân bằng AD–AS.",
+    "learningObjectives": [
+      "Mô tả các kênh truyền dẫn chính của chính sách tiền tệ",
+      "Tính tác động của thay đổi lãi suất điều hành đến đầu tư, tiêu dùng, tổng cầu và cân bằng ngắn hạn trong mô hình",
+      "Giải thích vì sao cùng một mức hạ lãi suất có thể tác động khác nhau ở các trạng thái nền kinh tế"
+    ],
+    "prerequisites": "Hoàn thành chương 5 (mô hình AD–AS) và bài Mục tiêu và công cụ của ngân hàng trung ương.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Ngân hàng trung ương hạ lãi suất điều hành từ 6% xuống 4%. Một doanh nghiệp đang cân nhắc vay để mở thêm nhà xưởng thấy lãi vay rẻ hơn, quyết định đầu tư; một gia đình thấy lãi tiết kiệm thấp nên mua sắm thêm. Dần dần tổng cầu tăng, sản lượng và giá cả thay đổi. Hãy đi theo từng mắt xích của chuỗi truyền dẫn này.",
+    "sections": [
+      {
+        "heading": "Các kênh truyền dẫn của chính sách tiền tệ",
+        "explanation": "Chính sách tiền tệ không tác động trực tiếp lên GDP mà truyền qua nhiều kênh. Kênh lãi suất truyền thống: lãi suất điều hành giảm → lãi suất liên ngân hàng, lãi suất tiền gửi và lãi suất cho vay giảm → chi phí vốn giảm → đầu tư của doanh nghiệp (nhà xưởng, máy móc) và đầu tư nhà ở tăng; đồng thời chi phí cơ hội của việc tiết kiệm giảm nên tiêu dùng hiện tại hấp dẫn hơn. Kênh giá tài sản/của cải: lãi suất giảm làm giá trái phiếu, cổ phiếu, bất động sản tăng → hộ gia đình giàu hơn về tài sản → chi tiêu nhiều hơn. Kênh tỷ giá: lãi suất trong nước giảm làm vốn ngắn hạn kém hấp dẫn, nội tệ giảm giá → hàng xuất khẩu rẻ hơn, hàng nhập đắt hơn → xuất khẩu ròng tăng. Kênh tín dụng: thanh khoản ngân hàng tăng và tiêu chuẩn cho vay nới lỏng giúp hộ gia đình, doanh nghiệp nhỏ vay được nhiều hơn. Kênh kỳ vọng: tín hiệu nới lỏng làm kỳ vọng lạm phát và kỳ vọng thu nhập thay đổi. Tất cả hội tụ ở tổng cầu: nới lỏng làm AD dịch phải → sản lượng tăng, giá tăng trong ngắn hạn; thắt chặt cho kết quả ngược lại. Trong dài hạn, sản lượng trở về tiềm năng nên tác động chủ yếu là lên mức giá.",
+        "keyPoints": [
+          "Chuỗi cơ bản: lãi suất điều hành ↓ → lãi suất cho vay ↓ → I, C ↑ → AD dịch phải → Y, P ↑ ngắn hạn.",
+          "Các kênh bổ sung: giá tài sản, tỷ giá, tín dụng ngân hàng, kỳ vọng.",
+          "Thắt chặt lãi suất ↑ tác động theo chiều ngược lại."
+        ]
+      },
+      {
+        "heading": "Mô hình truyền dẫn đơn giản và giới hạn",
+        "explanation": "Mô hình bài này giả định: lãi suất cho vay = lãi suất điều hành + 3 điểm phần trăm; đầu tư I và tiêu dùng C phụ thuộc lãi suất cho vay; tổng cầu dịch chuyển theo mức thay đổi của I và C so với mốc lãi suất 6%; tổng cung ngắn hạn giữ nguyên. Khi lãi suất điều hành giảm 1 điểm phần trăm (6% → 5%), lãi suất cho vay giảm 1 điểm (9% → 8%): đầu tư tăng 6 nghìn tỷ, tiêu dùng tăng 2 nghìn tỷ, tổng cộng 8 nghìn tỷ; AD dịch phải 1,5 × 8 = 12 nghìn tỷ; cân bằng mới Y = 86, P = 106 (khoảng cách lạm phát +7,5%). Rõ ràng trong mô hình, cú hích tiền tệ có độ nhạy cảm lớn: thay đổi 1 điểm lãi suất làm sản lượng thay đổi 6 nghìn tỷ. Trong thực tế, độ mạnh yếu phụ thuộc: mức độ nhạy của đầu tư với lãi suất (doanh nghiệp có kế hoạch vay sẵn, doanh nghiệp nhỏ bị hạn chế tín dụng), tỷ lệ hộ gia đình có nợ/tiết kiệm, nền kinh tế mở (tỷ giá, dòng vốn), kỳ vọng và mức độ tin cậy vào cam kết chính sách. Khi nền kinh tế đã gần hoặc vượt sản lượng tiềm năng, nới lỏng tiền tệ chủ yếu đẩy giá lên (lạm phát) hơn là làm tăng sản lượng thực.",
+        "keyPoints": [
+          "Lãi suất cho vay = lãi suất điều hành + 3% (giả định mô hình).",
+          "ΔAD = 1,5 × (ΔI + ΔC); mỗi 1 điểm % lãi suất điều hành làm I thay đổi 6 và C thay đổi 2 nghìn tỷ.",
+          "Hiệu quả thực tế phụ thuộc độ nhạy lãi suất của I, C, kênh tín dụng, tỷ giá và trạng thái nền kinh tế."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Quan hệ trong mô hình truyền dẫn",
+        "expression": "r_cho vay = r_điều hành + 3%;  I = 100 − 6 × r_cho vay;  C = 70 − 2 × r_cho vay;  ΔAD = 1,5 × (ΔI + ΔC)",
+        "variables": [
+          { "symbol": "r", "meaning": "Lãi suất (%)" },
+          { "symbol": "I", "meaning": "Đầu tư (nghìn tỷ đồng)" },
+          { "symbol": "C", "meaning": "Tiêu dùng (nghìn tỷ đồng)" },
+          { "symbol": "ΔAD", "meaning": "Dịch chuyển tổng cầu (nghìn tỷ đồng); mốc ban đầu r = 6%: A = 9%, I = 46, C = 52, ΔAD = 0" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Mốc ban đầu: lãi suất điều hành 6%",
+        "context": "AD: P = 180 − Y + ΔAD; SRAS: P = 20 + Y; Y* = 80. Lãi suất điều hành 6%.",
+        "calculation": "Lãi suất cho vay = 6 + 3 = 9%. I = 100 − 6 × 9 = 46; C = 70 − 2 × 9 = 52. So với chính mốc này, ΔI = ΔC = 0 ⇒ ΔAD = 0. Cân bằng: 180 − Y = 20 + Y ⇒ Y = 80; P = 100; khoảng cách 0%.",
+        "interpretation": "Đây là trạng thái cân bằng tham chiếu để so sánh tác động của thay đổi lãi suất. Số liệu là giả định."
+      },
+      {
+        "title": "Nới lỏng: hạ lãi suất điều hành từ 6% xuống 4%",
+        "context": "Cùng mô hình, Δr = −2 điểm phần trăm.",
+        "calculation": "Lãi suất cho vay = 4 + 3 = 7% (giảm 2 điểm). I = 100 − 6 × 7 = 58 (tăng 12 so với 46); C = 70 − 2 × 7 = 56 (tăng 4 so với 52). Δ(I + C) = 16 ⇒ ΔAD = 1,5 × 16 = +24. AD mới: P = 180 + 24 − Y = 204 − Y. Cân bằng ngắn hạn: 204 − Y = 20 + Y ⇒ Y = 92; P = 112. Khoảng cách = (92 − 80)/80 = +15%.",
+        "interpretation": "Hạ 2 điểm lãi suất làm sản lượng tăng 12 nghìn tỷ và giá tăng 12 điểm — nền kinh tế vượt tiềm năng (lạm phát). NHTW cần cân nhắc rút kích thích khi áp lực giá xuất hiện. Số liệu là giả định."
+      },
+      {
+        "title": "Thắt chặt: nâng lãi suất điều hành từ 6% lên 8%",
+        "context": "Cùng mô hình, Δr = +2 điểm phần trăm.",
+        "calculation": "Lãi suất cho vay = 8 + 3 = 11%. I = 100 − 66 = 34 (giảm 12); C = 70 − 22 = 48 (giảm 4). ΔAD = 1,5 × (−16) = −24. AD mới: P = 156 − Y. Cân bằng: 156 − Y = 20 + Y ⇒ Y = 68; P = 88. Khoảng cách = (68 − 80)/80 = −15%.",
+        "interpretation": "Thắt chặt làm sản lượng giảm về dưới tiềm năng và lạm phát hạ nhiệt (P giảm từ 100 xuống 88 trong mô hình). Đây là đánh đổi ngắn hạn giữa lạm phát và tăng trưởng. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "monetary-policy",
+      "question": "Bắt đầu ở lãi suất điều hành 6% (Y = 80, P = 100). Hãy hạ xuống 5%, rồi 4% và nâng lên 8%: lãi suất cho vay, I, C, AD, Y, P và khoảng cách sản lượng thay đổi thế nào? Mức nào làm nền kinh tế vượt tiềm năng?",
+      "assumptions": "Mô hình giả định: lãi suất cho vay = lãi suất điều hành + 3%; I = 100 − 6×r_cho vay; C = 70 − 2×r_cho vay; ΔAD = 1,5×(ΔI + ΔC) so với mốc 6%; AD P = 180 + ΔAD − Y; SRAS P = 20 + Y; Y* = 80. Số liệu là giả định.",
+      "config": { "policyRate": 6 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Trình tự truyền dẫn nào đúng cho chính sách tiền tệ mở rộng?",
+        "options": ["Hạ lãi suất điều hành → giảm lãi suất cho vay → đầu tư và tiêu dùng tăng → tổng cầu dịch phải → sản lượng và giá tăng trong ngắn hạn", "Hạ lãi suất điều hành → lãi suất cho vay tăng → đầu tư giảm → tổng cầu dịch trái", "Tăng lãi suất điều hành → đầu tư tăng → tổng cầu dịch phải", "Hạ lãi suất điều hành → tổng cung ngắn hạn dịch trái → giá tăng ngay"],
+        "answerIndex": 0,
+        "explanation": "Nới lỏng làm lãi suất thị trường và cho vay giảm, kích thích I và C (cùng các kênh tài sản, tỷ giá), làm AD dịch phải; ngắn hạn sản lượng và mức giá đều tăng. Tổng cung ngắn hạn không phải mắt xích đầu tiên."
+      },
+      {
+        "question": "Trong mô hình bài học, khi lãi suất điều hành giảm từ 6% xuống 5% thì đầu tư I và tiêu dùng C thay đổi:",
+        "options": ["I tăng 6 nghìn tỷ, C tăng 2 nghìn tỷ", "I giảm 6, C giảm 2", "I tăng 12, C tăng 4", "I không đổi vì lãi suất điều hành không ảnh hưởng đầu tư"],
+        "answerIndex": 0,
+        "explanation": "Lãi suất cho vay giảm từ 9% xuống 8%: I = 100 − 6×8 = 52 (tăng 6 so với 46), C = 70 − 2×8 = 54 (tăng 2 so với 52). Phương án tăng 12 và 4 tương ứng mức giảm 2 điểm (xuống 4%)."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với mô hình bài học: r_cho vay = r_điều hành + 3%; I = 100 − 6×r_cho vay; C = 70 − 2×r_cho vay; ΔAD = 1,5×(ΔI + ΔC) so với mốc 6%; AD: P = 180 + ΔAD − Y; SRAS: P = 20 + Y; Y* = 80. Nếu NHTW hạ lãi suất điều hành từ 6% xuống 5%, hãy tính Y, P và khoảng cách sản lượng ngắn hạn.",
+        "answer": "r_cho vay = 8%; I = 52; C = 54; ΔAD = +12; AD mới P = 192 − Y; Y = 86; P = 106; khoảng cách = +7,5%",
+        "steps": ["r_cho vay = 5 + 3 = 8%.", "I = 100 − 48 = 52 (ΔI = +6 so với 46); C = 70 − 16 = 54 (ΔC = +2 so với 52).", "ΔAD = 1,5 × (6 + 2) = 12 ⇒ AD mới: P = 180 + 12 − Y = 192 − Y.", "192 − Y = 20 + Y ⇒ 2Y = 172 ⇒ Y = 86; P = 106.", "Khoảng cách = (86 − 80)/80 × 100% = +7,5% (vượt tiềm năng)."]
+      },
+      {
+        "question": "Giải thích vì sao một mức hạ lãi suất điều hành có thể kích thích sản lượng mạnh ở nền kinh tế đang suy thoái nhưng chủ yếu đẩy giá lên khi nền kinh tế đã gần sản lượng tiềm năng.",
+        "answer": "Khi suy thoái còn nhiều nguồn lực nhàn rỗi, AD tăng chủ yếu kéo sản lượng thực tăng và giảm thất nghiệp; khi gần/vượt tiềm năng, năng lực sản xuất hữu hạn nên AD tăng chủ yếu đẩy mức giá lên (lạm phát), còn sản lượng thực khó tăng bền vững",
+        "steps": ["AD dịch phải cắt SRAS dốc lên: tại mức sản lượng thấp, đường SRAS tương đối thoải nên ΔY lớn, ΔP nhỏ.", "Khi sản lượng gần/vượt Y*, năng lực sản xuất khan hiếm, chi phí và lương tăng ⇒ phần lớn cú hích đi vào giá.", "Vì vậy NHTW cần đánh giá khoảng cách sản lượng: nới lỏng mạnh khi nền kinh tế đã nóng dễ gây lạm phát, còn thắt chặt khi đang suy thoái làm trầm trọng thêm suy giảm."]
+      }
+    ],
+    "summary": [
+      "Tiền tệ truyền dẫn qua lãi suất, giá tài sản, tỷ giá, tín dụng và kỳ vọng tới I, C, NX rồi tới AD.",
+      "Mô hình: lãi suất cho vay = điều hành + 3; ΔAD = 1,5×(ΔI + ΔC); nới lỏng làm Y, P tăng ngắn hạn.",
+      "Hiệu quả phụ thuộc độ nhạy của I, C, kênh tín dụng và trạng thái nền kinh tế so với tiềm năng."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 21 (Ảnh hưởng của chính sách tiền tệ và chính sách tài khóa đến tổng cầu): chính sách tiền tệ và tổng cầu — lý thuyết ưa thích thanh khoản và hiệu ứng lãi suất",
+      "printPages": "145–158",
+      "pdfPages": "146–159",
+      "note": "Mô hình số và số liệu minh họa là giả định; các kênh tài sản, tỷ giá, tín dụng được trình bày ở mức khái quát."
+    }
+  },
+  {
+    "id": "macro-8-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch08",
+    "title": "Độ trễ, kỳ vọng và giới hạn của chính sách tiền tệ",
+    "slug": "do-tre-ky-vong-va-gioi-han-cua-chinh-sach-tien-te",
+    "description": "Nhận diện độ trễ dài và biến thiên, vai trò của kỳ vọng và uy tín NHTW, giới hạn lãi suất gần 0 và tắc nghẽn tín dụng.",
+    "learningObjectives": [
+      "Nêu các loại độ trễ và vì sao độ trễ truyền dẫn tiền tệ dài, biến thiên",
+      "Giải thích vai trò của kỳ vọng lạm phát, uy tín NHTW qua quan hệ lãi suất thực – danh nghĩa",
+      "Phân biệt yếu tố làm chính sách tiền tệ kém hiệu quả với yếu tố hỗ trợ truyền dẫn"
+    ],
+    "prerequisites": "Hoàn thành bài Kênh truyền dẫn: lãi suất → đầu tư, tiêu dùng → tổng cầu.",
+    "estimatedMinutes": 15,
+    "difficulty": "Khá",
+    "scenario": "Ở một nền kinh tế, lạm phát kỳ vọng đang được neo tốt quanh 2%. Khi khủng hoảng xảy ra, NHTW hạ lãi suất điều hành xuống 0,5%, nhưng doanh nghiệp vẫn không vay vì ngân hàng sợ rủi ro; nếu dân chúng bắt đầu kỳ vọng giảm phát −1%, lãi suất thực lại trở nên khá cao. Vì sao “hạ lãi suất” không còn đủ?",
+    "sections": [
+      {
+        "heading": "Độ trễ và kỳ vọng",
+        "explanation": "Chính sách tiền tệ có ưu điểm quyết định nhanh: NHTW họp định kỳ, không cần Quốc hội phê duyệt nên độ trễ hành chính thường ngắn hơn chính sách tài khóa. Tuy nhiên độ trễ tác động lại dài và biến thiên (nhà kinh tế Milton Friedman gọi là “độ trễ dài và thay đổi”): từ lúc đổi lãi suất đến khi doanh nghiệp lập kế hoạch đầu tư, xin vay, triển khai dự án, tuyển dụng và tác động lan tới thu nhập, tiêu dùng có thể mất nhiều quý, thời gian khác nhau tùy chu kỳ và từng nền kinh tế. Vì vậy một chính sách đúng hướng nhưng sai thời điểm có thể làm nền kinh tế bất ổn hơn: thắt chặt quá muộn có thể làm suy thoái sâu, nới lỏng quá muộn có thể gây lạm phát. Kỳ vọng đóng vai trò trung tâm: lãi suất thực phụ thuộc lạm phát kỳ vọng (xấp xỉ lãi suất thực = lãi suất danh nghĩa − lạm phát kỳ vọng). Nếu công chúng tin NHTW sẽ giữ lạm phát thấp, kỳ vọng được “neo” và NHTW có thể hạ lãi suất thực mà không gây lạm phát; nếu mất uy tín, kỳ vọng lạm phát tăng buộc NHTW phải nâng lãi suất danh nghĩa nhiều hơn chỉ để giữ lãi suất thực dương. Truyền thông chính sách và định hướng tương lai (forward guidance) là công cụ quản lý kỳ vọng.",
+        "keyPoints": [
+          "Hành chính nhanh hơn tài khóa nhưng truyền dẫn chậm, độ trễ dài và biến thiên.",
+          "Lãi suất thực ≈ lãi suất danh nghĩa − lạm phát kỳ vọng.",
+          "Uy tín NHTW neo kỳ vọng lạm phát, giúp chính sách hiệu quả hơn."
+        ]
+      },
+      {
+        "heading": "Giới hạn của chính sách tiền tệ",
+        "explanation": "Giới hạn quan trọng nhất là ràng buộc lãi suất gần 0 (zero lower bound): lãi suất danh nghĩa khó giảm sâu dưới 0 vì công chúng có thể chuyển sang nắm tiền mặt (lợi suất 0). Khi lãi suất chính sách đã gần 0 và kỳ vọng lạm phát thấp hoặc giảm phát, lãi suất thực vẫn có thể dương cao — chính sách trở nên thắt chặt tương đối. Bẫy thanh khoản: khi lãi suất đã rất thấp, bơm thêm tiền có thể bị giữ lại dưới dạng tiền mặt/dự trữ dư thay vì kích thích chi tiêu; NHTW có thể chuyển sang nới lỏng định lượng (mua tài sản dài hạn để hạ lãi suất dài hạn) nhưng hiệu quả còn tranh luận và không thể khắc phục vấn đề cơ cấu. Giới hạn khác: kênh tín dụng tắc nghẽn khi ngân hàng thương mại thiếu vốn hoặc quá e ngại rủi ro, tiêu chuẩn cho vay thắt chặt khiến doanh nghiệp nhỏ không tiếp cận được vốn dù lãi suất thấp; cầu vay yếu do bi quan; hiệu ứng tỷ giá bị hạn chế bởi dòng vốn quốc tế, gánh nặng nợ ngoại tệ; nới lỏng kéo dài có thể khuyến khích rủi ro tài chính, bong bóng tài sản; và trong dài hạn chính sách tiền tệ không tạo ra năng suất hay nguồn lực. Ngược lại, các yếu tố hỗ trợ truyền dẫn: uy tín NHTW, kỳ vọng neo vững, hệ thống ngân hàng lành mạnh và cạnh tranh, lãi suất cho vay nhạy với lãi suất điều hành, còn dư địa hạ lãi suất, cầu đầu tư nhạy lãi suất, phối hợp với chính sách tài khóa và cải cách cơ cấu.",
+        "keyPoints": [
+          "Lãi suất danh nghĩa gần 0 là giới hạn dưới; kỳ vọng giảm phát làm lãi suất thực tăng.",
+          "Bẫy thanh khoản, tắc kênh tín dụng, cầu vay yếu, rủi ro bong bóng là các giới hạn.",
+          "Uy tín, kỳ vọng neo, ngân hàng lành mạnh và dư địa chính sách giúp truyền dẫn tốt hơn."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Quan hệ Fisher xấp xỉ",
+        "expression": "Lãi suất thực ≈ Lãi suất danh nghĩa − Lạm phát kỳ vọng",
+        "variables": [
+          { "symbol": "i", "meaning": "Lãi suất danh nghĩa (%)" },
+          { "symbol": "πᵉ", "meaning": "Tỷ lệ lạm phát kỳ vọng (%)" },
+          { "symbol": "r", "meaning": "Lãi suất thực (%)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Lãi suất danh nghĩa gần 0 nhưng lãi suất thực vẫn cao",
+        "context": "Giả định NHTW đã hạ lãi suất điều hành xuống 0,5%/năm. So sánh hai kịch bản kỳ vọng lạm phát: (A) kỳ vọng lạm phát 2%; (B) kỳ vọng giảm phát −1%.",
+        "calculation": "Kịch bản A: lãi suất thực ≈ 0,5% − 2% = −1,5%/năm (âm ⇒ khuyến khích vay và chi tiêu, chính sách vẫn nới lỏng). Kịch bản B: lãi suất thực ≈ 0,5% − (−1%) = 1,5%/năm (dương ⇒ gửi tiền/giữ tiền hấp dẫn hơn vay, chính sách thực chất thắt chặt dù lãi suất danh nghĩa gần 0).",
+        "interpretation": "Khi kỳ vọng giảm phát xuất hiện, muốn đưa lãi suất thực về −1,5% thì lãi suất danh nghĩa phải khoảng −2,5% — vượt giới hạn 0. Đây là lý do các NHTW nhấn mạnh ổn định kỳ vọng lạm phát quanh mục tiêu dương thấp. Số liệu là giả định."
+      },
+      {
+        "title": "Uy tín và mức lãi suất danh nghĩa cần thiết",
+        "context": "Giả định NHTW muốn lãi suất thực mục tiêu 1,5%/năm. Trường hợp 1: kỳ vọng lạm phát được neo ở 2%. Trường hợp 2: công chúng mất niềm tin, kỳ vọng lạm phát tăng lên 6%.",
+        "calculation": "Dùng xấp xỉ i ≈ r + πᵉ. Trường hợp 1: lãi suất danh nghĩa cần ≈ 1,5% + 2% = 3,5%. Trường hợp 2: lãi suất danh nghĩa cần ≈ 1,5% + 6% = 7,5%. Nếu NHTW chỉ nâng lên 5% trong khi kỳ vọng 6% thì lãi suất thực chỉ ≈ 5% − 6% = −1% — vẫn quá nới lỏng, lạm phát tiếp tục.",
+        "interpretation": "Cùng một mức lãi suất thực, kỳ vọng lạm phát cao đòi hỏi lãi suất danh nghĩa cao hơn nhiều; giữ được kỳ vọng thấp tiết kiệm chi phí ổn định kinh tế. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi tình huống sau làm chính sách tiền tệ kém hiệu quả hơn, hay là yếu tố hỗ trợ truyền dẫn?",
+      "assumptions": "Phân loại theo lý luận chuẩn về độ trễ, kỳ vọng và các giới hạn của chính sách tiền tệ.",
+      "config": {
+        "title": "Kém hiệu quả hay hỗ trợ truyền dẫn?",
+        "categories": ["Yếu tố làm chính sách tiền tệ kém hiệu quả", "Yếu tố hỗ trợ truyền dẫn"],
+        "items": [
+          { "text": "Lãi suất điều hành đã gần 0% và nền kinh tế đối mặt nguy cơ giảm phát.", "category": 0, "explanation": "Giới hạn lãi suất gần 0: không còn dư địa hạ danh nghĩa, trong khi kỳ vọng giảm phát làm lãi suất thực tăng." },
+          { "text": "Ngân hàng thương mại thắt chặt tiêu chuẩn cho vay, doanh nghiệp nhỏ khó tiếp cận tín dụng dù lãi suất thấp.", "category": 0, "explanation": "Tắc kênh tín dụng: tiền không đến được người chi tiêu dù điều kiện tiền tệ nới lỏng." },
+          { "text": "Doanh nghiệp và hộ gia đình quá bi quan nên không muốn vay để đầu tư, mua nhà.", "category": 0, "explanation": "Cầu vay yếu: ngay cả khi lãi suất thấp, nhu cầu tín dụng không tăng ⇒ truyền dẫn yếu." },
+          { "text": "Ngân hàng trung ương có uy tín cao, kỳ vọng lạm phát được neo ổn định quanh mục tiêu.", "category": 1, "explanation": "Uy tín giúp kỳ vọng neo vững, chính sách tác động lên lãi suất thực và tiêu dùng, đầu tư hiệu quả hơn." },
+          { "text": "Hệ thống ngân hàng lành mạnh, vốn đủ và lãi suất cho vay nhạy với lãi suất điều hành.", "category": 1, "explanation": "Kênh tín dụng và kênh lãi suất hoạt động trơn tru ⇒ truyền dẫn nhanh và mạnh hơn." },
+          { "text": "Nền kinh tế còn dư địa hạ lãi suất và nhu cầu đầu tư nhạy cảm với lãi suất.", "category": 1, "explanation": "Còn dư địa chính sách và đầu tư phản ứng mạnh với chi phí vốn ⇒ nới lỏng có tác dụng rõ hơn." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Vì sao khi nền kinh tế đối mặt nguy cơ giảm phát, lãi suất danh nghĩa gần 0% vẫn có thể là chính sách thắt chặt?",
+        "options": ["Vì lãi suất thực ≈ lãi suất danh nghĩa − lạm phát kỳ vọng, nên khi lạm phát kỳ vọng âm thì lãi suất thực trở nên dương cao", "Vì lãi suất thực luôn bằng lãi suất danh nghĩa cộng lạm phát", "Vì ngân hàng trung ương bắt buộc phải tăng lãi suất khi giảm phát", "Vì lãi suất danh nghĩa 0% luôn là mức cao nhất trong lịch sử"],
+        "answerIndex": 0,
+        "explanation": "Dùng xấp xỉ r ≈ i − πᵉ: nếu i = 0,5% và πᵉ = −1% thì r ≈ 1,5% > 0 — gửi tiền/giữ tiền có lợi hơn vay đầu tư, nên chính sách thực chất thắt chặt. Đây là giới hạn lãi suất gần 0."
+      },
+      {
+        "question": "Vì sao chính sách tiền tệ có thể gây bất ổn hơn cho nền kinh tế ngay cả khi NHTW ra quyết định kịp thời?",
+        "options": ["Vì độ trễ của chính sách tiền tệ luôn bằng 0", "Vì chính sách tiền tệ có độ trễ tác động dài và biến thiên qua các kênh đầu tư, tín dụng, nên liều lượng đúng có thể lại tác động mạnh khi kinh tế đã hồi phục", "Vì ngân hàng trung ương không thể thay đổi lãi suất", "Vì chính sách tiền tệ chỉ ảnh hưởng đến tỷ giá"],
+        "answerIndex": 1,
+        "explanation": "Độ trễ hành chính của tiền tệ ngắn nhưng độ trễ truyền dẫn dài và biến thiên. Vì vậy dự báo sai thời điểm có thể khiến chính sách tác động lệch pha với chu kỳ. (Ngược lại, tài khóa có độ trễ hành chính dài hơn nhưng một số khoản chi chuyển khoản có thể giải ngân nhanh.)"
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Dùng quan hệ Fisher xấp xỉ r ≈ i − πᵉ: (a) Lãi suất danh nghĩa 6%, lạm phát kỳ vọng 4%: lãi suất thực xấp xỉ bao nhiêu? (b) NHTW muốn lãi suất thực 1% khi lạm phát kỳ vọng 4%: lãi suất danh nghĩa cần khoảng bao nhiêu? (c) Lãi suất danh nghĩa 0,5%, lạm phát kỳ vọng −1%: lãi suất thực xấp xỉ bao nhiêu và nhận xét chính sách?",
+        "answer": "(a) ≈ 2%; (b) ≈ 5%; (c) ≈ 1,5% — dương khá cao dù lãi suất danh nghĩa gần 0, chính sách thực chất thắt chặt",
+        "steps": ["(a) r ≈ 6% − 4% = 2%.", "(b) i ≈ r + πᵉ = 1% + 4% = 5%.", "(c) r ≈ 0,5% − (−1%) = 1,5%. Khi giảm phát kỳ vọng xuất hiện, lãi suất danh nghĩa gần 0 không còn đủ nới lỏng vì lãi suất thực dương; NHTW hết dư địa hạ lãi suất và phải dùng công cụ khác/ổn định kỳ vọng."]
+      },
+      {
+        "question": "Tình huống: nền kinh tế suy thoái sâu, NHTW đã hạ lãi suất điều hành xuống 1% nhưng tăng trưởng tín dụng vẫn âm vì ngân hàng thương mại e ngại rủi ro, doanh nghiệp nhỏ không vay được. Hãy nêu hai giới hạn của chính sách tiền tệ đang biểu hiện và đề xuất một biện pháp phối hợp.",
+        "answer": "Giới hạn: (1) kênh tín dụng bị tắc — ngân hàng thắt chặt tiêu chuẩn cho vay, doanh nghiệp nhỏ khó vay; (2) lãi suất gần giới hạn dưới/còn ít dư địa, kỳ vọng bi quan làm cầu vay yếu. Biện pháp phối hợp: chính sách tài khóa mở rộng (trợ cấp, giảm thuế, chi tiêu công đã chuẩn bị sẵn), bảo lãnh tín dụng cho doanh nghiệp nhỏ, tái cấp vốn/bảo đảm thanh khoản kèm giám sát rủi ro; cải cách cơ cấu để khơi thông kênh tín dụng",
+        "steps": ["Nhận diện giới hạn 1: tín dụng giảm dù lãi suất thấp ⇒ tắc kênh tín dụng (ngân hàng ngại rủi ro, thiếu vốn/tiêu chuẩn cho vay chặt).", "Nhận diện giới hạn 2: lãi suất điều hành 1% là thấp — dư địa giảm tiếp hạn chế; bi quan làm cầu vay yếu nên hạ lãi suất không kích được đầu tư.", "Đề xuất: tài khóa mở rộng trực tiếp hỗ trợ thu nhập và chi tiêu (trợ cấp, cắt giảm thuế cho hộ có MPC cao, đầu tư công giải ngân nhanh); chương trình bảo lãnh tín dụng cho doanh nghiệp nhỏ; bơm vốn/tái cấp vốn có điều kiện cho ngân hàng lành mạnh; cải thiện môi trường kinh doanh và kỳ vọng."]
+      }
+    ],
+    "summary": [
+      "Chính sách tiền tệ quyết định nhanh nhưng độ trễ tác động dài và biến thiên — dễ lệch pha chu kỳ.",
+      "Lãi suất thực ≈ lãi suất danh nghĩa − lạm phát kỳ vọng; uy tín NHTW giúp neo kỳ vọng lạm phát.",
+      "Giới hạn: lãi suất gần 0/bẫy thanh khoản, giảm phát kỳ vọng, tắc kênh tín dụng, cầu vay yếu, rủi ro bong bóng, không thay thế cải cách cơ cấu.",
+      "Hỗ trợ truyền dẫn: uy tín, ngân hàng lành mạnh, lãi suất nhạy, dư địa chính sách và phối hợp tài khóa."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 21 (Ảnh hưởng của chính sách tiền tệ và chính sách tài khóa đến tổng cầu): tranh luận về chính sách ổn định hóa, độ trễ và giới hạn lãi suất gần 0; liên hệ chương 17 (Tăng trưởng tiền và lạm phát)",
+      "printPages": "145–158",
+      "pdfPages": "146–159",
+      "note": "Một số nội dung về bẫy thanh khoản, kênh tín dụng và định hướng tương lai được biên soạn bổ sung ở mức nhập môn chuẩn; số liệu là giả định."
+    }
+  }
+]

@@ -1,0 +1,319 @@
+[
+  {
+    "id": "micro-9-1",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch09",
+    "title": "Ngoại tác tiêu cực và chi phí xã hội",
+    "slug": "ngoai-tac-tieu-cuc-chi-phi-xa-hoi",
+    "description": "Hiểu vì sao thị trường sản xuất quá nhiều khi có ngoại tác tiêu cực và vai trò của thuế điều chỉnh.",
+    "learningObjectives": [
+      "Phân biệt chi phí cá nhân và chi phí xã hội khi có ngoại tác tiêu cực",
+      "Xác định sản lượng tối ưu xã hội và tổn thất vô ích khi thị trường tự do",
+      "Tính mức thuế Pigou và tác động của thuế tới lượng giao dịch"
+    ],
+    "prerequisites": "Hoàn thành chương Thặng dư và hiệu quả thị trường (mục 3-4) và chương Độc quyền.",
+    "estimatedMinutes": 16,
+    "difficulty": "Trung bình",
+    "scenario": "Một nhà máy dệt xả nước thải chưa xử lý ra dòng sông làm cá chết và nước sinh hoạt kém sạch. Nhà máy chỉ tính chi phí sản xuất của mình, không tính thiệt hại cho cộng đồng. Kết quả là sản xuất quá nhiều và giá bán quá thấp so với cái xã hội thực sự phải trả. Làm thế nào để nhà máy tính đến chi phí đó?",
+    "sections": [
+      {
+        "heading": "Chi phí cá nhân, chi phí xã hội và ngoại tác",
+        "explanation": "Ngoại tác tiêu cực (nguồn gây hại bên ngoài) xuất hiện khi hoạt động sản xuất hoặc tiêu dùng của một bên làm tổn hại người khác mà không phải bồi thường trong giá thị trường, như ô nhiễm nước, khói bụi giao thông, tiếng ồn. Khi đó chi phí xã hội cận biên (MSC) lớn hơn chi phí cá nhân cận biên (MPC): MSC = MPC + MEC (chi phí ngoại tác cận biên). Thị trường tự do cân bằng tại điểm cầu giao với MPC, sản xuất quá nhiều so với mức tối ưu xã hội nơi MSC giao với lợi ích cận biên xã hội (chính là đường cầu). Phần sản lượng vượt quá có chi phí xã hội lớn hơn lợi ích nên tạo tổn thất vô ích.",
+        "keyPoints": [
+          "Ngoại tác tiêu cực: lợi ích cá nhân không bị trừ chi phí gây ra cho người khác.",
+          "MSC = MPC + MEC > MPC; thị trường tự do sản xuất quá mức tối ưu xã hội.",
+          "Tổn thất vô ích là phần lợi ích xã hội mất đi do sản xuất quá nhiều."
+        ]
+      },
+      {
+        "heading": "Thuế điều chỉnh (thuế Pigou) và các cách khác",
+        "explanation": "Khi chính phủ đánh thuế mỗi đơn vị sản phẩm bằng đúng chi phí ngoại tác cận biên tại mức sản lượng tối ưu xã hội (thuế Pigou), người sản xuất phải tính chi phí xã hội vào quyết định. Chi phí cá nhân dịch chuyển lên trùng với MSC, lượng giao dịch giảm về mức tối ưu xã hội và tổn thất vô ích được loại bỏ. Các công cụ khác gồm tiêu chuẩn phát thải, giấy phép xả thải có thể chuyển nhượng (giới hạn tổng lượng), hoặc quy định rõ quyền tài sản để các bên thương lượng (định lý Coase) khi chi phí thương lượng thấp. Trong thực tế, việc đo thiệt hại và giám sát tuân thủ có thể rất tốn kém.",
+        "keyPoints": [
+          "Thuế mỗi đơn vị = chi phí ngoại tác cận biên tại sản lượng tối ưu xã hội.",
+          "Thuế làm giảm lượng giao dịch về mức hiệu quả xã hội.",
+          "Công cụ khác: tiêu chuẩn, giấy phép, quyền tài sản; thực thi tốn kém."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Chi phí xã hội cận biên",
+        "expression": "MSC = MPC + MEC;  MEB = MB = đường cầu",
+        "variables": [
+          { "symbol": "MSC", "meaning": "Chi phí xã hội cận biên" },
+          { "symbol": "MPC", "meaning": "Chi phí cá nhân cận biên" },
+          { "symbol": "MEC", "meaning": "Chi phí ngoại tác cận biên (thiệt hại cận biên của ô nhiễm)" }
+        ]
+      },
+      {
+        "name": "Mô hình dùng trong ví dụ",
+        "expression": "Cầu: P = 50 − 0,5Q;  MPC: P = −10 + 0,5Q;  MEC = 0,25Q ⇒ MSC: P = −10 + 0,75Q",
+        "variables": [
+          { "symbol": "P", "meaning": "Giá (nghìn đồng/đơn vị)" },
+          { "symbol": "Q", "meaning": "Sản lượng (nghìn đơn vị)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Nhà máy dệt và dòng sông",
+        "context": "Giả định cầu về vải P = 50 − 0,5Q; chi phí cá nhân cận biên MPC = −10 + 0,5Q; chi phí ngoại tác cận biên do nước thải MEC = 0,25Q (đơn vị: nghìn đồng/đơn vị, Q: nghìn đơn vị).",
+        "calculation": "Thị trường tự do: cầu = MPC ⇒ 50 − 0,5Q = −10 + 0,5Q ⇒ Q_tt = 60; P_tt = 50 − 0,5×60 = 20 (nghìn đồng). Chi phí xã hội cận biên: MSC = −10 + 0,5Q + 0,25Q = −10 + 0,75Q. Tối ưu xã hội: cầu = MSC ⇒ 50 − 0,5Q = −10 + 0,75Q ⇒ 1,25Q = 60 ⇒ Q_xh = 48; P_xh = 50 − 0,5×48 = 26. Thuế Pigou mỗi đơn vị bằng MEC tại Q_xh = 0,25×48 = 12 (nghìn đồng). Khi có thuế 12, chi phí cá nhân hiệu dụng = −10 + 0,5Q + 12 = 2 + 0,5Q; cân bằng với cầu: 50 − 0,5Q = 2 + 0,5Q ⇒ Q = 48. Người mua trả 26, người bán nhận 26 − 12 = 14. Tổn thất vô ích khi không có thuế: DWL = 0,5×(b + d + e)×(Q_tt − Q_xh)² = 0,5×1,25×12² = 90 (tức 90 triệu đồng, vì giá tính bằng nghìn đồng, lượng tính bằng nghìn đơn vị).",
+        "interpretation": "Thị trường tự do sản xuất 60 nghìn đơn vị, vượt 12 nghìn đơn vị so với mức tối ưu xã hội là 48. Thuế 12 nghìn đồng/đơn vị buộc nhà máy tính đến chi phí ô nhiễm và đưa sản lượng về mức hiệu quả. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "externality",
+      "question": "Kéo mức thuế từ 0 lên 12 nghìn đồng/đơn vị: lượng giao dịch, người mua trả, người bán nhận và tổn thất vô ích thay đổi thế nào?",
+      "assumptions": "Ngoại tác tiêu cực với cầu P = 50 − 0,5Q, MPC = −10 + 0,5Q, MEC = 0,25Q (giả định).",
+      "config": { "mode": "negative", "amount": 0 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Khi có ngoại tác tiêu cực, thị trường tự do thường có đặc điểm gì?",
+        "options": ["Sản xuất ít hơn mức tối ưu xã hội và giá cao hơn", "Sản xuất nhiều hơn mức tối ưu xã hội vì chi phí xã hội lớn hơn chi phí cá nhân", "Sản xuất đúng mức tối ưu xã hội", "Giá bằng chi phí xã hội cận biên"],
+        "answerIndex": 1,
+        "explanation": "Người sản xuất chỉ tính chi phí cá nhân nhỏ hơn chi phí xã hội, nên sản xuất quá mức tối ưu xã hội."
+      },
+      {
+        "question": "Thuế Pigou bằng bao nhiêu để đạt hiệu quả xã hội?",
+        "options": ["Bằng chi phí ngoại tác cận biên tại sản lượng tối ưu xã hội", "Bằng giá bán bình quân của ngành", "Bằng tổng chi phí cố định của hãng", "Bằng 0 vì thuế gây tổn thất"],
+        "answerIndex": 0,
+        "explanation": "Thuế mỗi đơn vị phải bằng thiệt hại cận biên tại mức sản lượng tối ưu xã hội để chi phí cá nhân dịch lên trùng chi phí xã hội tại đó."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Trong mô hình trên, giả sử chi phí ngoại tác trở thành MEC = 0 tại mọi sản lượng (nhà máy lắp hệ thống xử lý nước thải). Sản lượng và giá thị trường là bao nhiêu? So với khi có ngoại tác.",
+        "answer": "Q = 60, P = 20 như thị trường tự do ban đầu; lúc này thị trường tự do đã đạt tối ưu xã hội, không cần thuế điều chỉnh",
+        "steps": ["MSC = MPC khi MEC = 0.", "Cân bằng cầu = MPC cho Q = 60, P = 20.", "Vì chi phí xã hội trùng chi phí cá nhân nên mức 60 trùng tối ưu xã hội."]
+      },
+      {
+        "question": "Tính tổn thất vô ích nếu chính phủ đánh thuế quá thấp, mức thuế 4 nghìn đồng/đơn vị, trong mô hình cầu P = 50 − 0,5Q, MPC = −10 + 0,5Q, MEC = 0,25Q.",
+        "answer": "Q = (60 − 4)/1 = 56; sản lượng vẫn cao hơn 48 nên còn tổn thất vô ích DWL = 0,5×1,25×(56 − 48)² = 40 (triệu đồng)",
+        "steps": ["Với thuế 4: 50 − 0,5Q = −10 + 0,5Q + 4 ⇒ Q = 56.", "Chênh lệch so với mức tối ưu xã hội: 56 − 48 = 8.", "DWL = 0,5×1,25×8² = 40."]
+      }
+    ],
+    "summary": [
+      "Ngoại tác tiêu cực làm chi phí xã hội lớn hơn chi phí cá nhân; thị trường tự do sản xuất quá nhiều.",
+      "Sản lượng tối ưu xã hội ở nơi lợi ích xã hội cận biên bằng chi phí xã hội cận biên.",
+      "Thuế Pigou bằng chi phí ngoại tác cận biên tại sản lượng tối ưu giúp thị trường đạt hiệu quả."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 10, mục 10.2 Ngoại tác và khuyết tật thị trường; vai trò chính phủ mục 10.3",
+      "printPages": "349–366",
+      "pdfPages": "351–368",
+      "note": "Mô hình tuyến tính và số liệu là giả định; giáo trình trình bày bằng đường MSC/MSB."
+    }
+  },
+  {
+    "id": "micro-9-2",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch09",
+    "title": "Ngoại tác tích cực và trợ cấp",
+    "slug": "ngoai-tac-tich-cuc-tro-cap",
+    "description": "Hiểu vì sao thị trường sản xuất quá ít khi có ngoại tác tích cực và vai trò của trợ cấp điều chỉnh.",
+    "learningObjectives": [
+      "Phân biệt lợi ích cá nhân và lợi ích xã hội khi có ngoại tác tích cực",
+      "Xác định sản lượng tối ưu xã hội và tổn thất khi thị trường tự do",
+      "Tính mức trợ cấp điều chỉnh và tác động tới lượng giao dịch"
+    ],
+    "prerequisites": "Hoàn thành bài Ngoại tác tiêu cực và chi phí xã hội.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Một trung tâm dạy nghề miễn phí cho thanh niên thất nghiệp: người học có thêm thu nhập, xã hội giảm tội phạm và tăng năng suất. Nhưng trung tâm chỉ thu học phí theo lợi ích người học thấy trước mắt nên số lớp mở ra ít hơn mức xã hội cần. Trợ cấp có thể giúp gì?",
+    "sections": [
+      {
+        "heading": "Lợi ích xã hội và tình trạng sản xuất quá ít",
+        "explanation": "Ngoại tác tích cực xuất hiện khi hoạt động của một bên mang lại lợi ích cho người khác mà không được trả công qua giá thị trường: tiêm phòng, giáo dục, sửa chữa ngôi nhà đẹp, trồng cây xanh, nghiên cứu khoa học. Khi đó lợi ích xã hội cận biên (MSB) lớn hơn lợi ích cá nhân cận biên (MPB): MSB = MPB + MEB. Thị trường tự do cân bằng nơi MPB = MPC, sản xuất ít hơn mức tối ưu xã hội nơi MSB = MSC. Tổn thất vô ích là phần lợi ích xã hội lớn hơn chi phí của những đơn vị không được sản xuất.",
+        "keyPoints": [
+          "Ngoại tác tích cực: MSB = MPB + MEB > MPB.",
+          "Thị trường tự do sản xuất ít hơn mức tối ưu xã hội.",
+          "Tổn thất vô ích nằm ở phần đơn vị đáng lẽ nên sản xuất thêm."
+        ]
+      },
+      {
+        "heading": "Trợ cấp điều chỉnh và vai trò chính phủ",
+        "explanation": "Chính phủ có thể trợ cấp cho người sản xuất hoặc người tiêu dùng mỗi đơn vị bằng đúng lợi ích ngoại tác cận biên tại sản lượng tối ưu xã hội. Trợ cấp làm chi phí cá nhân hiệu dụng giảm, kéo sản lượng lên mức tối ưu và xóa tổn thất vô ích. Ngoài trợ cấp, có thể dùng quy định bắt buộc (tiêm phòng bắt buộc cho trẻ), cung cấp công (giáo dục công), ưu đãi thuế cho nghiên cứu và tuyên truyền. Chính phủ cũng cần cân nhắc chi phí tài trợ, nguy cơ lạm dụng và khó đo lường lợi ích ngoại tác chính xác.",
+        "keyPoints": [
+          "Trợ cấp mỗi đơn vị = lợi ích ngoại tác cận biên tại sản lượng tối ưu.",
+          "Trợ cấp làm tăng lượng giao dịch về mức hiệu quả xã hội.",
+          "Thực tế cần tính tới chi phí ngân sách và giám sát."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Lợi ích xã hội cận biên",
+        "expression": "MSB = MPB + MEB;  MpC = MSC (không có ngoại tác sản xuất)",
+        "variables": [
+          { "symbol": "MSB", "meaning": "Lợi ích xã hội cận biên" },
+          { "symbol": "MPB", "meaning": "Lợi ích cá nhân cận biên (đường cầu)" },
+          { "symbol": "MEB", "meaning": "Lợi ích ngoại tác cận biên" }
+        ]
+      },
+      {
+        "name": "Mô hình dùng trong ví dụ",
+        "expression": "MPB: P = 50 − 0,5Q;  MPC: P = −10 + 0,5Q;  MEB = 10 (không đổi)",
+        "variables": [
+          { "symbol": "P", "meaning": "Giá (nghìn đồng/đơn vị)" },
+          { "symbol": "Q", "meaning": "Sản lượng (nghìn đơn vị)" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Trung tâm dạy nghề và lợi ích lan tỏa",
+        "context": "Giả định đường cầu cá nhân về khóa học P = 50 − 0,5Q; chi phí biên MPC = −10 + 0,5Q; lợi ích ngoại tác cận biên không đổi MEB = 10 (nghìn đồng/khóa).",
+        "calculation": "Thị trường tự do: 50 − 0,5Q = −10 + 0,5Q ⇒ Q_tư = 60; P_tư = 50 − 30 = 20. Lợi ích xã hội cận biên: MSB = (50 − 0,5Q) + 10 = 60 − 0,5Q. Tối ưu xã hội: MSB = MPC ⇒ 60 − 0,5Q = −10 + 0,5Q ⇒ Q_xh = 70; P_xh = 50 − 0,5×70 = 15. Trợ cấp mỗi học viên bằng MEB = 10 nghìn đồng: chi phí ròng với người sản xuất = −10 + 0,5Q − 10 = −20 + 0,5Q; cân bằng với cầu: 50 − 0,5Q = −20 + 0,5Q ⇒ Q = 70. Người học trả 15; trung tâm nhận 15 + 10 = 25. Tổn thất vô ích khi không trợ cấp: DWL = 0,5×(0,5 + 0,5)×(70 − 60)² = 0,5×1×100 = 50 (triệu đồng).",
+        "interpretation": "Thị trường tự do chỉ tạo 60 nghìn khóa học, ít hơn mức xã hội tối ưu 70 nghìn. Trợ cấp 10 nghìn đồng/học viên đưa hoạt động về mức hiệu quả. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "externality",
+      "question": "Kéo mức trợ cấp từ 0 lên 10 nghìn đồng/học viên: lượng khóa học, giá người học trả, trung tâm nhận và tổn thất vô ích thay đổi thế nào?",
+      "assumptions": "Ngoại tác tích cực với MPB: P = 50 − 0,5Q, MPC: P = −10 + 0,5Q, MEB = 10 không đổi (giả định).",
+      "config": { "mode": "positive", "amount": 0 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Khi có ngoại tác tích cực, thị trường tự do thường có đặc điểm gì?",
+        "options": ["Sản xuất nhiều hơn mức tối ưu xã hội", "Sản xuất ít hơn mức tối ưu xã hội vì lợi ích xã hội lớn hơn lợi ích cá nhân", "Sản xuất đúng mức tối ưu xã hội", "Giá bằng lợi ích xã hội cận biên"],
+        "answerIndex": 1,
+        "explanation": "Người sản xuất chỉ được trả theo lợi ích cá nhân nhìn thấy (MPB) nhỏ hơn lợi ích xã hội (MSB), nên sản xuất thiếu so với mức xã hội tối ưu."
+      },
+      {
+        "question": "Trợ cấp mỗi đơn vị để đạt hiệu quả xã hội bằng bao nhiêu?",
+        "options": ["Bằng lợi ích ngoại tác cận biên tại sản lượng tối ưu xã hội", "Bằng giá thị trường tự do", "Bằng chi phí cố định của hãng", "Bằng tổng thặng dư tiêu dùng"],
+        "answerIndex": 0,
+        "explanation": "Trợ cấp bằng MEB tại sản lượng tối ưu làm người sản xuất/tiêu dùng tính đủ lợi ích xã hội, kéo lượng về mức hiệu quả."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Với mô hình trên, nếu chính phủ trợ cấp 6 nghìn đồng/khóa thay vì 10 nghìn đồng, tính sản lượng và tổn thất vô ích còn lại.",
+        "answer": "Q = 66; DWL = 0,5×1×(70 − 66)² = 8 (triệu đồng)",
+        "steps": ["Cân bằng với trợ cấp 6: 50 − 0,5Q = −10 + 0,5Q − 6 ⇒ 50 + 16 = Q ⇒ Q = 66.", "Chênh lệch so với mức tối ưu 70: 4.", "DWL = 0,5×1×4² = 8 triệu đồng."]
+      },
+      {
+        "question": "Nêu hai cách ngoài trợ cấp để khuyến khích tiêm phòng — một hoạt động có ngoại tác tích cực.",
+        "answer": "Quy định tiêm phòng bắt buộc cho trẻ nhập học; tuyên truyền và cung cấp miễn phí tại trạm y tế (hoặc giảm thuế, bao cấp chi phí cho nhóm dễ tổn thương)",
+        "steps": ["Tiêm phòng tạo lợi ích cho người khác qua miễn dịch cộng đồng (MEB > 0).", "Cách 1: quy định bắt buộc — buộc người dân tiêu dùng gần mức xã hội tối ưu.", "Cách 2: cung cấp miễn phí/trợ giá — giảm chi phí cá nhân để tăng lượng tiêm chủng; kèm tuyên truyền lợi ích."]
+      }
+    ],
+    "summary": [
+      "Ngoại tác tích cực làm lợi ích xã hội lớn hơn lợi ích cá nhân; thị trường tự do sản xuất quá ít.",
+      "Tối ưu xã hội đạt tại MSB = MSC.",
+      "Trợ cấp bằng lợi ích ngoại tác cận biên tại mức tối ưu giúp loại bỏ tổn thất vô ích."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 10, mục 10.2 Ngoại tác; mục 10.3 Vai trò kinh tế của nhà nước",
+      "printPages": "349–372",
+      "pdfPages": "351–374",
+      "note": "Mô hình tuyến tính và số liệu là giả định."
+    }
+  },
+  {
+    "id": "micro-9-3",
+    "courseId": "microeconomics",
+    "chapterId": "micro-ch09",
+    "title": "Hàng hóa công, nguồn lực chung và người đi xe miễn phí",
+    "slug": "hang-hoa-cong-nguon-luc-chung-nguoi-di-xe-mien-phi",
+    "description": "Phân loại hàng hóa theo tính loại trừ và tính cạnh tranh tiêu dùng, giải thích vấn đề người đi xe miễn phí.",
+    "learningObjectives": [
+      "Phân biệt hàng hóa tư nhân, hàng hóa công và nguồn lực chung",
+      "Giải thích vấn đề người đi xe miễn phí và bi kịch của nguồn lực chung",
+      "Nêu vai trò của chính phủ trong cung cấp hàng hóa công"
+    ],
+    "prerequisites": "Hoàn thành hai bài Ngoại tác tiêu cực và ngoại tác tích cực.",
+    "estimatedMinutes": 14,
+    "difficulty": "Cơ bản",
+    "scenario": "Đèn hải đăng phát sáng giúp mọi tàu đi lại an toàn dù tàu đó có đóng phí hay không. Ngược lại, một chiếc áo sơ mi chỉ một người mặc, và bãi cá ngoài khơi khiến tàu nào đánh nhiều thì cá cạn nhanh cho mọi người. Vì sao có những hàng hóa thị trường không tự cung cấp đủ?",
+    "sections": [
+      {
+        "heading": "Phân loại hàng hóa theo hai tính chất",
+        "explanation": "Hàng hóa được phân loại theo hai tính chất: tính loại trừ (có thể ngăn người không trả tiền sử dụng hay không) và tính cạnh tranh trong tiêu dùng (một người dùng có làm giảm khả năng dùng của người khác hay không). Hàng hóa tư nhân có cả hai tính chất: áo, trà sữa, điện thoại. Hàng hóa công có cả hai tính chất đối lập: không loại trừ và không cạnh tranh, như đèn hải đăng, đèn đường, quốc phòng, không khí sạch. Nguồn lực chung có tính cạnh tranh nhưng không loại trừ: bãi cá, đồng cỏ chung, nước ngầm. Hàng hóa câu lạc bộ có tính loại trừ nhưng không cạnh tranh (truyền hình cáp, pháo hoa có vé).",
+        "keyPoints": [
+          "Hàng hóa công: không loại trừ, không cạnh tranh.",
+          "Nguồn lực chung: cạnh tranh nhưng không loại trừ.",
+          "Hàng hóa tư nhân: có loại trừ và cạnh tranh."
+        ]
+      },
+      {
+        "heading": "Người đi xe miễn phí và bi kịch nguồn lực chung",
+        "explanation": "Với hàng hóa công, khó ngăn người không trả tiền sử dụng nên mỗi người có động cơ chờ người khác trả: vấn đề người đi xe miễn phí (free rider). Nếu nhiều người cùng chờ, thị trường tư nhân cung cấp quá ít hoặc không cung cấp, dẫn tới sản xuất thiếu so với lợi ích xã hội. Chính phủ thường đứng ra cung cấp hoặc tài trợ bằng thuế. Với nguồn lực chung, không ai bị loại trừ nên mỗi người lạm dụng tối đa; nguồn lực có thể bị cạn kiệt nếu không có quy định hạn ngạch, giao quyền khai thác, thu phí hay quy định mùa đánh bắt — gọi là bi kịch của nguồn lực chung. Tuy nhiên chính phủ cũng có thể thất bại: thiếu thông tin, lợi ích nhóm, chi phí quản lý cao.",
+        "keyPoints": [
+          "Người đi xe miễn phí ⇒ hàng hóa công thường được chính phủ cung cấp.",
+          "Bi kịch nguồn lực chung: ai cũng khai thác tối đa ⇒ cạn kiệt.",
+          "Chính phủ có thể thất bại; cần so sánh lợi ích với chi phí quản lý."
+        ]
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "title": "Đèn đường của một con hẻm",
+        "context": "Giả định hẻm có 10 hộ gia đình; lắp 1 bóng đèn chiếu sáng tốn 2 triệu đồng, mỗi hộ hưởng lợi 0,5 triệu đồng/tháng (tiện đi lại, an ninh) và không thể ngăn hộ nào dùng chung ánh sáng.",
+        "calculation": "Nếu một hộ tự bỏ tiền: chi phí 2 triệu, lợi ích riêng 0,5 triệu/tháng ⇒ lỗ 1,5 triệu nên không ai tự làm. Tổng lợi ích 10 hộ = 10×0,5 = 5 triệu/tháng > chi phí 2 triệu ⇒ lắp đèn là có lợi cho xã hội. Nếu mỗi hộ tự nguyện góp: mỗi hộ có động cơ chờ 9 hộ khác góp để được dùng miễn phí; nếu chỉ 4 hộ góp thì mới có 2 triệu, đủ lắp nhưng các hộ còn lại đi miễn phí. Cách giải quyết: bầu tổ trưởng thu đều 0,2 triệu/hộ/tháng (10×0,2 = 2 triệu) hoặc dùng ngân sách phường.",
+        "interpretation": "Đèn đường là hàng hóa công: không loại trừ, không cạnh tranh. Vấn đề người đi xe miễn phí làm thị trường tự nguyện cung cấp dưới mức tối ưu; thỏa thuận tập thể hoặc chính quyền địa phương giải quyết. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Phân loại mỗi hàng hóa sau thành hàng hóa công, hàng hóa tư nhân hay nguồn lực chung.",
+      "assumptions": "Phân loại theo hai tiêu chí: tính loại trừ và tính cạnh tranh trong tiêu dùng (giả định xét trong bối cảnh thông thường).",
+      "config": {
+        "title": "Hàng hóa công, tư nhân hay nguồn lực chung?",
+        "categories": ["Hàng hóa công", "Hàng hóa tư nhân", "Nguồn lực chung"],
+        "items": [
+          { "text": "Đèn hải đăng chỉ đường cho tàu thuyền ngoài khơi.", "category": 0, "explanation": "Tàu không trả phí vẫn thấy ánh sáng (không loại trừ), nhiều tàu cùng thấy không làm hết ánh sáng (không cạnh tranh) ⇒ hàng hóa công." },
+          { "text": "Ly trà sữa bán tại quán.", "category": 1, "explanation": "Không trả tiền thì không được uống (loại trừ) và người này uống thì người khác không dùng cùng ly (cạnh tranh) ⇒ hàng hóa tư nhân." },
+          { "text": "Cá ở bãi cá tự nhiên ngoài khơi.", "category": 2, "explanation": "Khó ngăn tàu nào đánh cá (không loại trừ) nhưng tàu đánh nhiều làm cá ít đi với tàu khác (cạnh tranh) ⇒ nguồn lực chung." },
+          { "text": "Chương trình tiêm chủng phòng dịch miễn phí cho toàn dân.", "category": 0, "explanation": "Mọi người được hưởng bảo vệ, thêm một người được bảo vệ không làm giảm mức bảo vệ của người khác (không cạnh tranh, không loại trừ) ⇒ hàng hóa công; thực tế có thể xếp hàng chờ nên có yếu tố cạnh tranh tạm thời ở đầu vào." },
+          { "text": "Nước sạch lấy từ mạch nước ngầm dùng chung của vùng.", "category": 2, "explanation": "Hộ nào cũng có thể khoan giếng (không loại trừ), nhưng khai thác quá mức làm mực nước giảm cho tất cả (cạnh tranh) ⇒ nguồn lực chung." },
+          { "text": "Quốc phòng bảo vệ biên giới quốc gia.", "category": 0, "explanation": "Tất cả công dân đều được bảo vệ, không thể loại trừ riêng một người nào ⇒ hàng hóa công tiêu biểu." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Hàng hóa nào sau đây là hàng hóa công?",
+        "options": ["Một ổ bánh mì", "Đèn đường trong khu dân cư", "Bãi cá tự nhiên", "Một vé xem ca nhạc có giới hạn chỗ"],
+        "answerIndex": 1,
+        "explanation": "Đèn đường không loại trừ (ai đi qua cũng được chiếu sáng) và không cạnh tranh (người này dùng không làm giảm ánh sáng cho người khác). Bãi cá là nguồn lực chung."
+      },
+      {
+        "question": "Vấn đề “người đi xe miễn phí” xảy ra chủ yếu vì sao?",
+        "options": ["Vì hàng hóa có tính loại trừ cao", "Vì người dùng có thể hưởng lợi mà không trả tiền và khó ngăn họ", "Vì hàng hóa bị cạn kiệt khi sử dụng", "Vì chính phủ bán hàng hóa quá đắt"],
+        "answerIndex": 1,
+        "explanation": "Tính không loại trừ của hàng hóa công khiến nhiều người chờ người khác trả chi phí, nên nếu chỉ dựa vào thị trường thì hàng hóa được cung cấp quá ít."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Một hồ chứa cá dùng chung cho 20 tàu đánh cá. Giải thích vì sao mỗi tàu có động cơ đánh bắt ngày càng nhiều và hai biện pháp có thể tránh cạn kiệt.",
+        "answer": "Vì cá không bị loại trừ nên phần cá tàu khác không đánh thì tàu mình mất cơ hội (ngoại tác tiêu cực lên tàu khác); biện pháp: hạn ngạch đánh bắt hoặc thu phí/giấy phép; giao quyền khai thác cộng đồng kèm quy định mùa vụ",
+        "steps": ["Mỗi tàu chỉ tính lợi ích của mình, không tính việc làm giảm cá cho ngày sau và tàu khác.", "Đây là bi kịch nguồn lực chung do ngoại tác tiêu cực.", "Hạn ngạch/quota giới hạn tổng sản lượng; thu phí/giấy phép làm chi phí khai thác phản ánh chi phí xã hội; quyền khai thác tập thể cho phép tự quản."]
+      },
+      {
+        "question": "Một con đường làng 100 hộ dùng chung. Sửa đường tốn 200 triệu đồng, mỗi hộ hưởng lợi 3 triệu đồng/năm. Hỏi sửa đường có hiệu quả xã hội không? Nếu mỗi hộ tự nguyện đóng góp thì gặp vấn đề gì?",
+        "answer": "Lợi ích xã hội 100×3 = 300 triệu > chi phí 200 triệu nên có hiệu quả; tự nguyện sẽ gặp vấn đề người đi xe miễn phí nên có thể góp không đủ, cần thu đều hoặc ngân sách chung",
+        "steps": ["Tổng lợi ích: 100×3 = 300 triệu đồng/năm > 200 triệu đồng.", "Mỗi hộ được lợi dù không góp, nên muốn chờ người khác góp.", "Nếu mọi hộ góp 2 triệu thì đủ chi phí và mỗi hộ vẫn lời 1 triệu so với không sửa."]
+      }
+    ],
+    "summary": [
+      "Hàng hóa công không loại trừ và không cạnh tranh; thị trường tư nhân cung cấp dưới mức tối ưu do người đi xe miễn phí.",
+      "Nguồn lực chung cạnh tranh nhưng không loại trừ nên dễ bị khai thác quá mức (bi kịch nguồn lực chung).",
+      "Chính phủ có thể cung cấp, thu phí, đặt hạn ngạch; nhưng cần tính cả chi phí thực thi và khả năng thất bại của chính phủ."
+    ],
+    "source": {
+      "textbook": "Giáo trình Kinh tế vi mô — Phí Mạnh Hồng",
+      "section": "Chương 10, mục 10.3 Hàng hóa công cộng và nguồn lực chung (thuộc vai trò kinh tế của nhà nước)",
+      "printPages": "361–376",
+      "pdfPages": "363–378",
+      "note": "Ví dụ và số liệu là giả định; phân loại hàng hóa theo bốn loại thường được trình bày kèm bảng."
+    }
+  }
+]

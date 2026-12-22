@@ -1,0 +1,340 @@
+[
+  {
+    "id": "macro-9-1",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch09",
+    "title": "GDP thực bình quân đầu người và tăng trưởng dài hạn",
+    "slug": "gdp-thuc-binh-quan-dau-nguoi-va-tang-truong-dai-han",
+    "description": "Đo mức sống bằng GDP thực bình quân đầu người, hiểu sức mạnh của lãi kép và quy tắc 70 khi so sánh tăng trưởng giữa các nền kinh tế.",
+    "learningObjectives": [
+      "Tính GDP thực bình quân đầu người và tốc độ tăng trưởng bình quân năm",
+      "Vận dụng công thức lãi kép và quy tắc 70 để ước lượng thời gian tăng gấp đôi",
+      "Nêu những hạn chế của GDP thực bình quân đầu người khi đánh giá mức sống"
+    ],
+    "prerequisites": "Hoàn thành chương 2 (GDP, GDP thực và GDP danh nghĩa).",
+    "estimatedMinutes": 15,
+    "difficulty": "Dễ",
+    "scenario": "Hai nền kinh tế cùng xuất phát với GDP thực bình quân đầu người 3.000 USD/năm (giả định). Nền kinh tế A tăng trưởng 2%/năm, nền kinh tế B tăng trưởng 5%/năm. Sau 30 năm, B đạt khoảng 12.966 USD còn A chỉ khoảng 5.434 USD — chênh nhau hơn hai lần chỉ từ chênh lệch 3 điểm phần trăm mỗi năm. Vì sao con số nhỏ lại có sức mạnh lớn như vậy?",
+    "sections": [
+      {
+        "heading": "Đo lường mức sống: GDP thực bình quân đầu người",
+        "explanation": "GDP thực bình quân đầu người = GDP thực / dân số. Vì GDP thực loại bỏ thay đổi giá, chỉ số này phản ánh khối lượng hàng hóa, dịch vụ cuối cùng bình quân mỗi người, phù hợp để so sánh mức sống vật chất giữa các thời kỳ và giữa các quốc gia. Cần phân biệt tăng trưởng tổng GDP với tăng trưởng bình quân đầu người: nếu dân số tăng 2% và GDP thực tăng 2% thì GDP thực bình quân đầu người không tăng. Tăng trưởng bình quân đầu người trong một giai đoạn được tính bằng trung bình nhân hoặc xấp xỉ: g = (GDP thực bình quân đầu người cuối / đầu)^(1/n) − 1. GDP thực bình quân đầu người cũng có hạn chế: bỏ sót hoạt động phi thị trường (nấu ăn, chăm sóc gia đình), kinh tế phi chính thức, không đo phân phối thu nhập, chất lượng môi trường, sức khỏe, thời gian nghỉ ngơi, chất lượng hàng hóa; tỷ giá sức mua tương đương (PPP) thường được dùng khi so sánh quốc tế để giảm chênh lệch giá cả. Vì vậy GDP thực bình quân đầu người là thước đo quan trọng nhưng không đầy đủ về phúc lợi.",
+        "keyPoints": [
+          "GDP thực bình quân đầu người = GDP thực / dân số; dùng giá so sánh, không dùng GDP danh nghĩa.",
+          "Tăng trưởng bình quân đầu người ≈ tăng trưởng GDP thực − tăng trưởng dân số.",
+          "Hạn chế: phi thị trường, phi chính thức, phân phối, môi trường, chất lượng cuộc sống; PPP khi so sánh quốc tế."
+        ]
+      },
+      {
+        "heading": "Lãi kép và quy tắc 70",
+        "explanation": "Tăng trưởng tích lũy qua nhiều năm là lãi kép: GDP thực bình quân đầu người sau t năm = mức ban đầu × (1 + g)^t. Vì tích lũy theo cấp số nhân, thay đổi nhỏ của g được nhân lên rất lớn qua thời gian dài. Quy tắc 70 là phép tính gần đúng: số năm để thu nhập tăng gấp đôi ≈ 70 / (tốc độ tăng trưởng tính bằng %/năm). Ví dụ g = 5%/năm → 70/5 = 14 năm; giá trị chính xác ln2/ln1,05 ≈ 14,21 năm. Quy tắc 70 tiện cho ước lượng nhanh nhưng kém chính xác hơn khi g lớn hoặc rất nhỏ. Hàm ý: tăng trưởng dài hạn bền vững, dù chỉ cao hơn 1 điểm phần trăm mỗi năm, qua nhiều thập kỷ tạo ra khác biệt lớn về mức sống; chính sách nên hướng vào các yếu tố quyết định tăng trưởng dài hạn (vốn, giáo dục, công nghệ, thể chế) chứ không chỉ kích thích ngắn hạn.",
+        "keyPoints": [
+          "Giá trị tương lai = giá trị ban đầu × (1 + g)^t.",
+          "Quy tắc 70: thời gian tăng gấp đôi ≈ 70/g (%/năm).",
+          "Chênh lệch nhỏ của g kéo dài nhiều năm tạo chênh lệch mức sống rất lớn."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "GDP thực bình quân đầu người và tăng trưởng kép",
+        "expression": "y = Y_thực / Dân số;  y_t = y_0 × (1 + g)^t;  Số năm tăng gấp đôi ≈ 70 / g(%)",
+        "variables": [
+          { "symbol": "y", "meaning": "GDP thực bình quân đầu người (USD/người/năm hoặc đồng/người/năm)" },
+          { "symbol": "g", "meaning": "Tốc độ tăng trưởng bình quân mỗi năm (tính bằng %)" },
+          { "symbol": "t", "meaning": "Số năm" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Lãi kép: 3.000 USD ở mức 5%/năm trong 20 năm",
+        "context": "Giả định GDP thực bình quân đầu người ban đầu 3.000 USD, tăng trưởng 5%/năm đều đặn trong 20 năm.",
+        "calculation": "y₂₀ = 3.000 × (1,05)^20 ≈ 3.000 × 2,6533 ≈ 7.959,89 USD. Tổng mức tăng = (7.959,89/3.000 − 1) × 100% ≈ 165,33% (gần gấp 2,65 lần). Quy tắc 70: 70/5 = 14 năm để gấp đôi; chính xác ln2/ln1,05 ≈ 14,21 năm.",
+        "interpretation": "Tăng 5% mỗi năm không phải “cộng 5% mỗi năm”: sau 20 năm mức sống tăng hơn 2,6 lần nhờ lãi kép. Số liệu là giả định."
+      },
+      {
+        "title": "Chênh lệch 2% và 5% sau 30 năm",
+        "context": "Cùng xuất phát 3.000 USD; so sánh tăng trưởng 2%/năm và 5%/năm trong 30 năm.",
+        "calculation": "Ở 2%: y₃₀ = 3.000 × (1,02)^30 ≈ 3.000 × 1,8114 ≈ 5.434,08 USD; tổng tăng 81,14%; thời gian gấp đôi ≈ 70/2 = 35 năm (chính xác 35,00). Ở 5%: y₃₀ = 3.000 × (1,05)^30 ≈ 3.000 × 4,3219 ≈ 12.965,83 USD; tổng tăng 332,19%; gấp đôi ≈ 14 năm (chính xác 14,21).",
+        "interpretation": "Chênh 3 điểm phần trăm/năm đưa thu nhập cuối kỳ chênh 12.965,83/5.434,08 ≈ 2,39 lần. Đây là lý do các nước đang phát triển rất coi trọng duy trì tăng trưởng cao trong thời gian dài. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "growth",
+      "question": "Với GDP thực bình quân đầu người ban đầu 3.000 USD, hãy thử các mức tăng trưởng 2%, 5% và đổi số năm: GDP cuối kỳ, tổng mức tăng và thời gian tăng gấp đôi thay đổi thế nào? Vì sao tăng thêm 1 điểm % mỗi năm lại quan trọng đến vậy?",
+      "assumptions": "Giả định tốc độ tăng trưởng không đổi qua các năm, dân số và GDP thực bình quân đầu người đo bằng USD cố định (giả định), không xét lạm phát, phân phối thu nhập hay yếu tố môi trường. Quy tắc 70 là gần đúng; con số chính xác dùng lãi kép.",
+      "config": { "initialGdp": 3000, "growthRate": 5, "years": 20 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Một nền kinh tế có GDP thực bình quân đầu người tăng trưởng 3,5%/năm. Theo quy tắc 70, thu nhập bình quân đầu người sẽ tăng gấp đôi sau khoảng bao nhiêu năm?",
+        "options": ["10 năm", "20 năm", "35 năm", "70 năm"],
+        "answerIndex": 1,
+        "explanation": "Quy tắc 70: 70/3,5 = 20 năm. Giá trị chính xác ln2/ln1,035 ≈ 20,15 năm. Chọn 70 năm là nhầm với thời gian tăng gấp 10 lần; 35 năm là gấp đôi ở mức 2%/năm."
+      },
+      {
+        "question": "GDP thực bình quân đầu người tăng 2% trong khi dân số cũng tăng 2%. Khi đó:",
+        "options": ["GDP thực bình quân đầu người tăng khoảng 4%", "GDP thực bình quân đầu người gần như không thay đổi", "GDP danh nghĩa chắc chắn giảm 2%", "GDP thực bình quân đầu người giảm 2%"],
+        "answerIndex": 1,
+        "explanation": "Tăng trưởng bình quân đầu người ≈ tăng trưởng GDP thực − tăng trưởng dân số ≈ 2% − 2% = 0%. Tổng GDP thực tăng nhưng chia thêm cho nhiều người nên mức bình quân gần như đứng yên. GDP danh nghĩa còn phụ thuộc lạm phát, không kết luận giảm."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Giả định GDP thực bình quân đầu người ban đầu 3.000 USD. (a) Tính GDP thực bình quân đầu người sau 25 năm nếu tăng trưởng 3%/năm, tổng mức tăng và thời gian tăng gấp đôi theo quy tắc 70 (và chính xác). (b) Một nền kinh tế khác xuất phát 5.000 USD, tăng trưởng 7%/năm trong 10 năm: giá trị cuối kỳ và tổng mức tăng là bao nhiêu?",
+        "answer": "(a) ≈ 6.281,33 USD; tổng tăng ≈ 109,38%; quy tắc 70: ≈ 23,33 năm, chính xác ≈ 23,45 năm. (b) ≈ 9.835,76 USD; tổng tăng ≈ 96,72%; gấp đôi ≈ 10 năm (chính xác 10,24 năm)",
+        "steps": ["(a) y₂₅ = 3.000 × (1,03)^25 ≈ 3.000 × 2,09378 ≈ 6.281,33 USD.", "Tổng tăng = (6.281,33/3.000 − 1) × 100% ≈ 109,38%.", "Quy tắc 70: 70/3 ≈ 23,33 năm; chính xác ln2/ln1,03 ≈ 23,45 năm.", "(b) y₁₀ = 5.000 × (1,07)^10 ≈ 5.000 × 1,96715 ≈ 9.835,76 USD.", "Tổng tăng = (9.835,76/5.000 − 1) × 100% ≈ 96,72%; 70/7 = 10 năm, chính xác ln2/ln1,07 ≈ 10,24 năm."]
+      },
+      {
+        "question": "Hãy nêu ba lý do khiến GDP thực bình quân đầu người có thể đánh giá thấp hoặc đánh giá chưa đúng mức sống của người dân, và cho một ví dụ minh họa cho mỗi lý do.",
+        "answer": "Gợi ý: (1) bỏ sót hoạt động phi thị trường như nấu ăn, chăm con tại nhà; (2) bỏ sót kinh tế phi chính thức và lao động tự do không hóa đơn; (3) không phản ánh phân phối thu nhập, môi trường, sức khỏe, thời gian nghỉ ngơi và chất lượng hàng hóa (ví dụ nước ô nhiễm hơn hay dân số già đi mà GDP/người không đổi). Cũng có thể nêu: hoạt động có hại bị tính vào GDP (chi phí khắc phục tai nạn, ô nhiễm)",
+        "steps": ["Lý do 1: công việc nấu ăn, dọn nhà, chăm sóc trẻ do hộ gia đình tự làm không qua thị trường nên không vào GDP, dù làm tăng phúc lợi.", "Lý do 2: người bán hàng rong hay lao động tự do có thu nhập thực nhưng khó thống kê ⇒ GDP thấp hơn thực tế.", "Lý do 3: một quốc gia có GDP/người cao nhưng chênh lệch thu nhập lớn, ô nhiễm nặng hoặc làm việc quá nhiều giờ thì mức sống cảm nhận của người bình thường không cao tương ứng.", "Kết luận: GDP thực bình quân đầu người là thước đo mức sản xuất vật chất, cần bổ sung các chỉ số phân phối, môi trường, sức khỏe, giáo dục để đánh giá phúc lợi."]
+      }
+    ],
+    "summary": [
+      "Mức sống vật chất bình quân phản ánh qua GDP thực bình quân đầu người = GDP thực / dân số.",
+      "Lãi kép: y_t = y_0 × (1+g)^t; quy tắc 70 ước lượng thời gian gấp đôi ≈ 70/g(%/năm).",
+      "Chênh lệch nhỏ của tốc độ tăng trưởng kéo dài nhiều thập kỷ tạo chênh lệch lớn về thu nhập.",
+      "GDP/người bỏ sót phi thị trường, phi chính thức, phân phối, môi trường và chất lượng sống."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 12 (Sản xuất và tăng trưởng): tăng trưởng GDP thực bình quân đầu người, lãi kép và quy tắc 70",
+      "printPages": "23–36",
+      "pdfPages": "24–37",
+      "note": "Số liệu và ví dụ là giả định; con số quy tắc 70 chỉ là ước lượng gần đúng."
+    }
+  },
+  {
+    "id": "macro-9-2",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch09",
+    "title": "Nguồn gốc năng suất: vốn, con người, công nghệ, thể chế",
+    "slug": "nguon-goc-nang-suat-von-con-nguoi-cong-nghe-the-che",
+    "description": "Phân biệt các nguồn tăng trưởng năng suất và hiểu vai trò của vốn vật chất, vốn con người, công nghệ, tri thức và thể chế.",
+    "learningObjectives": [
+      "Phân loại các yếu tố đầu vào của tăng trưởng: vốn vật chất, vốn con người, công nghệ/tri thức, thể chế",
+      "Giải thích vì sao năng suất là nguồn gốc chính của tăng trưởng dài hạn",
+      "Vận dụng hàm sản xuất đơn giản để minh họa tác động của vốn và công nghệ"
+    ],
+    "prerequisites": "Hoàn thành bài GDP thực bình quân đầu người và tăng trưởng dài hạn.",
+    "estimatedMinutes": 15,
+    "difficulty": "Trung bình",
+    "scenario": "Một xưởng may mặc ở Việt Nam tăng năng suất gấp đôi sau 10 năm: máy móc tự động hóa thay kim khâu thủ công, công nhân được đào tạo vận hành, quy trình quản lý kho được số hóa, hợp đồng xuất khẩu được bảo đảm bằng pháp luật rõ ràng. Bốn thay đổi này tương ứng với bốn nguồn của năng suất. Năng suất là gì và vì sao nó quan trọng hơn việc làm nhiều giờ hơn?",
+    "sections": [
+      {
+        "heading": "Năng suất và các yếu tố quyết định",
+        "explanation": "Năng suất (productivity) là lượng hàng hóa, dịch vụ tạo ra trên mỗi giờ lao động hoặc mỗi lao động (Y/L). Về dài hạn, thu nhập bình quân đầu người được quyết định bởi năng suất: muốn mức sống cao hơn bền vững thì phải tạo ra nhiều sản phẩm hơn trên mỗi lao động chứ không chỉ làm thêm giờ hay tăng tỷ lệ tham gia lực lượng lao động (các yếu tố sau bị giới hạn). Các yếu tố chính: (1) Vốn vật chất (K): nhà xưởng, máy móc, thiết bị, hạ tầng giao thông, điện, cảng biển. Nhiều vốn hơn trên mỗi lao động (độ sâu vốn) giúp lao động làm việc hiệu quả hơn. (2) Vốn con người (H): kiến thức, kỹ năng, sức khỏe mà người lao động có được qua giáo dục, đào tạo, chăm sóc y tế. (3) Công nghệ và tri thức (A): kỹ thuật sản xuất, phát minh, cải tiến quy trình, công nghệ thông tin, cách tổ chức sản xuất — tri thức là hàng hóa có thể lan truyền rộng (có đặc tính hàng hóa công, dễ học hỏi từ nước khác). (4) Thể chế và môi trường kinh doanh: quyền sở hữu tài sản được bảo vệ, pháp quyền, tham nhũng thấp, hệ thống tài chính lành mạnh, thương mại cởi mở, ổn định chính trị, quy định cạnh tranh và khuyến khích đổi mới. Hàm sản xuất gộp phác thảo mối quan hệ: Y = A × F(K, H, N) hoặc viết theo lao động y = A × f(k, h, n). Năng suất lao động phụ thuộc cả công nghệ A lẫn lượng vốn vật chất, vốn con người và tài nguyên tự nhiên trên mỗi lao động — tuy nhiên tài nguyên thiên nhiên không quyết định: các nước như Nhật Bản, Singapore giàu lên nhờ chế biến, tri thức và thể chế chứ không dựa vào tài nguyên.",
+        "keyPoints": [
+          "Năng suất Y/L là nguồn gốc của mức sống dài hạn.",
+          "Bốn nguồn: vốn vật chất, vốn con người, công nghệ/tri thức, thể chế.",
+          "Tài nguyên thiên nhiên không phải điều kiện quyết định."
+        ]
+      },
+      {
+        "heading": "Hàm sản xuất và minh họa định lượng",
+        "explanation": "Hàm sản xuất gộp viết dạng tổng quát Y = A × F(K, H, L) mô tả sản lượng Y phụ thuộc vào công nghệ A, vốn vật chất K, vốn con người H và lao động L. Tính trên mỗi lao động: Y/L = A × F(K/L, H/L) khi F là tỷ lệ không đổi theo quy mô (sản lượng tăng gấp đôi khi mọi đầu vào tăng gấp đôi, giữ công nghệ). Trong ví dụ minh họa bài này, giả định quan hệ đơn giản: y = Y/L = A × (k)^0,5, với k = K/L là vốn vật chất trên mỗi lao động và A là mức công nghệ/tác động của thể chế và vốn con người (gộp). Công thức mang tính minh họa để thấy hai tính chất: tăng k hoặc tăng A đều tăng năng suất, nhưng k có lợi suất giảm dần (mỗi đơn vị k thêm vào đóng góp ít hơn), còn cải thiện A tạo hiệu ứng lan tỏa cho mọi mức k. Trong mô hình này, nếu k tăng gấp 4 lần (100 → 400) thì y tăng gấp 2 lần (√4 = 2), chứ không gấp 4 nền; nếu A tăng 20% (10 → 12) thì y tăng đúng 20% tại cùng mức k. Đây là lý do tăng trưởng dài hạn dựa vào công nghệ, vốn con người và thể chế tốt chứ không thể chỉ tăng vốn mãi.",
+        "keyPoints": [
+          "Y = A × F(K, H, L); chia cho L: y = A × f(k, h).",
+          "Ví dụ minh họa: y = A × √k ⇒ k gấp 4 → y gấp 2 (lợi suất giảm dần của vốn).",
+          "A (công nghệ, tri thức, thể chế, vốn con người tổng hợp) làm tăng năng suất mà không bị giới hạn bởi lợi suất giảm dần."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Hàm sản xuất gộp và dạng bình quân đầu người",
+        "expression": "Y = A × F(K, H, L);  Y/L = A × F(K/L, H/L);  Ví dụ minh họa: y = A × √k",
+        "variables": [
+          { "symbol": "Y", "meaning": "Sản lượng thực" },
+          { "symbol": "A", "meaning": "Mức công nghệ/tri thức (bao hàm hiệu quả thể chế, tổ chức)" },
+          { "symbol": "K", "meaning": "Vốn vật chất" },
+          { "symbol": "H", "meaning": "Vốn con người" },
+          { "symbol": "L", "meaning": "Lao động" },
+          { "symbol": "k", "meaning": "Vốn vật chất trên mỗi lao động K/L; y là sản lượng trên mỗi lao động Y/L" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Vốn vật chất tăng gấp 4 lần",
+        "context": "Giả định y = A × √k với A = 10, k = 100 (đơn vị giả định). Một nền kinh tế tăng vốn trên mỗi lao động từ 100 lên 400.",
+        "calculation": "Ban đầu: y = 10 × √100 = 10 × 10 = 100. Sau khi k = 400: y = 10 × √400 = 10 × 20 = 200. Vốn trên lao động tăng 300% (gấp 4 lần), sản lượng trên lao động chỉ tăng 100% (gấp 2 lần). Kiểm tra lợi suất biên: k 100 → 101 làm y tăng từ 100 lên 10×√101 ≈ 100,498 (≈ +0,498); ở k = 400, thêm 1 đơn vị làm y tăng từ 200 lên 10×√401 ≈ 200,250 (≈ +0,250) — mỗi đơn vị vốn thêm đóng góp ít hơn.",
+        "interpretation": "Vốn quan trọng nhưng có lợi suất giảm dần: muốn tăng sản lượng mỗi lao động gấp đôi từ mức vốn cao đòi hỏi vốn tăng gấp 4. Số liệu là giả định."
+      },
+      {
+        "title": "Cải thiện công nghệ/thể chế A tăng 20%",
+        "context": "Vẫn k = 100, nhưng nhờ đổi mới công nghệ, đào tạo, quản trị tốt hơn, A tăng từ 10 lên 12.",
+        "calculation": "y = 12 × √100 = 12 × 10 = 120, tăng 20% so với 100 mà không cần thêm một đơn vị vốn nào. Nếu A = 12 và k = 400: y = 12 × 20 = 240 — gấp 2,4 lần mức ban đầu.",
+        "interpretation": "Cải thiện A tác động lan tỏa lên mọi đơn vị vốn và lao động, không gặp lợi suất giảm dần như tăng k đơn thuần. Đây là lý do giáo dục, R&D, chuyển giao công nghệ, cải cách thể chế được xem là nguồn tăng trưởng dài hạn. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "classify",
+      "question": "Mỗi yếu tố sau thuộc nguồn nào của năng suất: vốn vật chất, vốn con người, công nghệ/tri thức hay thể chế?",
+      "assumptions": "Phân loại theo bốn nhóm nguồn năng suất chuẩn trong chương Sản xuất và tăng trưởng. Một số yếu tố có thể liên quan nhiều nhóm nhưng được xếp theo khía cạnh chính.",
+      "config": {
+        "title": "Nguồn gốc của năng suất",
+        "categories": ["Vốn vật chất", "Vốn con người", "Công nghệ/Tri thức", "Thể chế"],
+        "items": [
+          { "text": "Nhà máy mới, máy CNC và tuyến đường cao tốc nối tới cảng.", "category": 0, "explanation": "Máy móc, nhà xưởng, hạ tầng là vốn vật chất (K) — đầu vào hữu hình do đầu tư tạo ra." },
+          { "text": "Công nhân hoàn thành khóa đào tạo nghề 6 tháng và biết vận hành phần mềm thiết kế.", "category": 1, "explanation": "Kỹ năng, kiến thức tích lũy ở người lao động là vốn con người (H), tạo ra qua giáo dục, đào tạo, chăm sóc sức khỏe." },
+          { "text": "Một phát minh quy trình sản xuất tiết kiệm 30% năng lượng được công bố rộng rãi.", "category": 2, "explanation": "Tri thức và kỹ thuật mới là nguồn công nghệ (A); tri thức dễ lan truyền nên lợi ích lan tỏa." },
+          { "text": "Quyền sở hữu đất đai được ghi nhận rõ ràng, hợp đồng được tòa án bảo vệ và thủ tục cấp phép được rút gọn.", "category": 3, "explanation": "Bảo vệ quyền sở hữu, pháp quyền, giảm chi phí giao dịch là nền tảng thể chế khuyến khích đầu tư, đổi mới." },
+          { "text": "Cảng biển được tự động hóa bằng hệ thống cẩu điều khiển từ xa.", "category": 0, "explanation": "Cơ sở hạ tầng và thiết bị vốn là vốn vật chất; công nghệ điều khiển tích hợp là yếu tố bổ trợ." },
+          { "text": "Bác sĩ, giáo viên được đào tạo tốt hơn và dân số khỏe mạnh hơn.", "category": 1, "explanation": "Sức khỏe và kỹ năng của lực lượng lao động là vốn con người." },
+          { "text": "Nhà nước bảo hộ hiệu quả nhãn hiệu, bằng sáng chế và giảm tham nhũng trong cấp phép.", "category": 3, "explanation": "Bảo vệ quyền sở hữu trí tuệ và kiểm soát tham nhũng là thể chế, tạo động lực cho đổi mới và đầu tư dài hạn." },
+          { "text": "Ứng dụng trí tuệ nhân tạo để dự báo nhu cầu và tối ưu tồn kho cho chuỗi bán lẻ.", "category": 2, "explanation": "Công cụ và tri thức mới được áp dụng vào quy trình là tiến bộ công nghệ/tri thức." }
+        ]
+      }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Vì sao một quốc gia giàu tài nguyên thiên nhiên vẫn có thể tăng trưởng kém hơn quốc gia nghèo tài nguyên?",
+        "options": ["Vì tài nguyên thiên nhiên không bao giờ đóng góp vào sản xuất", "Vì mức sống dài hạn phụ thuộc năng suất, và tài nguyên chỉ là một đầu vào — kết quả còn phụ thuộc vốn vật chất, vốn con người, công nghệ và thể chế (ví dụ quản trị rủi ro 'lời nguyền tài nguyên')", "Vì cứ có tài nguyên là GDP thực bình quân đầu người giảm", "Vì tài nguyên chỉ có thể xuất khẩu thô nên không tính vào GDP"],
+        "answerIndex": 1,
+        "explanation": "Tài nguyên giúp tăng thu nhập nếu được quản lý tốt, nhưng năng suất và thu nhập dài hạn phụ thuộc tổ hợp vốn, vốn con người, công nghệ, thể chế. Nhiều nước nghèo tài nguyên (Nhật Bản, Hàn Quốc, Singapore) giàu lên nhờ các yếu tố này; ngược lại nước giàu tài nguyên có thể mắc 'lời nguyền tài nguyên' nếu thể chế yếu, tham nhũng, thiếu đa dạng hóa."
+      },
+      {
+        "question": "Trong ví dụ minh họa y = A × √k, nếu vốn trên mỗi lao động tăng từ 100 lên 400 còn A không đổi thì sản lượng trên mỗi lao động:",
+        "options": ["Tăng gấp 4 lần", "Tăng gấp 2 lần", "Không đổi vì A không đổi", "Giảm 2 lần"],
+        "answerIndex": 1,
+        "explanation": "y(100) = 10 × 10 = 100; y(400) = 10 × 20 = 200 ⇒ gấp 2 lần. Do căn bậc hai thể hiện lợi suất giảm dần của vốn, tăng vốn 4 lần chỉ nhân đôi sản lượng mỗi lao động. Tăng gấp 4 lần là bỏ qua lợi suất giảm dần."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "Dùng ví dụ minh họa y = A × √k (y: sản lượng/lao động; k: vốn/lao động; A: mức công nghệ). (a) Với A = 8, k = 225: tính y. (b) Nếu k tăng lên 400, A không đổi: tính y mới và tỷ lệ tăng của y. (c) Nếu thay vì vậy k giữ ở 225 còn A tăng từ 8 lên 9,6: y là bao nhiêu và nhận xét.",
+        "answer": "(a) y = 8 × 15 = 120. (b) y = 8 × 20 = 160, tăng 40/120 ≈ 33,33%. (c) y = 9,6 × 15 = 144, tăng 20%; ít hơn mức tăng do tăng vốn trong ví dụ này, nhưng cải thiện A lan tỏa cho mọi mức k và không có lợi suất giảm dần",
+        "steps": ["(a) √225 = 15 ⇒ y = 8 × 15 = 120.", "(b) √400 = 20 ⇒ y = 8 × 20 = 160; Δy = 40; tỷ lệ tăng = 40/120 × 100% ≈ 33,33%. k tăng 400/225 ≈ 1,78 lần (không phải 4 lần) nên y tăng 1,33 lần.", "(c) y = 9,6 × 15 = 144; tỷ lệ tăng = (144 − 120)/120 = 20%. Nhận xét: tăng vốn từ 225 lên 400 đem lại mức tăng sản lượng/lao động cao hơn trong ví dụ cụ thể này, nhưng tăng k tiếp tục sẽ có lợi suất giảm dần; tăng A thường gắn với chi phí lớn và thời gian dài, cần kết hợp cả hai."]
+      },
+      {
+        "question": "Phân loại và giải thích ngắn gọn: (a) Chính phủ tăng học bổng đào tạo kỹ sư phần mềm; (b) Doanh nghiệp đầu tư thêm máy móc tự động; (c) Cơ quan nhà nước số hóa thủ tục đăng ký doanh nghiệp, giảm thời gian từ 10 ngày xuống 2 ngày; (d) Viện nghiên cứu tạo giống lúa mới năng suất cao.",
+        "answer": "(a) vốn con người; (b) vốn vật chất; (c) thể chế (cải thiện môi trường kinh doanh, giảm chi phí giao dịch); (d) công nghệ/tri thức (và gián tiếp vốn con người khi nông dân học kỹ thuật mới)",
+        "steps": ["(a) Học bổng nâng kỹ năng, kiến thức của người lao động ⇒ vốn con người.", "(b) Máy móc là vốn vật chất, tăng k.", "(c) Thủ tục nhanh, minh bạch là cải thiện thể chế, giảm chi phí gia nhập thị trường và tạo động lực đầu tư.", "(d) Giống lúa mới là tri thức/kỹ thuật mới (công nghệ A); khi được áp dụng rộng rãi còn lan tỏa sang năng lực của nông dân."]
+      }
+    ],
+    "summary": [
+      "Năng suất Y/L quyết định mức sống dài hạn; tăng giờ làm hay tăng lao động có giới hạn.",
+      "Bốn nguồn chính: vốn vật chất, vốn con người, công nghệ/tri thức, thể chế.",
+      "Hàm sản xuất Y = A × F(K, H, L); dạng mỗi lao động y = A × f(k, h).",
+      "Vốn có lợi suất giảm dần trong khi cải thiện A lan tỏa lên mọi mức vốn; tài nguyên không quyết định."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 12 (Sản xuất và tăng trưởng): năng suất và các yếu tố quyết định — vốn vật chất, vốn con người, tài nguyên thiên nhiên, tri thức công nghệ",
+      "printPages": "23–36",
+      "pdfPages": "24–37",
+      "note": "Hàm y = A × √k là ví dụ minh họa đơn giản hóa (giả định), không phải hàm sản xuất ước lượng thực tế; vai trò thể chế được nhấn mạnh ở mức nhập môn chuẩn."
+    }
+  },
+  {
+    "id": "macro-9-3",
+    "courseId": "macroeconomics",
+    "chapterId": "macro-ch09",
+    "title": "Tích lũy vốn, lợi suất giảm dần và chính sách thúc đẩy tăng trưởng",
+    "slug": "tich-luy-von-loi-suat-giam-dan-va-chinh-sach-thuc-day-tang-truong",
+    "description": "Hiểu vai trò tiết kiệm – đầu tư, lợi suất giảm dần của vốn, sự hội tụ và các chính sách thúc đẩy tăng trưởng dài hạn.",
+    "learningObjectives": [
+      "Giải thích vì sao tiết kiệm và đầu tư thúc đẩy tích lũy vốn nhưng không thể tạo tăng trưởng vô hạn",
+      "Nêu các chính sách thúc đẩy tăng trưởng và đánh đổi ngắn hạn – dài hạn của chúng",
+      "Tính toán so sánh kịch bản tăng trưởng để minh họa hiệu quả của cải thiện năng suất"
+    ],
+    "prerequisites": "Hoàn thành hai bài đầu của chương 9.",
+    "estimatedMinutes": 15,
+    "difficulty": "Khá",
+    "scenario": "Một nền kinh tế đang tiết kiệm 15% GDP và đầu tư mạnh vào nhà xưởng, đường sá. Những năm đầu tăng trưởng rất nhanh, nhưng sau đó chậm dần dù tỷ lệ tiết kiệm vẫn cao: máy móc mới đóng góp ngày càng ít cho mỗi đơn vị sản xuất, trong khi để tăng trưởng tiếp cần đào tạo kỹ năng, đổi mới công nghệ, thể chế tốt hơn. Vì sao tích lũy vốn có giới hạn và cần gì để vượt qua?",
+    "sections": [
+      {
+        "heading": "Tiết kiệm, đầu tư và lợi suất giảm dần của vốn",
+        "explanation": "Trong dài hạn, đầu tư trong nước được tài trợ chủ yếu bởi tiết kiệm: các khoản tiết kiệm của hộ gia đình, doanh nghiệp, chính phủ qua hệ thống tài chính chuyển thành vốn vật chất, vốn con người và tri thức. Tăng tỷ lệ tiết kiệm (nhờ chính sách thuế khuyến khích tiết kiệm, bảo hiểm hưu trí bền vững, thị trường tài chính hiệu quả, tài khóa cân bằng hơn) và thu hút đầu tư nước ngoài làm tăng độ sâu vốn, ban đầu thúc đẩy tăng trưởng. Tuy nhiên vốn có lợi suất giảm dần: khi vốn trên mỗi lao động đã nhiều, mỗi đơn vị vốn thêm vào chỉ tăng sản lượng ít dần (máy móc mới cạnh tranh với số máy đã có, bổ sung thêm vốn đòi hỏi phải cắt bớt tiêu dùng hiện tại, và vốn cần cả lao động có kỹ năng vận hành). Vì vậy tăng tiết kiệm chỉ làm nền kinh tế dịch chuyển lên mức thu nhập bình quân cao hơn, không tạo ra tốc độ tăng trưởng bình quân đầu người vĩnh viễn nếu không có tiến bộ công nghệ. Khi còn ở mức vốn thấp, lợi suất vốn cao nên tăng trưởng nhanh — cơ sở của giả thuyết hội tụ/catch-up: các nước nghèo có tiềm năng tăng trưởng nhanh hơn nước giàu nếu có thể chế, giáo dục, thị trường cho vốn hoạt động tốt; thực tế nhiều nước nghèo không hội tụ vì thể chế yếu, bất ổn, thiếu vốn con người.",
+        "keyPoints": [
+          "Tiết kiệm trong nước và dòng vốn nước ngoài tài trợ đầu tư, tăng độ sâu vốn.",
+          "Lợi suất giảm dần của vốn: tăng vốn nhiều hơn đem lại thêm sản lượng ngày càng ít.",
+          "Tăng tiết kiệm tạo hiệu ứng mức (lâu dài về thu nhập), không tạo tăng trưởng vĩnh viễn; cần công nghệ để tăng bền vững.",
+          "Hội tụ tiềm năng ở nước nghèo nếu học hỏi công nghệ được và thể chế tốt."
+        ]
+      },
+      {
+        "heading": "Các chính sách thúc đẩy tăng trưởng và đánh đổi",
+        "explanation": "Các nhóm chính sách chính: (1) Khuyến khích tiết kiệm và đầu tư trong nước (ưu đãi thuế cho tiết kiệm, quỹ đầu tư hưu trí, tài khóa lành mạnh; cẩn trọng vì tiết kiệm nhiều hơn nghĩa là tiêu dùng hiện tại ít hơn — đánh đổi thế hệ). (2) Thu hút đầu tư nước ngoài trực tiếp (FDI) kèm chuyển giao công nghệ, kỹ năng quản lý, kết nối chuỗi cung ứng toàn cầu — nhưng cần giám sát cạnh tranh, tránh ô nhiễm và chuyển giá; đầu tư nước ngoài bổ sung tiết kiệm trong nước chứ không thay thế nền tảng thể chế. (3) Phát triển vốn con người: giáo dục mầm non, phổ thông chất lượng, dạy nghề, đại học, y tế — hiệu quả lâu dài nhưng chi phí ngân sách và thời gian thu hồi dài. (4) Thúc đẩy công nghệ, R&D, chuyển giao công nghệ, cơ sở hạ tầng số, kết nối nhà trường – doanh nghiệp; tri thức lan tỏa nên chính sách mở cửa và bảo vệ quyền sở hữu trí tuệ phù hợp khuyến khích cả đổi mới bản địa lẫn học hỏi. (5) Cải cách thể chế: pháp quyền, minh bạch, kiểm soát tham nhũng, cạnh tranh công bằng, tài chính lành mạnh, ổn định chính trị — là nền tảng để mọi chính sách khác phát huy. (6) Mở cửa thương mại và đầu tư: tiếp cận thị trường lớn hơn, công nghệ mới, nhưng đi kèm chi phí điều chỉnh cho lao động và ngành bị cạnh tranh, cần đào tạo lại và an sinh. (7) Chính sách dân số/giáo dục phụ nữ: tăng dân số nhanh làm giảm GDP/người dù không đổi vốn, năng suất; tăng dân số có thể làm loãng vốn, nhưng dân số già hóa lại tạo áp lực lên tăng trưởng và chi ngân sách. Đánh đổi chung: nguồn lực ngân sách hữu hạn, hiệu lực chính sách có độ trễ, cần ưu tiên nền tảng năng suất dài hạn thay vì chỉ kích cầu ngắn hạn.",
+        "keyPoints": [
+          "Chính sách: khuyến khích tiết kiệm – đầu tư, FDI, giáo dục/y tế, công nghệ, thể chế, mở cửa thương mại, dân số.",
+          "Đánh đổi: tiêu dùng hiện tại vs tương lai; chi phí ngân sách; thời gian thu hồi; chi phí điều chỉnh thương mại.",
+          "Thể chế tốt và năng suất là nền tảng tăng trưởng bền vững."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tăng trưởng kép và thời gian gấp đôi",
+        "expression": "y_t = y_0 × (1 + g)^t;  t_gấp đôi ≈ 70/g(%);  g cần để gấp đôi trong t năm ≈ 70/t (gần đúng)",
+        "variables": [
+          { "symbol": "y", "meaning": "GDP thực bình quân đầu người" },
+          { "symbol": "g", "meaning": "Tốc độ tăng trưởng (%/năm)" },
+          { "symbol": "t", "meaning": "Số năm" }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "title": "Cải thiện năng suất 3 điểm phần trăm mỗi năm",
+        "context": "Hai nền kinh tế xuất phát cùng GDP thực bình quân đầu người 3.000 USD, cùng 30 năm. Nền kinh tế A tăng trưởng bình quân 2%/năm; nền kinh tế B cải thiện thể chế, đào tạo, công nghệ nên tăng trưởng bình quân 5%/năm.",
+        "calculation": "A: 3.000 × (1,02)^30 ≈ 5.434,08 USD (tổng tăng 81,14%; gấp đôi sau khoảng 35 năm). B: 3.000 × (1,05)^30 ≈ 12.965,83 USD (tổng tăng 332,19%; gấp đôi sau khoảng 14 năm). Sau 30 năm B cao hơn A 7.531,75 USD, gấp 2,39 lần.",
+        "interpretation": "Chính sách nâng năng suất tăng trưởng thêm 3 điểm phần trăm mỗi năm có giá trị khổng lồ qua lãi kép. Đây là ưu tiên dài hạn hàng đầu thay vì các biện pháp kích thích nhất thời. Số liệu là giả định."
+      },
+      {
+        "title": "Vì sao tăng tích lũy vốn không thể duy trì mãi tăng trưởng",
+        "context": "Minh họa bằng y = A × √k với A = 10. Ban đầu mỗi năm tăng k thêm 100 đơn vị.",
+        "calculation": "Từ k = 100 → 200: y tăng từ 100 lên 10 × √200 ≈ 141,42 (+41,42). Từ k = 900 → 1.000: y tăng từ 300 lên 10 × √1.000 ≈ 316,23 (+16,23). Cùng thêm 100 đơn vị vốn mỗi năm nhưng mức tăng sản lượng mỗi lao động giảm từ 41,42 xuống 16,23.",
+        "interpretation": "Khi độ sâu vốn đã lớn, cùng một nỗ lực đầu tư mỗi năm chỉ đem lại thêm sản lượng ít hơn, nên tốc độ tăng trưởng chậm lại. Muốn duy trì tăng trưởng bình quân đầu người dài hạn cần tăng A (công nghệ, năng lực tổ chức, chất lượng vốn con người, thể chế) để đường sản xuất dịch lên. Số liệu là giả định."
+      }
+    ],
+    "simulation": {
+      "type": "growth",
+      "question": "Với GDP thực bình quân đầu người 3.000 USD, hãy so sánh kịch bản tăng trưởng 2%/năm và 5%/năm trong 30 năm; sau đó thử tăng số năm lên 50: lãi kép làm chênh lệch thay đổi thế nào? Hãy thử cả mức 0,5% và 8% để thấy hiệu ứng của các mức tăng trưởng khác nhau.",
+      "assumptions": "Tốc độ tăng trưởng không đổi trong toàn bộ kỳ, không xét phân phối, lạm phát, môi trường; số liệu là giả định để minh họa chính sách tăng năng suất dài hạn.",
+      "config": { "initialGdp": 3000, "growthRate": 5, "years": 30 }
+    },
+    "knowledgeChecks": [
+      {
+        "question": "Vì sao tăng tỷ lệ tiết kiệm và đầu tư không thể tạo ra tốc độ tăng trưởng bình quân đầu người rất cao mãi mãi?",
+        "options": ["Vì tiết kiệm không bao giờ chuyển thành đầu tư", "Vì vốn có lợi suất giảm dần: khi vốn trên lao động đã cao, thêm vốn cho mỗi lao động đem lại sản lượng tăng thêm ngày càng ít, nên chỉ làm thu nhập bình quân cao hơn chứ không giữ được tốc độ tăng trưởng vĩnh viễn nếu công nghệ không đổi", "Vì tăng trưởng kinh tế luôn bằng 0 trong dài hạn", "Vì máy móc không bao giờ bị hao mòn"],
+        "answerIndex": 1,
+        "explanation": "Lợi suất giảm dần của vốn khiến tăng k mang lại mức tăng sản lượng/lao động nhỏ dần; tăng tiết kiệm có hiệu ứng mức (dịch chuyển tới thu nhập cao hơn) nhưng không tạo tăng trưởng bền vững nếu thiếu tiến bộ công nghệ. Tiết kiệm vẫn có ích vì giúp đạt mức thu nhập cao hơn và hỗ trợ đầu tư công nghệ, vốn con người."
+      },
+      {
+        "question": "Chính sách nào sau đây có khả năng cao nhất nâng tăng trưởng bình quân đầu người dài hạn mà không chỉ kích cầu ngắn hạn?",
+        "options": ["Tăng chi tiêu công vào dự án trang trí đô thị không tạo năng lực sản xuất", "Cải thiện chất lượng giáo dục – đào tạo nghề, tăng R&D và bảo vệ quyền sở hữu trí tuệ, pháp quyền", "Bơm tiền để kích thích tiêu dùng tạm thời", "Tăng thuế nhập khẩu toàn diện để bảo hộ mọi ngành"],
+        "answerIndex": 1,
+        "explanation": "Cải thiện vốn con người, công nghệ, thể chế tác động lên năng suất A và năng lực sản xuất dài hạn. Các lựa chọn còn lại chủ yếu tác động AD ngắn hạn hoặc không tạo năng lực sản xuất; bảo hộ toàn diện còn làm giảm tiếp cận công nghệ, cạnh tranh."
+      }
+    ],
+    "exercises": [
+      {
+        "question": "(a) Muốn GDP thực bình quân đầu người tăng gấp đôi sau 10 năm, tốc độ tăng trưởng bình quân cần khoảng bao nhiêu theo quy tắc 70? Bao nhiêu theo chính xác? (b) Một nền kinh tế tăng trưởng 4%/năm trong 35 năm bắt đầu từ 3.000 USD: giá trị cuối kỳ, tổng mức tăng và thời gian gấp đôi là bao nhiêu?",
+        "answer": "(a) Khoảng 7%/năm theo quy tắc 70 (70/10 = 7); chính xác ≈ 7,18%/năm. (b) ≈ 11.838,27 USD; tổng tăng ≈ 294,61%; gấp đôi ≈ 17,5 năm theo quy tắc 70 (chính xác ≈ 17,67 năm)",
+        "steps": ["(a) Từ 70/g ≈ 10 ⇒ g ≈ 7%/năm. Chính xác: (1+g)^10 = 2 ⇒ 1+g = 2^(1/10) ≈ 1,07177 ⇒ g ≈ 7,18%/năm.", "(b) y₃₅ = 3.000 × (1,04)^35 ≈ 3.000 × 3,94609 ≈ 11.838,27 USD.", "Tổng tăng = (11.838,27/3.000 − 1) × 100% ≈ 294,61%.", "Gấp đôi: 70/4 = 17,5 năm; chính xác ln2/ln1,04 ≈ 17,67 năm."]
+      },
+      {
+        "question": "Một nền kinh tế đang tăng trưởng chậm, tỷ lệ đầu tư công trên GDP cao nhưng chủ yếu xây dựng hạ tầng kém hiệu quả; tỷ lệ nhập học đại học và đào tạo nghề thấp; thủ tục doanh nghiệp phức tạp. Hãy nêu ba nhóm chính sách ưu tiên để nâng tăng trưởng dài hạn và giải thích ngắn gọn cơ chế tác động của từng nhóm.",
+        "answer": "Gợi ý: (1) Nâng hiệu quả đầu tư công và khuyến khích đầu tư tư nhân nhưng chú ý lợi suất giảm dần — ưu tiên dự án có năng suất cao thay vì tăng vốn ồ ạt; (2) phát triển vốn con người qua giáo dục, đào tạo nghề, y tế; (3) cải cách thể chế: đơn giản thủ tục, minh bạch, pháp quyền, bảo vệ quyền sở hữu, cạnh tranh lành mạnh; bổ sung nhóm thúc đẩy đổi mới công nghệ/R&D và mở cửa thương mại – đầu tư có chọn lọc, kèm đào tạo lại lao động",
+        "steps": ["Nhận diện vấn đề: đầu tư vốn nhiều nhưng hiệu quả thấp, vốn con người thiếu, chi phí giao dịch thể chế cao ⇒ mô hình tăng trưởng dựa vào vốn đang gặp lợi suất giảm dần.", "Nhóm 1 — hiệu quả đầu tư: đánh giá dự án theo năng suất, tránh dàn trải; giảm lợi suất thấp của vốn sẽ nâng ICOR hiệu quả hơn thay vì tăng tỷ lệ đầu tư.", "Nhóm 2 — vốn con người: mở rộng đào tạo nghề gắn doanh nghiệp, nâng chất lượng giáo dục phổ thông, học tập suốt đời ⇒ tăng năng suất và khả năng hấp thụ công nghệ.", "Nhóm 3 — thể chế: cắt giảm thủ tục, công khai minh bạch, bảo vệ hợp đồng và quyền sở hữu ⇒ giảm chi phí kinh doanh, kích thích đầu tư dài hạn, đổi mới.", "Bổ sung: ưu đãi R&D, chuyển giao công nghệ, mở cửa thương mại – FDI có chọn lọc và đào tạo lại lao động để giảm chi phí điều chỉnh."]
+      }
+    ],
+    "summary": [
+      "Tiết kiệm và đầu tư (trong nước, nước ngoài) tăng độ sâu vốn nhưng vốn có lợi suất giảm dần.",
+      "Tăng tiết kiệm tạo hiệu ứng mức, không duy trì tăng trưởng bình quân đầu người vĩnh viễn; cần năng suất/công nghệ tăng liên tục.",
+      "Chính sách tăng trưởng toàn diện: thể chế, vốn con người, công nghệ – R&D, mở cửa có chọn lọc, hiệu quả đầu tư, chính sách dân số phù hợp.",
+      "Mọi chính sách đều có đánh đổi ngắn hạn – dài hạn và độ trễ; lãi kép làm lợi ích dài hạn rất lớn."
+    ],
+    "source": {
+      "textbook": "Kinh tế vĩ mô — N. Gregory Mankiw (bản trích UEH, 6E)",
+      "section": "Chương 12 (Sản xuất và tăng trưởng): tiết kiệm – đầu tư, lợi suất giảm dần, hội tụ, các chính sách thúc đẩy tăng trưởng",
+      "printPages": "23–36",
+      "pdfPages": "24–37",
+      "note": "Ví dụ số và hàm minh họa là giả định; các chi tiết về FDI, thể chế và đánh đổi chính sách được biên soạn ở mức nhập môn chuẩn."
+    }
+  }
+]
