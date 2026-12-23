@@ -3,6 +3,7 @@ import { calculateEquilibrium, setupGraph } from './graph.js';
 import { setupSimulation } from './simulation.js';
 import { setupExercise, renderResults } from './exercise.js';
 import { normalizeText } from './storage.js';
+import { setupTextNormalization } from './text-normalization.js';
 import { setupTeacher } from './teacher.js';
 import { setupAdmin } from './admin.js';
 import { setupStudentDashboard } from './dashboard.js';
@@ -55,18 +56,6 @@ function renderFooter() {
 
 function showError(form, field, message) { const input = form.elements[field]; input?.classList.add('invalid'); const error = form.querySelector(`[data-error-for="${field}"]`); if (error) error.textContent = message; }
 function clearErrors(form) { form.querySelectorAll('.invalid').forEach(input => input.classList.remove('invalid')); form.querySelectorAll('.field-error').forEach(error => { error.textContent = ''; }); }
-
-function normalizeStaticText() {
-  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-  const textNodes = [];
-  while (walker.nextNode()) textNodes.push(walker.currentNode);
-  textNodes.forEach(node => { node.nodeValue = normalizeText(node.nodeValue); });
-  document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(element => {
-    ['placeholder', 'aria-label', 'title'].forEach(attribute => {
-      if (element.hasAttribute(attribute)) element.setAttribute(attribute, normalizeText(element.getAttribute(attribute)));
-    });
-  });
-}
 
 function setupLogin() {
   const form = document.querySelector('#login-form'); if (!form) return;
@@ -134,7 +123,7 @@ protectRolePage();
 protectAuthenticatedPage();
 renderHeader(); renderFooter(); setupLogin(); setupRegister(); setupPreview();
 document.addEventListener('econplay:user-updated', renderHeader);
-normalizeStaticText();
+setupTextNormalization();
 setupRoleCards(); setupProfilePage();
 setupGraph();
 setupSimulation();
