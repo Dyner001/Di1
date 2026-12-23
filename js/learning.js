@@ -79,6 +79,13 @@ function sourceMarkup(lesson) {
   return `<section id="source" class="lesson-source"><h2>Nguồn tham khảo</h2><p>${escape(parts.join(' · '))}</p>${source.note ? `<p class="source-note">${escape(source.note)}</p>` : ''}</section>`;
 }
 
+function chapterVideoMarkup(chapter) {
+  const video = chapter.video;
+  const title = video.title || `Video mở đầu chương ${chapter.number}`;
+  const meta = [`Chương ${chapter.number}`, video.durationSeconds ? `${video.durationSeconds} giây` : ''].filter(Boolean).join(' · ');
+  return `<section id="chapter-video" class="lesson-video"><p class="lesson-video-label">Video mở đầu · ${escape(meta)}</p><h2>${escape(title)}</h2><div class="video-frame lesson-video-frame"><video controls playsinline preload="metadata"${video.poster ? ` poster="${escape(video.poster)}"` : ''} aria-label="${escape(title)}"><source src="${escape(video.src)}" type="video/mp4">Trình duyệt của bạn không hỗ trợ phát video. <a href="${escape(video.src)}">Tải video MP4 để xem trực tiếp.</a></video></div>${video.description ? `<p class="lesson-video-desc">${escape(video.description)}</p>` : ''}</section>`;
+}
+
 function renderLesson() {
   const content = document.querySelector('#lesson-content');
   if (!content) return;
@@ -99,7 +106,10 @@ function renderLesson() {
   const sections = lesson.sections || [];
   document.querySelector('#lesson-sidebar-content').innerHTML = `<p class="eyebrow"><a class="text-link" href="student-course.html?id=${lesson.courseId}">← ${escape(lesson.courseId === 'microeconomics' ? 'Kinh tế vi mô' : 'Kinh tế vĩ mô')}</a></p><h2>Chương ${chapter.number}: ${escape(chapter.title)}</h2><ol>${siblings.map((item, i) => `<li class="${item.id === id ? 'current' : ''}"><a href="student-lesson.html?id=${item.id}">${i + 1}. ${escape(item.title)}</a></li>`).join('')}</ol>`;
 
-  const tocItems = [['objectives', 'Mục tiêu']];
+  const introVideo = index === 0 && chapter.video?.src ? chapterVideoMarkup(chapter) : '';
+  const tocItems = [];
+  if (introVideo) tocItems.push(['chapter-video', 'Video mở đầu']);
+  tocItems.push(['objectives', 'Mục tiêu']);
   if (lesson.scenario) tocItems.push(['scenario', 'Tình huống']);
   if (sections.length) tocItems.push(['concept', 'Khái niệm']);
   if (formulas.length) tocItems.push(['formula', 'Công thức']);
@@ -111,6 +121,7 @@ function renderLesson() {
   if (lesson.source) tocItems.push(['source', 'Nguồn']);
 
   content.innerHTML = `<p class="eyebrow">Chương ${chapter.number} · Bài ${index + 1}/${siblings.length} · ${lesson.estimatedMinutes} phút · ${escape(lesson.difficulty || 'Cơ bản')}</p><h1 class="workspace-title">${escape(lesson.title)}</h1><p class="workspace-intro">${escape(lesson.description)}</p>
+${introVideo}
 <section id="objectives"><h2>Mục tiêu học tập</h2><ul>${objectives.map(item => `<li>${escape(item)}</li>`).join('')}</ul><p class="prerequisite"><strong>Tiên quyết:</strong> ${escape(lesson.prerequisites || 'Không bắt buộc.')}</p></section>
 ${lesson.scenario ? `<section id="scenario"><h2>Tình huống mở đầu</h2><blockquote class="lesson-scenario">${escape(lesson.scenario)}</blockquote></section>` : ''}
 ${sections.length ? `<section id="concept"><h2>Bản chất và khái niệm</h2>${sections.map(section => `<article class="lesson-section-block"><h3>${escape(section.heading)}</h3><p>${escape(section.explanation)}</p>${section.keyPoints?.length ? `<ul class="lesson-keypoints">${section.keyPoints.map(point => `<li>${escape(point)}</li>`).join('')}</ul>` : ''}</article>`).join('')}</section>` : ''}
